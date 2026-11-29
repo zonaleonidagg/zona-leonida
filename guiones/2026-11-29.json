@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-11-29",
+ "videos": [
+  {
+   "id": "A_info_vineta_bordes_oscuros",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6: los bordes oscuros de la pantalla NO son un fallo #gta6 #shorts",
+   "thumb": ["¿PANTALLA OSCURA?", "NO ES UN FALLO", "AJUSTES"],
+   "slides": [
+    {"lay": "hero", "k": "NOTICIA", "t": "¿BORDES OSCUROS EN PANTALLA?", "b": "No es tu tele", "n": "¿Ves los bordes de la pantalla oscuros en GTA 6? No es tu tele, y tampoco es un fallo."},
+    {"lay": "hero", "k": "ROCKSTAR", "t": "ES A PROPÓSITO", "b": "Michael Kane, Rockstar · vía Wccftech", "n": "Michael Kane, de Rockstar, explicó que ese efecto, la viñeta, es una decisión artística. Y en consola no hay opción para quitarla."},
+    {"lay": "hero", "k": "LO QUE SÍ ARREGLARON", "t": "VIÑETA DEMASIADO FUERTE", "b": "En algunas escenas se oscurecía de más", "n": "Lo que sí arreglaron es un error que la hacía más fuerte de lo normal en algunas situaciones."},
+    {"lay": "list", "k": "TRUCO 1", "t": "EFECTOS VISUALES AL 1", "b": "Ajustes de pantalla · las barras vienen en 5", "n": "Para suavizarla, entra en los ajustes de pantalla, busca los efectos visuales y baja esas barras de cinco a uno."},
+    {"lay": "list", "k": "TRUCO 2", "t": "BRILLO SDR: 15 → 20", "b": "En la calibración de brillo", "n": "Después, en la calibración de brillo, sube el valor de quince a veinte."},
+    {"lay": "hero", "k": "TRUCO 3", "t": "REVISA EL HDR", "b": "En PS5: quita la reducción de brillo", "n": "Y si juegas en PS5 con HDR, revisa los ajustes de vídeo y quita la reducción de brillo. Sígueme para más trucos de GTA 6."}
+   ]
+  },
+  {
+   "id": "B_guia_mejorar_estadisticas",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "GTA 6: las misiones secretas que suben tu salud, resistencia y concentración PARA SIEMPRE",
+   "thumb": ["+SALUD PARA SIEMPRE", "MISIONES SECRETAS", "GUÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "SUBE TUS ESTADÍSTICAS PARA SIEMPRE", "b": "Salud · Resistencia · Concentración", "n": "¿Sabías que en GTA 6 hay misiones escondidas que suben tus estadísticas para siempre? Hoy te digo cuáles son las que se han encontrado hasta ahora, y cómo empezarlas."},
+    {"lay": "list", "k": "CÓMO FUNCIONA", "t": "TRES ESTADÍSTICAS", "b": "Gimnasio y comida: poco a poco · Misiones: de golpe", "n": "Primero, lo básico. Tienes tres estadísticas: salud, resistencia y concentración. Entrenar en el gimnasio y comer bien las sube poco a poco. Pero algunas misiones y actividades te dan una mejora permanente de una sola vez."},
+    {"lay": "num", "k": "1", "t": "THE FINAL FLUSH", "b": "Resistencia · cartel con código QR en un baño de Corsair Key", "n": "Número uno: The Final Flush, que sube la resistencia. Empieza en un cartel con código QR que hay en un baño de Corsair Key. Escanéalo, responde al mensaje y queda con el doctor Merle en un restaurante de gofres."},
+    {"lay": "list", "k": "PASO A PASO", "t": "LA DEPURADORA", "b": "Gloriana Key · resuelve el panel · entra tú también", "n": "Él te lleva a una planta de aguas residuales en Gloriana Key. Resuelve el panel de control y, al final, métete tú también en la cámara. Sí, es tan raro como suena."},
+    {"lay": "num", "k": "2", "t": "EL VIAJE DE LAS SETAS", "b": "Resistencia · contenedor naranja · lago Tallaloko", "n": "Número dos, también de resistencia: el viaje de las setas. Ve al campamento del lago Tallaloko, al norte de Millport, y busca un contenedor naranja."},
+    {"lay": "list", "k": "PASO A PASO", "t": "COME Y SUPERA EL CIRCUITO", "b": "Premio extra: tatuaje Mind Maze", "n": "Come lo que hay en el banco de trabajo y supera un circuito de obstáculos de lo más psicodélico. Además de resistencia, te llevas un tatuaje."},
+    {"lay": "num", "k": "3", "t": "LA FRESA MUTANTE", "b": "Resistencia · cartel junto a un motel · capítulo 2", "n": "Número tres: la fresa mutante. En el capítulo dos, un cartel de fumigación junto a la recepción de un motel te lleva a la granja de Kyle McKittrick, en Kelly County."},
+    {"lay": "list", "k": "PASO A PASO", "t": "FUMIGA Y TRAE LOS QUÍMICOS", "b": "Al final, cómete la fresa que te ofrece Kyle", "n": "Fumiga sus cultivos, consigue los productos químicos que tiene una banda y llévaselos. Al final, Kyle te ofrece una fresa mutante. Cómetela."},
+    {"lay": "num", "k": "4", "t": "ABDUCCIÓN ALIENÍGENA", "b": "Salud + resistencia + concentración · capítulo 2", "n": "Número cuatro, la mejor de todas, porque sube las tres estadísticas: la abducción alienígena. Desde el capítulo dos, de noche, busca un coche abandonado con las luces parpadeando cerca del motel Starlet, en Kelly County."},
+    {"lay": "list", "k": "PASO A PASO", "t": "SIGUE EL RASTRO AL BOSQUE", "b": "Misión secreta en varias partes", "n": "Sigue el rastro hasta el bosque y empezará una misión secreta en varias partes. Ten paciencia, que merece la pena."},
+    {"lay": "num", "k": "5", "t": "VENCE A SATANÁS", "b": "Salud · casa Circles of Hell · Port Gellhorn", "n": "Número cinco: vence a Satanás. Sí, has oído bien. De noche, en Port Gellhorn, busca la casa Circles of Hell. Habla con los que hay dentro, acompáñalos y gana la pelea."},
+    {"lay": "stat", "k": "RECOMPENSA", "t": "+SALUD", "b": "Y la escopeta Hellspawn Comshot 12", "n": "Ganas más salud máxima y una escopeta especial, la Hellspawn Comshot doce."},
+    {"lay": "list", "k": "EXTRA · CONCENTRACIÓN", "t": "MEDITA Y PRACTICA TIRO", "b": "Puntos de meditación · campos de tiro", "n": "Y para la concentración: busca los puntos de meditación escondidos por el mapa y prueba los campos de tiro. Las dos cosas la suben."},
+    {"lay": "hero", "k": "¿Y TÚ?", "t": "¿CUÁL TE FALTA?", "b": "Suscríbete a Zona Leonida", "n": "¿Cuál te falta a ti? Dímelo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6 en español."}
+   ]
+  },
+  {
+   "id": "C_preguntas_gta6_xbox_one",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Se puede jugar GTA 6 en Xbox One? Sí, pero con truco #gta6 #shorts",
+   "thumb": ["¿EN XBOX ONE?", "SÍ, PERO...", "RESPUESTA"],
+   "slides": [
+    {"lay": "hero", "k": "PREGUNTA", "t": "¿GTA 6 EN XBOX ONE?", "b": "La duda que más se repite", "n": "¿Se puede jugar GTA 6 en una Xbox One? Respuesta en tres, dos, uno."},
+    {"lay": "hero", "k": "RESPUESTA", "t": "SÍ, PERO EN LA NUBE", "b": "Xbox Cloud Gaming", "n": "Sí, pero no en la consola, sino en la nube, con Xbox Cloud Gaming. El juego corre en servidores de Microsoft y tu Xbox One solo recibe el vídeo."},
+    {"lay": "stat", "k": "CALIDAD", "t": "720p → 1080p", "b": "Ajustes de Xbox Series S · reescalado FSR", "n": "Usa los ajustes de la Xbox Series S, con una imagen de setecientas veinte líneas reescalada a mil ochenta."},
+    {"lay": "stat", "k": "RETRASO EXTRA", "t": "+9 MS", "b": "Frente a una Series S · Digital Foundry", "n": "Digital Foundry lo probó: solo añade unos nueve milisegundos de retraso frente a jugar en una Series S."},
+    {"lay": "hero", "k": "EL PERO", "t": "ALGÚN TIRÓN", "b": "Fotogramas irregulares · Microsoft lo está revisando", "n": "El problema: los fotogramas no llegan de forma regular y se notan algunos tirones. Microsoft ya lo está revisando."},
+    {"lay": "hero", "k": "LO QUE NECESITAS", "t": "GAME PASS CON NUBE", "b": "Un plan que incluya juego en la nube", "n": "Para jugar, necesitas un plan de Game Pass que incluya el juego en la nube. Sígueme para más respuestas de GTA 6."}
+   ]
+  }
+ ]
+}
