@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-11-30",
+ "videos": [
+  {
+   "id": "A_guia_armas_perdidas",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "GTA 6: por qué pierdes tus armas y cómo recuperarlas #gta6 #shorts",
+   "thumb": ["¿TUS ARMAS?", "ASÍ LAS RECUPERAS", "GUÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "¿SE TE PIERDEN LAS ARMAS?", "b": "No es un fallo", "n": "¿Te mueres en GTA 6 y desaparecen tus armas? No es un fallo, y tiene solución."},
+    {"lay": "list", "k": "LA CLAVE", "t": "PROPIAS VS RECOGIDAS", "b": "Compradas = tuyas · Recogidas = prestadas", "n": "El juego distingue entre armas propias y armas recogidas. Las que compras son tuyas para siempre. Las que le quitas a un enemigo, no."},
+    {"lay": "hero", "k": "OJO", "t": "LAS RECOGIDAS SE PIERDEN", "b": "Al morir, al ser arrestado o al soltarlas", "n": "Las armas recogidas se pierden si te matan, si te arrestan o si las sueltas. Y no vuelven."},
+    {"lay": "list", "k": "PASO 1", "t": "MIRA EL MALETERO", "b": "De tu vehículo personal", "n": "Para recuperar las tuyas, primero mira el maletero de tu vehículo personal. Ahí se guardan las armas que no llevas encima."},
+    {"lay": "list", "k": "PASO 2", "t": "TAQUILLA DE AMMU-NATION", "b": "Taquilla verde · Gestionar armas", "n": "Si no están, ve a una tienda Ammu-Nation y busca la taquilla verde de armas. Ahí aparecen todas las que te pertenecen."},
+    {"lay": "hero", "k": "TRUCO", "t": "¿TE GUSTA UN ARMA? CÓMPRALA", "b": "Las variantes únicas también son tuyas", "n": "El truco: si te gusta un arma que has recogido, cómprala en Ammu-Nation, y así no la vuelves a perder. Sígueme para más guías de GTA 6."}
+   ]
+  },
+  {
+   "id": "B_preguntas_controles_ocultos",
+   "fmt": "h",
+   "formato": "preguntas",
+   "title": "¿Se puede hacer esto en GTA 6? 10 controles ocultos que el juego no te explica",
+   "thumb": ["¿SE PUEDE?", "CONTROLES OCULTOS", "GTA 6"],
+   "slides": [
+    {"lay": "hero", "k": "PREGUNTAS", "t": "¿SE PUEDE HACER ESTO EN GTA 6?", "b": "Diez controles que el juego no te explica", "n": "¿Se puede dejar el coche encendido en GTA 6? ¿Y esconderse dentro? ¿Y jugar en primera persona? Hoy respondo las dudas de controles que más se buscan, con los botones exactos."},
+    {"lay": "hero", "k": "ANTES DE EMPEZAR", "t": "MANDOS DE PS5 Y XBOX", "b": "Te digo el botón de PS5 y su pareja en Xbox", "n": "Te digo el botón de PlayStation y, entre paréntesis en pantalla, su pareja en Xbox. Vamos con la primera."},
+    {"lay": "num", "k": "1", "t": "¿DEJAR EL MOTOR ENCENDIDO?", "b": "Doble toque en TRIÁNGULO (Y)", "n": "Pregunta uno: ¿se puede bajar del coche sin apagar el motor? Sí. Toca dos veces triángulo, y tu personaje sale dejándolo en marcha. Perfecto para una huida rápida."},
+    {"lay": "num", "k": "2", "t": "¿ESCONDERSE EN EL COCHE?", "b": "Mantén CÍRCULO (B) en el asiento", "n": "Pregunta dos: ¿se puede esconder uno dentro del coche? Sí. Mantén pulsado círculo y te agachas en el asiento. Muy útil cuando la policía te está buscando."},
+    {"lay": "num", "k": "3", "t": "¿PONER INTERMITENTES?", "b": "Cruceta IZQUIERDA o DERECHA", "n": "Pregunta tres: ¿hay intermitentes? Sí. Toca la cruceta a la izquierda o a la derecha. Y con círculo enciendes y apagas las luces."},
+    {"lay": "num", "k": "4", "t": "¿HAY UN MENÚ DEL COCHE?", "b": "Mantén cruceta IZQUIERDA + stick derecho", "n": "Pregunta cuatro: ¿hay un menú del vehículo? Sí, y está escondido. Mantén la cruceta a la izquierda y mueve el stick derecho. Desde ahí controlas las luces de emergencia, las ventanillas, el maletero o la capota."},
+    {"lay": "num", "k": "5", "t": "¿EL COCHE CONDUCE SOLO?", "b": "Cruceta ABAJO · Options · mantén CÍRCULO", "n": "Pregunta cinco: ¿puede el coche conducir solo? Sí. Marca un destino manteniendo la cruceta abajo, abre el menú con Options y mantén círculo. Con los gatillos eliges la velocidad."},
+    {"lay": "num", "k": "6", "t": "¿HABLAR DESDE EL COCHE?", "b": "Mantén cruceta ARRIBA", "n": "Pregunta seis: ¿se puede hablar con la gente sin bajarse? Sí. Mantén la cruceta arriba para interactuar desde el asiento."},
+    {"lay": "num", "k": "7", "t": "¿PITAR Y GRITAR A OTROS?", "b": "Pulsa R3 (RS) conduciendo", "n": "Pregunta siete: ¿se puede gritar a otros conductores? Sí. Pulsa el stick derecho mientras conduces y tu personaje suelta su enfado."},
+    {"lay": "num", "k": "8", "t": "¿EMPUJAR UN COCHE?", "b": "Acércate y mantén L3 (LS)", "n": "Pregunta ocho: ¿se puede empujar un coche? Sí. Ponte detrás y mantén pulsado el stick izquierdo. Y si está volcado, cuadrado te ayuda a darle la vuelta."},
+    {"lay": "num", "k": "9", "t": "¿PRIMERA PERSONA?", "b": "Quieto: mantén L2 (LT) y pulsa R3 (RS)", "n": "Pregunta nueve, la más buscada: ¿hay primera persona? No hay un modo completo, pero sí una vista. Quieto, mantén el gatillo izquierdo y pulsa el stick derecho. Ves por los ojos de tu personaje hasta que te mueves."},
+    {"lay": "num", "k": "10", "t": "¿SENTARSE O APOYARSE?", "b": "Mantén CÍRCULO (B) cerca de un banco o barandilla", "n": "Y pregunta diez: ¿se puede descansar en cualquier sitio? Sí. Mantén círculo junto a un banco, un muelle o una barandilla y tu personaje se sienta o se apoya. Ideal para hacer fotos."},
+    {"lay": "list", "k": "EXTRA", "t": "SALTA SOBRE EL CAPÓ", "b": "Corre hacia un coche y pulsa X (A)", "n": "Y un extra: si corres hacia un coche y pulsas equis, te deslizas por encima del capó, como en las películas."},
+    {"lay": "hero", "k": "¿Y TÚ?", "t": "¿CUÁL NO CONOCÍAS?", "b": "Suscríbete a Zona Leonida", "n": "¿Cuál no conocías? Dímelo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6 en español."}
+   ]
+  },
+  {
+   "id": "C_info_parche_1_0_3_0",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6 recibe su parche más grande: esto es lo que arregla #gta6 #shorts",
+   "thumb": ["NUEVO PARCHE", "1.0.3.0", "ARREGLOS"],
+   "slides": [
+    {"lay": "hero", "k": "NOTICIA", "t": "NUEVO PARCHE DE GTA 6", "b": "1.0.3.0 · PS5 y Xbox Series", "n": "GTA 6 acaba de recibir un nuevo parche, y es el más grande hasta ahora."},
+    {"lay": "stat", "k": "HOY, 30 DE NOVIEMBRE", "t": "POR FASES", "b": "Un tercio ya · todos en unas 6 horas", "n": "Llega hoy por fases: un tercio de los jugadores lo recibe al momento y el resto en unas seis horas."},
+    {"lay": "list", "k": "LO MÁS IMPORTANTE", "t": "MISIONES QUE NO SALÍAN", "b": "Bloqueos en todos los capítulos", "n": "Lo más importante: arregla muchos fallos que bloqueaban el avance en todos los capítulos y misiones que no aparecían."},
+    {"lay": "hero", "k": "CAPÍTULO 3", "t": "YA PUEDES CAMBIAR DE PERSONAJE", "b": "Notas de Rockstar · vía Push Square", "n": "También corrige un fallo del capítulo tres que impedía cambiar de personaje después de una misión."},
+    {"lay": "list", "k": "Y ADEMÁS", "t": "CLIMA · GPS · CIERRES", "b": "Pantallas negras · interés del BuckMe", "n": "Y además, el clima que se quedaba atascado, el GPS, varias pantallas negras, muchos cierres y los intereses de la cuenta BuckMe."},
+    {"lay": "hero", "k": "¿YA LO TIENES?", "t": "ACTUALIZA Y CUÉNTAME", "b": "Sígueme para más noticias", "n": "¿Ya lo tienes? Cuéntame si te arregló algo, y sígueme para más noticias de GTA 6."}
+   ]
+  }
+ ]
+}
