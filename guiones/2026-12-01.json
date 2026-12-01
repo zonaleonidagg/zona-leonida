@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-01",
+ "videos": [
+  {
+   "id": "A_resena_criticas_prensa",
+   "fmt": "v",
+   "formato": "resena",
+   "title": "GTA 6 tiene un 99… pero la prensa le critica esto #gta6 #shorts",
+   "thumb": [
+    "NOTA 99",
+    "PERO...",
+    "RESEÑA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "RESEÑAS",
+     "t": "UN 99… ¿Y LOS PEROS?",
+     "b": "Lo que la prensa le critica a GTA 6",
+     "n": "GTA 6 tiene un noventa y nueve en Metacritic, pero hasta las reseñas perfectas tienen peros. Te cuento cuáles."
+    },
+    {
+     "lay": "stat",
+     "k": "THE VERGE · TECHRADAR",
+     "t": "LA RUEDA DE ARMAS",
+     "b": "El combate se siente algo torpe",
+     "n": "Uno: The Verge y TechRadar coinciden en que la rueda de armas desespera y que el combate se siente algo torpe."
+    },
+    {
+     "lay": "stat",
+     "k": "GAME INFORMER",
+     "t": "MISIONES MUY GUIADAS",
+     "b": "Te dicen dónde ir y qué hacer",
+     "n": "Dos: Game Informer, que le puso un diez, critica que algunas misiones te llevan demasiado de la mano."
+    },
+    {
+     "lay": "stat",
+     "k": "TECHRADAR · PS LIFESTYLE",
+     "t": "30 FPS",
+     "b": "Sin modo rendimiento en PS5",
+     "n": "Tres: va a treinta imágenes por segundo, sin modo rendimiento, y en PS5 normal a veces baja un poco."
+    },
+    {
+     "lay": "stat",
+     "k": "ARS TECHNICA · PUSH SQUARE",
+     "t": "JASON VS LUCIA",
+     "b": "Jason, menos expresivo",
+     "n": "Cuatro: Ars Technica y Push Square ven a Jason menos expresivo y con menos chispa que Lucía."
+    },
+    {
+     "lay": "hero",
+     "k": "¿ES PARA TI?",
+     "t": "MUNDO E HISTORIA: SÍ",
+     "b": "¿Buscas 60 FPS o tiroteos finos? Ojo",
+     "n": "Mi recomendación: si te gustan los mundos vivos y las buenas historias, es para ti. Si solo buscas tiroteos finos a sesenta imágenes, ve avisado. Sígueme para más reseñas."
+    }
+   ]
+  },
+  {
+   "id": "B_top_coches_mas_rapidos",
+   "fmt": "h",
+   "formato": "top",
+   "title": "Los 7 coches más rápidos de GTA 6 (y cómo conseguir el número 1)",
+   "thumb": [
+    "TOP 7",
+    "LOS MÁS RÁPIDOS",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "TOP 7",
+     "t": "LOS COCHES MÁS RÁPIDOS DE GTA 6",
+     "b": "Y cómo conseguir el número uno",
+     "n": "¿Cuál es el coche más rápido de GTA 6? Hoy te traigo el top siete, y al final te digo cómo conseguir el número uno, que se puede tener gratis."
+    },
+    {
+     "lay": "hero",
+     "k": "CÓMO MEDIMOS",
+     "t": "VELOCIDAD: NOTA DEL 0 AL 10",
+     "b": "La que sale en el registro de vehículos del juego",
+     "n": "Antes de empezar: el juego no te da kilómetros por hora. Cada coche tiene una nota de velocidad del cero al diez en el registro de vehículos, y con esa nota hago el ranking."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "LOS STANDOUT",
+     "b": "Versiones únicas, más rápidas que el modelo normal",
+     "n": "Y un detalle importante: casi todos los primeros puestos son coches Standout, versiones únicas con nombre propio que corren más que el modelo de serie."
+    },
+    {
+     "lay": "num",
+     "k": "7",
+     "t": "GRANFORMA TSUNAMI ZORRUSSO",
+     "b": "Velocidad 8,3",
+     "n": "Número siete: el Granforma Tsunami Zorrusso, con un ocho coma tres. El Zorrusso normal se queda en siete coma cinco. Es un superdeportivo que destaca en las rectas largas de la autopista."
+    },
+    {
+     "lay": "num",
+     "k": "6",
+     "t": "PFISTER CLASS ACT COMET",
+     "b": "Velocidad 8,5",
+     "n": "Número seis: el Pfister Class Act Comet, con un ocho coma cinco. Un clásico de la marca alemana del juego, que además se deja ver por el centro de la ciudad."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "PICCIA DRAGON GATE FURIA",
+     "b": "Velocidad 8,5",
+     "n": "Número cinco, empatado: el Piccia Dragon Gate Furia, también con ocho coma cinco. El Furia de serie tiene un siete coma ocho. Diferencia de casi un punto entero solo por ser la versión especial."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "PEGASSI VITELLO DE DANTE",
+     "b": "Velocidad 8,6",
+     "n": "Número cuatro: el Pegassi Vitello de Dante, con un ocho coma seis. Aquí hay un pequeño baile de cifras: alguna web le da más nota, pero las guías más completas coinciden en el ocho coma seis, así que me quedo con ese dato."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "GROTTI STATUS RSX",
+     "b": "Velocidad 8,7",
+     "n": "Número tres: el Grotti Status RSX, con un ocho coma siete. Empata con el Truffade Thrax de serie. Un deportivo de lujo que en recta da muchísima guerra."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "PROGEN EMERUS STANDOUT",
+     "b": "Seaspray · Honeycomb · Black Widow: 8,9",
+     "n": "Número dos: el Progen Emerus en sus versiones Standout Seaspray, Honeycomb y Black Widow. Las tres tienen un ocho coma nueve. Si ves cualquiera de ellas, ni lo dudes: es de lo mejor que vas a conducir en Leonida."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "THRAX DE ANDREW NODE",
+     "b": "Velocidad 9,2 · el más rápido",
+     "n": "Y el número uno: el Truffade Thrax de Andrew Node, con un nueve coma dos. Es el coche más rápido del juego ahora mismo. Supera incluso a su propia versión de serie, que se queda en ocho coma siete."
+    },
+    {
+     "lay": "list",
+     "k": "CÓMO CONSEGUIRLO",
+     "t": "MISIÓN NO FLUSHER",
+     "b": "Vice Beach · Mansión en Starfish Island",
+     "n": "¿Cómo se consigue? Haz la misión secundaria No Flusher en Vice Beach. Te lleva hasta la mansión de Andrew Node en Starfish Island, y el Thrax te espera en su garaje."
+    },
+    {
+     "lay": "stat",
+     "k": "SIN STANDOUTS",
+     "t": "THRAX 8,7 · EMERUS 8,3 · VITELLO 8,2",
+     "b": "Los más rápidos de serie",
+     "n": "Y si no quieres buscar coches únicos, los más rápidos de serie son el Truffade Thrax, con ocho coma siete, el Progen Emerus, con ocho coma tres, y el Pegassi Vitello, con ocho coma dos."
+    },
+    {
+     "lay": "num",
+     "k": "+",
+     "t": "MENCIÓN: GAUNTLET HELLFIRE",
+     "b": "Velocidad 7,8 · el muscle car más rápido",
+     "n": "Mención de honor para los fans del músculo americano: el Bravado Gauntlet Hellfire, con un siete coma ocho. No llega al top, pero empata con el Piccia Furia de serie y suena de maravilla."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA LEONIDA",
+     "t": "REGÍSTRALO Y COMENTA",
+     "b": "Suscríbete para más guías",
+     "n": "Un último consejo: cuando lo tengas, regístralo. Si no, el coche no se queda contigo. Y si te persigue la policía, cuanto más rápido sea tu coche, más fácil es perderlos de vista. ¿Cuál es tu coche favorito? Déjalo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "C_meme_edicion_fisica",
+   "fmt": "v",
+   "formato": "meme",
+   "title": "Compré GTA 6 en físico y dentro había… esto #gta6 #shorts",
+   "thumb": [
+    "¿EN FÍSICO?",
+    "SORPRESA",
+    "MEME"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "MEME",
+     "t": "NADIE:",
+     "b": "Yo comprando GTA 6 en físico:",
+     "n": "Nadie. Absolutamente nadie. Yo: comprando GTA 6 en caja, como en los viejos tiempos."
+    },
+    {
+     "lay": "hero",
+     "k": "YO",
+     "t": "¡A COLECCIONAR!",
+     "b": "Disco, caja, todo original",
+     "n": "Mi plan: disco, caja y a la estantería. Todo original."
+    },
+    {
+     "lay": "hero",
+     "k": "ABRO LA CAJA",
+     "t": "UN CÓDIGO",
+     "b": "No hay disco",
+     "n": "Abro la caja y… un código de descarga. Ni rastro del disco."
+    },
+    {
+     "lay": "hero",
+     "k": "ROCKSTAR",
+     "t": "EL DISCO, MÁS ADELANTE",
+     "b": "Sin fecha oficial",
+     "n": "Rockstar ya avisó: en el lanzamiento no hay disco, y la versión con disco todavía no tiene fecha oficial."
+    },
+    {
+     "lay": "hero",
+     "k": "MIENTRAS TANTO",
+     "t": "DESCARGANDO…",
+     "b": "Yo mirando la barra",
+     "n": "Mientras tanto, yo, con mi caja en la mano, mirando la barra de descarga."
+    },
+    {
+     "lay": "hero",
+     "k": "REMATE",
+     "t": "LA CAJA MÁS BONITA",
+     "b": "Sígueme para más memes",
+     "n": "Al menos tengo la caja más bonita de mi estantería. Sígueme para más memes de GTA 6."
+    }
+   ]
+  }
+ ]
+}
