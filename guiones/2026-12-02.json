@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-02",
+ "videos": [
+  {
+   "id": "A_preguntas_cuanto_dura",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Cuántas horas dura GTA 6? La respuesta real #gta6 #shorts",
+   "thumb": [
+    "¿CUÁNTO DURA?",
+    "80 HORAS",
+    "PREGUNTAS"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿CUÁNTO DURA GTA 6?",
+     "b": "Historia, extras y cien por cien",
+     "n": "¿Cuántas horas dura GTA 6? Es de lo más buscado esta semana, así que vamos con los números de verdad."
+    },
+    {
+     "lay": "stat",
+     "k": "ROCKSTAR · ROB NELSON",
+     "t": "80 HORAS",
+     "b": "Historia + objetivos opcionales",
+     "n": "Rob Nelson, jefe de desarrollo de Rockstar North, contó al New York Times que su partida le llevó ochenta horas, con la historia y varios objetivos opcionales."
+    },
+    {
+     "lay": "stat",
+     "k": "SOLO LA HISTORIA",
+     "t": "50 – 70 HORAS",
+     "b": "Según tu ritmo · PowerPyx",
+     "n": "Si vas a lo justo, saltando escenas y opcionales, ronda las cincuenta horas. Jugando con calma, unas setenta."
+    },
+    {
+     "lay": "stat",
+     "k": "100 % · PLATINO",
+     "t": "≈ 200 HORAS",
+     "b": "Todo el contenido y coleccionables",
+     "n": "¿Y el cien por cien? Las guías hablan de unas doscientas horas. Es lo que pide el trofeo de platino."
+    },
+    {
+     "lay": "stat",
+     "k": "COMPARA",
+     "t": "GTA V: ≈ 30 H",
+     "b": "GTA 6 más que lo duplica",
+     "n": "Para comparar: la historia de GTA cinco se acababa en unas treinta horas. GTA 6 más que la duplica."
+    },
+    {
+     "lay": "hero",
+     "k": "RESPUESTA",
+     "t": "TIENES PARA MESES",
+     "b": "Sígueme para más dudas resueltas",
+     "n": "Resumen: tienes juego para meses. ¿Cuántas horas llevas tú? Déjalo en comentarios y sígueme para más dudas de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "B_informacion_diciembre_gta6",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "Todo lo que llega a GTA 6 en diciembre (música, premios y cartas reales)",
+   "thumb": [
+    "DICIEMBRE",
+    "LO QUE LLEGA",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIAS",
+     "t": "DICIEMBRE EN GTA 6",
+     "b": "Música, premios, cartas y un truco que ya no funciona",
+     "n": "Diciembre viene cargado para GTA 6. Hay música nueva, una gala de premios, cartas coleccionables de verdad y un truco que Rockstar acaba de quitar. Te lo cuento todo en dos minutos."
+    },
+    {
+     "lay": "hero",
+     "k": "VIERNES 11 DE DICIEMBRE",
+     "t": "LA BANDA SONORA ORIGINAL",
+     "b": "Grand Theft Auto VI: Original Score",
+     "n": "Lo primero: el viernes once de diciembre sale la banda sonora original del juego. Ojo, no es el disco de canciones con licencia que salió con el lanzamiento. Es la música que suena en las misiones."
+    },
+    {
+     "lay": "stat",
+     "k": "COMPUESTA POR JUSTICE",
+     "t": "30 PISTAS",
+     "b": "Más temas extra en digital",
+     "n": "La firma el dúo francés Justice, los mismos de la canción del tráiler de lanzamiento. Son treinta pistas, más algunos temas extra en digital."
+    },
+    {
+     "lay": "list",
+     "k": "FORMATOS",
+     "t": "STREAMING · DOBLE CD · TRIPLE VINILO",
+     "b": "Y una edición limitada en vinilo transparente",
+     "n": "Llegará a las plataformas de streaming, en doble CD y en triple vinilo, con una edición limitada en vinilo transparente para coleccionistas."
+    },
+    {
+     "lay": "hero",
+     "k": "YA DISPONIBLE",
+     "t": "«PUSHER»",
+     "b": "Con Gesaffelstein",
+     "n": "Y si no puedes esperar, ya puedes escuchar el adelanto: un tema llamado Pusher, junto al productor Gesaffelstein."
+    },
+    {
+     "lay": "hero",
+     "k": "JUEVES 10 DE DICIEMBRE",
+     "t": "THE GAME AWARDS",
+     "b": "Peacock Theater · Los Ángeles",
+     "n": "Un día antes, el jueves diez de diciembre, se celebran The Game Awards en el Peacock Theater de Los Ángeles. Y GTA 6 llega como el juego más nominado del año."
+    },
+    {
+     "lay": "stat",
+     "k": "NOMINACIONES",
+     "t": "8 CANDIDATURAS",
+     "b": "Juego del año · Narrativa · Banda sonora · Lucía",
+     "n": "Tiene ocho candidaturas, entre ellas juego del año, mejor narrativa, mejor banda sonora y mejor interpretación para Manni L. Pérez, la actriz de Lucía. El público puede votar en la web oficial de los premios."
+    },
+    {
+     "lay": "hero",
+     "k": "PANINI × ROCKSTAR",
+     "t": "CARTAS DE VERDAD",
+     "b": "Sale en diciembre de 2026",
+     "n": "Tercera noticia: Panini, la de los cromos de fútbol, sacará este mes una colección física de cartas de GTA 6, basada en las cartas deportivas que coleccionas dentro del juego."
+    },
+    {
+     "lay": "list",
+     "k": "QUÉ TRAE",
+     "t": "CAJAS DE 4 SOBRES",
+     "b": "Novatos · Retro · Ilustradas · Platas especiales · Oro 1 de 1",
+     "n": "Cada caja trae cuatro sobres, con cartas de novato, retro, ilustradas y platas especiales. Y hay versiones numeradas, hasta una de oro que es única en el mundo."
+    },
+    {
+     "lay": "stat",
+     "k": "EN EL JUEGO",
+     "t": "480 CARTAS · 18 COLECCIONES",
+     "b": "Se venden en la casa de empeños",
+     "n": "Dentro del juego hay cuatrocientas ochenta cartas repartidas en dieciocho colecciones. Puedes venderlas en la casa de empeños y no pierdes el progreso de la colección."
+    },
+    {
+     "lay": "hero",
+     "k": "SEGUNDO PARCHE",
+     "t": "ADIÓS AL TRUCO DE PRIMERA PERSONA",
+     "b": "Fuente: Kotaku",
+     "n": "Y la noticia triste: con el segundo parche, Rockstar quitó el truco del móvil que dejaba la cámara en primera persona todo el rato. Según Kotaku, muchos jugadores lo usaban a propósito y piden que vuelva."
+    },
+    {
+     "lay": "list",
+     "k": "APUNTA",
+     "t": "10 DIC · 11 DIC · DICIEMBRE",
+     "b": "Premios · Banda sonora · Cartas Panini",
+     "n": "Apunta: diez de diciembre, los premios. Once de diciembre, la banda sonora. Y a lo largo del mes, las cartas de Panini."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA LEONIDA",
+     "t": "¿GANARÁ JUEGO DEL AÑO?",
+     "b": "Suscríbete para no perderte nada",
+     "n": "¿Crees que GTA 6 se llevará el juego del año? Déjamelo en comentarios, y suscríbete a Zona Leonida para enterarte de todo lo que pase en Leonida."
+    }
+   ]
+  },
+  {
+   "id": "C_guia_primer_helicoptero",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "Tu primer helicóptero gratis en GTA 6 (al lado de casa de Jason) #gta6 #shorts",
+   "thumb": [
+    "HELICÓPTERO",
+    "GRATIS",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA RÁPIDA",
+     "t": "HELICÓPTERO GRATIS",
+     "b": "Desde el principio del juego",
+     "n": "¿Un helicóptero gratis nada más empezar GTA 6? Hay uno a cuatro kilómetros de casa de Jason."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "SAL DE CASA DE JASON",
+     "b": "Key Lento",
+     "n": "Paso uno: sal de casa de Jason, en Key Lento."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "RUTA 1 HACIA EL SUROESTE",
+     "b": "Pasa Abismo Key y dos puentes largos",
+     "n": "Paso dos: ruta uno hacia el suroeste, pasando Abismo Key y dos puentes largos, hasta Southwind."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "GIRA A LA DERECHA",
+     "b": "Donde acaba la barrera de hormigón",
+     "n": "Paso tres: cuando la carretera gira al norte, entra a la derecha donde acaba la barrera de hormigón."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "SHERWIN BOATWORKS",
+     "b": "Junto a Chicki's Tiki Bar",
+     "n": "Paso cuatro: busca los carteles de Sherwin Boatworks y del Chicki's Tiki Bar."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "PUERTA ABIERTA → MUELLE",
+     "b": "Buckingham Maverick",
+     "n": "Paso cinco: ve hacia el agua, cruza la puerta abierta y al final del muelle te espera un Buckingham Maverick, casi siempre sin vigilancia."
+    },
+    {
+     "lay": "hero",
+     "k": "LISTO",
+     "t": "¡A VOLAR!",
+     "b": "Sígueme para más guías",
+     "n": "Y a volar sobre Leonida. Guarda el vídeo y sígueme para más guías de GTA 6."
+    }
+   ]
+  }
+ ]
+}
