@@ -1,0 +1,247 @@
+{
+ "fecha": "2026-12-04",
+ "videos": [
+  {
+   "id": "A_guia_camaras_acorazadas",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "El robo que más dinero da en GTA 6: cámaras acorazadas #gta6 #shorts",
+   "thumb": [
+    "CÁMARA ACORAZADA",
+    "EL MEJOR ROBO",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "ROBA UNA CÁMARA ACORAZADA",
+     "b": "El robo que más dinero da",
+     "n": "El robo que más dinero da en GTA 6 es el de las cámaras acorazadas. Así se desbloquea."
+    },
+    {
+     "lay": "stat",
+     "k": "CUÁNDO",
+     "t": "CAPÍTULO 4",
+     "b": "Misión opcional de Yasmani",
+     "n": "Llegan en el capítulo cuatro, con una misión opcional de Yasmani: That's Where the Money Is."
+    },
+    {
+     "lay": "list",
+     "k": "ANTES",
+     "t": "BLOQUEADOR DE TINTAS",
+     "b": "Misión Credit Check · capítulo 3",
+     "n": "Antes necesitas el bloqueador de tintas de la misión Credit Check. Sin él no vendes los billetes marcados."
+    },
+    {
+     "lay": "list",
+     "k": "PASO 1",
+     "t": "SIGUE AL FURGÓN BLINDADO",
+     "b": "De lejos y sin perderlo de vista",
+     "n": "Sigue de lejos al furgón blindado y entra cuando el guardia abre la cámara."
+    },
+    {
+     "lay": "list",
+     "k": "TRUCO",
+     "t": "JASON + LUCIA = MÁS BOLSAS",
+     "b": "Pásale bolsas a tu pareja",
+     "n": "Con Jason y Lucia juntos, pásale bolsas a tu pareja y carga más dinero."
+    },
+    {
+     "lay": "stat",
+     "k": "AL SALIR",
+     "t": "4 ESTRELLAS AL INSTANTE",
+     "b": "Moto rápida y cambio de vehículo",
+     "n": "Al salir tendrás cuatro estrellas. Usa una moto rápida y cambia de vehículo."
+    },
+    {
+     "lay": "hero",
+     "k": "COBRAR",
+     "t": "BILLETES → YASMANI",
+     "b": "Sígueme para más guías",
+     "n": "Luego lleva los billetes a Yasmani para cobrarlos. Sígueme para más guías."
+    }
+   ]
+  },
+  {
+   "id": "B_resena_mejor_consola",
+   "fmt": "h",
+   "formato": "resena",
+   "title": "¿En qué consola se juega mejor GTA 6? PS5 Pro vs PS5 vs Xbox Series X y S",
+   "thumb": [
+    "¿QUÉ CONSOLA?",
+    "PS5 PRO VS XBOX",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "RECOMENDACIÓN",
+     "t": "¿DÓNDE SE JUEGA MEJOR GTA 6?",
+     "b": "PS5 Pro · PS5 · Series X · Series S",
+     "n": "Si todavía no tienes GTA 6, o dudas en qué consola jugarlo, este vídeo es para ti. Comparo las cuatro versiones con los análisis técnicos de Digital Foundry, que es la referencia en esto."
+    },
+    {
+     "lay": "stat",
+     "k": "LO PRIMERO",
+     "t": "30 FPS EN TODAS",
+     "b": "No hay modo de 60 FPS en ninguna consola",
+     "n": "Lo primero que tienes que saber: todas las versiones apuntan a treinta imágenes por segundo. No hay modo de sesenta en ninguna consola, ni siquiera en PS cinco Pro. Así que la diferencia está en la nitidez y en lo estable que se mantiene esa cifra."
+    },
+    {
+     "lay": "stat",
+     "k": "PS5 PRO",
+     "t": "1440p → CASI 4K",
+     "b": "Reescalado PSSR",
+     "n": "Empezamos por la PS cinco Pro. Renderiza a mil cuatrocientos cuarenta pe, como la PS cinco normal, pero usa su reescalado PSSR y la imagen se acerca mucho al cuatro K. Es la versión más nítida."
+    },
+    {
+     "lay": "list",
+     "k": "SOLO EN PS5 PRO",
+     "t": "SOMBRAS CON TRAZADO DE RAYOS",
+     "b": "Y los 30 FPS más estables",
+     "n": "Además, es la única consola con sombras con trazado de rayos, y la que mantiene los treinta más estables. Solo baja un poco, unos segundos, en explosiones muy grandes."
+    },
+    {
+     "lay": "stat",
+     "k": "PS5",
+     "t": "1440p · 30 FPS",
+     "b": "Bajones a los 20 en la acción más intensa",
+     "n": "La PS cinco normal también renderiza a mil cuatrocientos cuarenta pe. La imagen es algo menos fina, y en tiroteos largos o con muchas explosiones cae a la zona de los veinte. En el juego normal apenas se nota."
+    },
+    {
+     "lay": "stat",
+     "k": "XBOX SERIES X",
+     "t": "CASI IGUAL QUE PS5",
+     "b": "1440p · mismo nivel de detalle",
+     "n": "La Xbox Series X va prácticamente a la par con la PS cinco: misma resolución interna, mismos efectos y bajones parecidos en los momentos más pesados."
+    },
+    {
+     "lay": "list",
+     "k": "VENTAJA DE XBOX",
+     "t": "VRR A 120 Hz",
+     "b": "Suaviza los bajones con una tele compatible",
+     "n": "Su ventaja es que permite la tasa de refresco variable a ciento veinte hercios. Si tu tele es compatible, los bajones se notan menos. Actívalo en los ajustes de la consola."
+    },
+    {
+     "lay": "stat",
+     "k": "XBOX SERIES S",
+     "t": "720p → 1080p",
+     "b": "A menudo por debajo de 30 FPS",
+     "n": "La Series S es la más floja. Renderiza a setecientos veinte pe y reescala a unos mil ochenta. Además, a menudo va por debajo de treinta, sobre todo en la acción."
+    },
+    {
+     "lay": "list",
+     "k": "SERIES S",
+     "t": "JUGABLE, PERO RECORTADA",
+     "b": "Menos detalle en sombras, texturas y agua",
+     "n": "Conserva la iluminación con trazado de rayos, pero recorta sombras, texturas y agua. Se puede jugar, pero si tienes otra opción, es la versión menos recomendable."
+    },
+    {
+     "lay": "num",
+     "k": "RANKING",
+     "t": "1 PS5 PRO · 2 PS5 = SERIES X · 4 SERIES S",
+     "b": "Según los análisis de Digital Foundry",
+     "n": "Así queda el ranking: primera, PS cinco Pro. Empatadas detrás, PS cinco y Series X. Y bastante lejos, la Series S."
+    },
+    {
+     "lay": "list",
+     "k": "MI CONSEJO",
+     "t": "NO CAMBIES DE CONSOLA",
+     "b": "Si ya tienes PS5 o Series X, ya lo juegas bien",
+     "n": "Mi consejo: si ya tienes PS cinco o Series X, no hace falta comprar nada. La Pro es lo mejor, pero no es obligatoria. Solo te la plantearía si te importa mucho la nitidez."
+    },
+    {
+     "lay": "hero",
+     "k": "¿Y TÚ?",
+     "t": "¿EN QUÉ CONSOLA JUEGAS?",
+     "b": "Suscríbete a Zona Leonida",
+     "n": "¿Y tú, en qué consola lo juegas? Cuéntamelo en los comentarios, y suscríbete a Zona Leonida para más guías y recomendaciones de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "C_edit_bienvenido_a_leonida",
+   "fmt": "v",
+   "formato": "edit",
+   "title": "Bienvenido a Leonida: las 6 zonas de GTA 6 (edit) #gta6 #shorts",
+   "thumb": [
+    "LEONIDA",
+    "EDIT",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "EDIT",
+     "t": "BIENVENIDO",
+     "b": "",
+     "n": "Bienvenido al estado de Leonida."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA 1",
+     "t": "VICE CITY",
+     "b": "",
+     "n": "Vice City nunca duerme."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA 2",
+     "t": "LEONIDA KEYS",
+     "b": "",
+     "n": "Islas, puentes y mar turquesa."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA 3",
+     "t": "GRASSRIVERS",
+     "b": "",
+     "n": "Pantanos donde mandan los caimanes."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA 4",
+     "t": "PORT GELLHORN",
+     "b": "",
+     "n": "Un puerto que vivió tiempos mejores."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA 5",
+     "t": "AMBROSIA",
+     "b": "",
+     "n": "Campos, fábricas y moteros."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA 6",
+     "t": "MOUNT KALAGA",
+     "b": "",
+     "n": "Bosques, lagos y caminos de tierra."
+    },
+    {
+     "lay": "hero",
+     "k": "LEONIDA",
+     "t": "ATARDECER",
+     "b": "",
+     "n": "Y cada atardecer, una postal."
+    },
+    {
+     "lay": "hero",
+     "k": "JASON Y LUCIA",
+     "t": "DOS VIDAS",
+     "b": "",
+     "n": "Dos vidas. Un solo plan."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA LEONIDA",
+     "t": "¿CUÁL ES TU ZONA?",
+     "b": "Sígueme para más",
+     "n": "¿Cuál es tu zona? Sígueme."
+    }
+   ]
+  }
+ ]
+}
