@@ -1,0 +1,240 @@
+{
+ "fecha": "2026-12-05",
+ "videos": [
+  {
+   "id": "A_guia_fantasma_la_llorona",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "Cómo encontrar a La Llorona en GTA 6: el fantasma de Lummox County #gta6 #shorts",
+   "thumb": [
+    "LA LLORONA",
+    "EL FANTASMA",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "SECRETO",
+     "t": "HAY UN FANTASMA EN GTA 6",
+     "b": "La Llorona · así la encuentras",
+     "n": "En GTA 6 hay un fantasma, y te digo exactamente cómo encontrarlo."
+    },
+    {
+     "lay": "stat",
+     "k": "DÓNDE",
+     "t": "LUMMOX COUNTY",
+     "b": "Carretera al norte de Bret's Killtelligence Provisions",
+     "n": "Ve a Lummox County, al norte de Leonida, a la carretera que sale hacia el norte desde la tienda Bret's Killtelligence Provisions."
+    },
+    {
+     "lay": "stat",
+     "k": "CUÁNDO",
+     "t": "1:00 – 4:00 AM",
+     "b": "Hora del juego",
+     "n": "Tiene que ser de noche, entre la una y las cuatro de la madrugada, hora del juego."
+    },
+    {
+     "lay": "list",
+     "k": "REGLAS",
+     "t": "SOLO · EN COCHE · DESPACIO",
+     "b": "Separa a tu pareja con «Split Up»",
+     "n": "Ve solo: separa a tu pareja desde el menú. Ve en coche y conduce despacio."
+    },
+    {
+     "lay": "hero",
+     "k": "SEÑAL",
+     "t": "NIEBLA VERDE",
+     "b": "Farola verde · el motor se apaga",
+     "n": "Si aparece niebla verde y el motor se apaga, ya está aquí. Ella se sube al capó."
+    },
+    {
+     "lay": "list",
+     "k": "FINAL",
+     "t": "BAJA, LLAMA Y VUELVE A SUBIR",
+     "b": "Llanto en la radio · susto en el asiento",
+     "n": "Bájate y usa la opción de llamarla. Oirás llanto en la radio. Vuelve a subir… y estará en el asiento de al lado."
+    },
+    {
+     "lay": "hero",
+     "k": "PREMIO",
+     "t": "SOLO EL SUSTO",
+     "b": "Sígueme para más secretos",
+     "n": "No da dinero ni trofeo, solo el susto. Puede tardar varias noches. Sígueme para más secretos."
+    }
+   ]
+  },
+  {
+   "id": "B_preguntas_dudas_dos_semanas",
+   "fmt": "h",
+   "formato": "preguntas",
+   "title": "GTA 6: 6 preguntas que todos se hacen tras 2 semanas (60 FPS, PC, parches y más)",
+   "thumb": [
+    "¿60 FPS?",
+    "6 RESPUESTAS",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTAS",
+     "t": "LO QUE TODOS PREGUNTAN",
+     "b": "Dos semanas después del lanzamiento",
+     "n": "Han pasado dos semanas desde que salió GTA 6, y hay preguntas que se repiten sin parar en comentarios, foros y buscadores. Hoy respondo las seis más buscadas, con datos comprobados y sin rumores. Vamos allá."
+    },
+    {
+     "lay": "num",
+     "k": "PREGUNTA 1",
+     "t": "¿HABRÁ MODO 60 FPS?",
+     "b": "La duda número uno",
+     "n": "Pregunta número uno, la que más se repite: ¿va a tener GTA 6 un modo de sesenta imágenes por segundo en consola? Muchos esperaban que la PS5 Pro lo consiguiera."
+    },
+    {
+     "lay": "stat",
+     "k": "RESPUESTA · ROCKSTAR A KOTAKU",
+     "t": "NO: 30 FPS EN TODAS",
+     "b": "Marc Chambers: la CPU no da para más",
+     "n": "La respuesta es no. Marc Chambers, director de producción tecnológica de Rockstar, le explicó a Kotaku que ni siquiera el procesador de la PS5 Pro puede mover la simulación del juego a más imágenes. La potencia extra de la Pro se usa para que se vea mejor, no para ir más rápido. Y quitar el trazado de rayos tampoco lo arregla."
+    },
+    {
+     "lay": "num",
+     "k": "PREGUNTA 2",
+     "t": "¿HAY GTA 6 PARA PC?",
+     "b": "Y qué pasa con los «ports» de internet",
+     "n": "Pregunta número dos: ¿se puede jugar ya en PC? Hay vídeos y webs que dicen que sí."
+    },
+    {
+     "lay": "stat",
+     "k": "RESPUESTA",
+     "t": "NO HAY VERSIÓN OFICIAL",
+     "b": "Take-Two tumbó 3.007 repositorios en GitHub",
+     "n": "No. Rockstar no ha anunciado versión de PC ni fecha. Los proyectos de fans que intentan hacerlo funcionar están siendo retirados: con una sola denuncia de Take-Two, GitHub quitó una red de tres mil siete repositorios. Y cuidado: las descargas que prometen GTA 6 en PC son un cebo habitual para meter virus. No descargues nada de eso."
+    },
+    {
+     "lay": "num",
+     "k": "PREGUNTA 3",
+     "t": "¿CUÁNTA GENTE HAY EN LEONIDA?",
+     "b": "Personajes, edificios y bares",
+     "n": "Pregunta número tres: ¿cómo de grande es el mundo por dentro? ¿Cuánta gente vive en Leonida?"
+    },
+    {
+     "lay": "stat",
+     "k": "ROB NELSON · WASHINGTON POST",
+     "t": "33.000 · 1.000 · 100",
+     "b": "NPC únicos · edificios con interior · bares",
+     "n": "Rob Nelson, de Rockstar, se lo contó al Washington Post: más de treinta y tres mil personajes únicos, más de mil edificios en los que se puede entrar y más de cien bares distintos. Y todos esos personajes pueden iniciar una interacción contigo."
+    },
+    {
+     "lay": "stat",
+     "k": "Y LAS ANIMACIONES",
+     "t": "55.000 → 600.000",
+     "b": "GTA V → GTA 6 · según The New York Times",
+     "n": "Y si te preguntas por qué la gente se mueve tan bien: según Rockstar en The New York Times, los personajes de GTA 6 tienen más de seiscientas mil animaciones. GTA cinco tenía cincuenta y cinco mil, y Red Dead Redemption dos, trescientas mil."
+    },
+    {
+     "lay": "num",
+     "k": "PREGUNTA 4",
+     "t": "¿CUÁNDO LLEGA EL PRÓXIMO PARCHE?",
+     "b": "Hay mucha fecha falsa circulando",
+     "n": "Pregunta número cuatro: ¿cuándo sale el próximo parche? Por redes circulan fechas de todo tipo."
+    },
+    {
+     "lay": "stat",
+     "k": "RESPUESTA",
+     "t": "SIN FECHA OFICIAL",
+     "b": "El último: 01.003.000 · 30 nov · 117 arreglos",
+     "n": "La verdad: Rockstar no ha dado fecha para el siguiente. El más reciente sigue siendo la versión cero uno punto cero cero tres, del treinta de noviembre, con ciento diecisiete arreglos. Si ves una fecha sin fuente oficial, desconfía."
+    },
+    {
+     "lay": "num",
+     "k": "PREGUNTA 5",
+     "t": "¿HABRÁ DLC O EXPANSIÓN?",
+     "b": "Nueva historia, nuevas zonas…",
+     "n": "Pregunta número cinco: ¿tendrá GTA 6 contenido descargable o una expansión de historia?"
+    },
+    {
+     "lay": "stat",
+     "k": "RESPUESTA",
+     "t": "NADA ANUNCIADO",
+     "b": "GTA 6 Online tampoco tiene fecha",
+     "n": "Por ahora, Rockstar no ha anunciado ninguna expansión, y GTA 6 Online sigue sin fecha. Hay reportajes y rumores, pero nada oficial, así que aquí no te lo vendo como hecho."
+    },
+    {
+     "lay": "num",
+     "k": "PREGUNTA 6",
+     "t": "¿HAY MISIONES SIN TIROS?",
+     "b": "Las más difíciles de hacer, según Rockstar",
+     "n": "Y la pregunta número seis, más curiosa: ¿todo en GTA 6 son tiroteos? Pues Rob Nelson contó que las escenas tranquilas, sin violencia, costaron más de hacer que las de acción, como la fiesta de bienvenida de Lucia en el bar Rusty Anchor."
+    },
+    {
+     "lay": "hero",
+     "k": "¿TE QUEDA ALGUNA?",
+     "t": "DÉJALA EN COMENTARIOS",
+     "b": "Suscríbete a Zona Leonida",
+     "n": "Esas son las seis dudas más repetidas. ¿Tienes otra pregunta sobre GTA 6? Déjala en comentarios y la respondo en un próximo vídeo. Y suscríbete a Zona Leonida para más guías y respuestas en español."
+    }
+   ]
+  },
+  {
+   "id": "C_informacion_mejor_juego_del_ano",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "TIME elige GTA 6 como el mejor juego de 2026 #gta6 #shorts",
+   "thumb": [
+    "Nº 1 DEL AÑO",
+    "SEGÚN TIME",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIA",
+     "t": "EL MEJOR JUEGO DE 2026",
+     "b": "Ya empiezan las listas del año",
+     "n": "Ya salen las listas de lo mejor del año, y GTA 6 está arrasando."
+    },
+    {
+     "lay": "stat",
+     "k": "REVISTA TIME",
+     "t": "Nº 1 DE 2026",
+     "b": "Por delante de 007 First Light y Cairn",
+     "n": "La revista TIME lo ha puesto número uno de dos mil veintiséis, por delante de 007 First Light y Cairn."
+    },
+    {
+     "lay": "list",
+     "k": "POR QUÉ",
+     "t": "CRIMINAL PROFESIONAL",
+     "b": "Jason y Lucia en el centro",
+     "n": "Destaca que premia jugar como un criminal profesional, y que la relación de Jason y Lucia es el corazón del juego."
+    },
+    {
+     "lay": "stat",
+     "k": "AGENCIA AP",
+     "t": "Nº 2",
+     "b": "Detrás de The Blood of Dawnwalker",
+     "n": "En la lista de la agencia AP queda segundo, detrás de The Blood of Dawnwalker."
+    },
+    {
+     "lay": "stat",
+     "k": "THE GAME AWARDS",
+     "t": "10 DE DICIEMBRE",
+     "b": "8 nominaciones · el más nominado",
+     "n": "Y el diez de diciembre llegan The Game Awards, donde es el juego con más nominaciones: ocho."
+    },
+    {
+     "lay": "hero",
+     "k": "SEGÚN AP",
+     "t": "EL MEJOR GTA HASTA AHORA",
+     "b": "Acción a la altura de Hollywood",
+     "n": "Y la agencia AP lo llama el mejor GTA hasta la fecha, con acción a la altura de las grandes películas."
+    },
+    {
+     "lay": "hero",
+     "k": "¿Y PARA TI?",
+     "t": "¿GOTY O NO?",
+     "b": "Sígueme para más noticias",
+     "n": "¿Para ti es el juego del año? Cuéntamelo y sígueme para más noticias."
+    }
+   ]
+  }
+ ]
+}
