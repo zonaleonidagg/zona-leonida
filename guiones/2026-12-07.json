@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-07",
+ "videos": [
+  {
+   "id": "A_informacion_disco_circoloco",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6 anuncia un nuevo disco: Vice City Dreamin' #gta6 #shorts",
+   "thumb": [
+    "NUEVO DISCO",
+    "VICE CITY DREAMIN'",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIA",
+     "t": "GTA 6 SACA OTRO DISCO",
+     "b": "Y el primero ya hizo historia",
+     "n": "GTA 6 acaba de anunciar otro disco, y el primero ya hizo historia."
+    },
+    {
+     "lay": "hero",
+     "k": "SE LLAMA",
+     "t": "VICE CITY DREAMIN'",
+     "b": "De CircoLoco Records · Rockstar Newswire, 4 dic",
+     "n": "Se llama Vice City Dreamin', y lo saca CircoLoco Records, el sello de música que Rockstar fundó en dos mil veintiuno."
+    },
+    {
+     "lay": "list",
+     "k": "QUÉ TRAE",
+     "t": "TODA LA EMISORA CIRCOLOCO",
+     "b": "House y techno · Skream · Prospa · ANOTR · PAWSA",
+     "n": "Trae todas las canciones de CircoLoco Records Radio, la emisora de house y techno del juego."
+    },
+    {
+     "lay": "stat",
+     "k": "CUÁNDO",
+     "t": "MARZO 2027",
+     "b": "Primer sencillo ya disponible: «Addicted»",
+     "n": "Sale en marzo de dos mil veintisiete, sin día exacto. El primer sencillo, Addicted, de Larry Latenight, ya se puede escuchar."
+    },
+    {
+     "lay": "stat",
+     "k": "RÉCORD",
+     "t": "Nº1 BILLBOARD 200",
+     "b": "Primera banda sonora de videojuego en lograrlo",
+     "n": "Y el primer disco del juego fue número uno en el Billboard doscientos. Ninguna banda sonora de videojuego lo había conseguido nunca."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA LEONIDA",
+     "t": "¿QUÉ EMISORA ESCUCHAS?",
+     "b": "Sígueme para las noticias de GTA 6",
+     "n": "¿Cuál es tu emisora favorita de GTA 6? Dímelo en los comentarios y sígueme para más noticias."
+    }
+   ]
+  },
+  {
+   "id": "B_guia_ganar_dinero",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "Cómo ganar dinero rápido en GTA 6: los mejores métodos capítulo a capítulo",
+   "thumb": [
+    "$$$ RÁPIDO",
+    "7 MÉTODOS",
+    "GTA 6"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA DE DINERO",
+     "t": "CÓMO HACERTE RICO EN LEONIDA",
+     "b": "Los mejores métodos, capítulo a capítulo",
+     "n": "¿Siempre estás sin dinero en GTA 6? Estos son los métodos que más pagan, ordenados por capítulo, para que sepas qué hacer en cada momento de la historia."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "COCHES PARA MOSES",
+     "b": "Capítulo 2 · Mecánico de Port Gellhorn",
+     "n": "Método uno: robar coches para Moses, el mecánico de Port Gellhorn. Lo conoces en el capítulo dos, y en su misión te da la ganzúa para abrir coches cerrados."
+    },
+    {
+     "lay": "list",
+     "k": "TRUCOS CON MOSES",
+     "t": "VIEJOS · SIN RASTREADOR · SIN GOLPES",
+     "b": "Mira el coche con la app WAINK",
+     "n": "Moses quiere coches viejos y discretos, sin rastreador. Revísalos antes con la app WAINK del móvil, y no los choques, porque cada golpe baja el precio. Paga alrededor de mil dólares por coche, y después tienes que esperar un rato antes de venderle otro."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "CAZA PARA BRET",
+     "b": "Capítulo 2 · Lummox County · solo con Jason",
+     "n": "Método dos: la caza. En el capítulo dos, Jason conoce a Bret, un viejo amigo del ejército que tiene un negocio de caza en Lummox County. Te compra los animales, y paga más por los raros, como jabalíes, osos y caimanes."
+    },
+    {
+     "lay": "stat",
+     "k": "CONSEJO",
+     "t": "DE CIENTOS A MILES $",
+     "b": "Animales en buen estado · los raros valen más",
+     "n": "Cada pieza da desde unos cientos hasta varios miles de dólares. Eso sí: Bret solo acepta animales en buen estado, así que apunta bien."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "DERBI DE DEMOLICIÓN",
+     "b": "Cuando quieras · Ambrosia Raceway · repetible",
+     "n": "Método tres: el derbi de demolición del circuito de Ambrosia. Se puede repetir todas las veces que quieras, y cada carrera dura unos cinco minutos."
+    },
+    {
+     "lay": "stat",
+     "k": "PREMIO POR VICTORIA",
+     "t": "$3.800 – $6.300",
+     "b": "El óvalo paga más que el circuito en ocho",
+     "n": "Cada victoria paga entre tres mil ochocientos y seis mil trescientos dólares. El óvalo paga más que el circuito en forma de ocho. Destroza a los rivales y aguanta hasta el final."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "ROBA A LOS LADRONES",
+     "b": "Cuando quieras · Atracos, joyerías y furgones en marcha",
+     "n": "Método cuatro: robar a los ladrones. Por Leonida hay crímenes en directo: atracos a bancos, robos de joyerías o furgones blindados. Si llegas antes que la policía, el botín es tuyo."
+    },
+    {
+     "lay": "stat",
+     "k": "BOTÍN",
+     "t": "$1.000 – $15.000",
+     "b": "Escucha sirenas, alarmas y disparos",
+     "n": "Así se sacan entre mil y quince mil dólares. Escucha sirenas, alarmas y disparos, ve con tu pareja para cargar más bolsas y vende el botín en el perista."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "COCHES DE LUJO PARA RANDY",
+     "b": "Capítulo 3 · Más caros · paga mucho más que Moses",
+     "n": "Método cinco: en el capítulo tres conoces a Randy, que compra coches más llamativos y caros. Paga mucho más que Moses, así que en cuanto lo desbloquees, cámbiate a los coches de lujo."
+    },
+    {
+     "lay": "num",
+     "k": "6",
+     "t": "TIENDAS POR LA PUERTA DE ATRÁS",
+     "b": "Capítulo 3 · Con la pistola de ganzúas",
+     "n": "Método seis: en el capítulo tres consigues la pistola de ganzúas, que abre puertas sin hacer saltar la alarma. Entra por la puerta trasera de las tiendas, borra las cámaras, busca el código de la caja fuerte y vacía las vitrinas."
+    },
+    {
+     "lay": "num",
+     "k": "7",
+     "t": "VUELOS DE PETE",
+     "b": "Capítulo 4 · Solo Jason · lanzamientos con tiempo límite",
+     "n": "Método siete: Pete, el piloto. Desde el capítulo cuatro llama a Jason para hacer entregas desde su avioneta: lanzas paquetes en varios puntos de Leonida antes de que se acabe el tiempo."
+    },
+    {
+     "lay": "stat",
+     "k": "PAGO POR VUELO",
+     "t": "$10.000 – $20.000",
+     "b": "Pocos minutos de vuelo · planea la ruta",
+     "n": "Cada vuelo paga entre diez mil y veinte mil dólares en pocos minutos. Planea la ruta antes de despegar y será de lo más rentable del juego."
+    },
+    {
+     "lay": "hero",
+     "k": "ÚLTIMO CONSEJO",
+     "t": "GUARDA EL DINERO EN EL BANCO",
+     "b": "Suscríbete a Zona Leonida",
+     "n": "Y lo más importante: deposita el dinero en un cajero o en la app BuckMe, porque si mueres o te arrestan pierdes lo que llevas encima. ¿Cuál es tu método favorito? Dímelo en los comentarios y suscríbete a Zona Leonida para más guías."
+    }
+   ]
+  },
+  {
+   "id": "C_preguntas_modo_foto",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿GTA 6 tiene modo foto? Sí, y así se abre #gta6 #shorts",
+   "thumb": [
+    "MODO FOTO",
+    "¿EXISTE?",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿GTA 6 TIENE MODO FOTO?",
+     "b": "Mucha gente no lo encuentra",
+     "n": "¿GTA 6 tiene modo foto? Sí, pero mucha gente no lo encuentra."
+    },
+    {
+     "lay": "hero",
+     "k": "SE LLAMA",
+     "t": "PHOTO STUDIO",
+     "b": "Disponible desde el principio",
+     "n": "Se llama Photo Studio, y lo tienes desde el principio del juego, sin desbloquear nada."
+    },
+    {
+     "lay": "list",
+     "k": "CÓMO SE ABRE",
+     "t": "PAUSA → PHOTO STUDIO",
+     "b": "Options en PS5 · Menú en Xbox",
+     "n": "Pon el juego en pausa y elige Photo Studio en el menú. Funciona incluso en las escenas de la historia, aunque con menos opciones."
+    },
+    {
+     "lay": "list",
+     "k": "QUÉ PUEDES HACER",
+     "t": "POSES · LUCES · FILTROS · DESENFOQUE",
+     "b": "Y ocultar a tu personaje",
+     "n": "Puedes cambiar la pose, añadir luces de colores, poner filtros, desenfocar el fondo y hasta ocultar a tu personaje."
+    },
+    {
+     "lay": "stat",
+     "k": "LO QUE NO PUEDES",
+     "t": "NI HORA NI CLIMA",
+     "b": "Y en Snapmatic solo puedes mirar",
+     "n": "Lo que no puedes es cambiar la hora ni el clima. Y en la app Snapmatic del móvil puedes ver y dar me gusta a fotos, pero no publicar las tuyas."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA LEONIDA",
+     "t": "ENSÉÑAME TU MEJOR FOTO",
+     "b": "Sígueme para más dudas resueltas",
+     "n": "¿Ya has sacado alguna foto épica? Sígueme para más dudas de GTA 6 resueltas."
+    }
+   ]
+  }
+ ]
+}
