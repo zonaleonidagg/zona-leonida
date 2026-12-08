@@ -1,0 +1,62 @@
+{
+ "fecha": "2026-12-08",
+ "videos": [
+  {
+   "id": "A_preguntas_vaciar_lago_kalaga",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Se puede VACIAR un lago en GTA 6? Sí, y esconde un arma única #gta6 #shorts",
+   "thumb": ["¿VACIAR EL LAGO?", "ARMA ÚNICA", "SHORT"],
+   "slides": [
+    {"lay": "hero", "k": "PREGUNTA", "t": "¿SE PUEDE VACIAR UN LAGO?", "b": "En GTA 6, sí", "n": "¿Se puede vaciar un lago en GTA 6? Pues sí, y en el fondo te espera un premio."},
+    {"lay": "stat", "k": "DÓNDE", "t": "PRESA DAWSON", "b": "Embalse de Kalaga · Mount Kalaga", "n": "Ve a la presa Dawson, en el embalse de Kalaga, dentro del parque nacional de Mount Kalaga."},
+    {"lay": "list", "k": "CÓMO ENTRAR", "t": "POR EL TEJADO", "b": "Valla · generador amarillo · trampilla", "n": "La puerta de la caseta de control está cerrada. Salta la valla, sube al tejado por el generador amarillo y baja por la trampilla."},
+    {"lay": "list", "k": "EN EL PANEL", "t": "NIVEL BAJO + PALANCA", "b": "Luego duerme varios días", "n": "En el panel elige el nivel bajo y tira de la palanca. El agua tarda varios días del juego en irse, así que duerme y mira el nivel en el mapa."},
+    {"lay": "stat", "k": "EL PREMIO", "t": "PATRIARCH DRX", "b": "Pistola única · 21 balas · y un sombrero", "n": "En la orilla suroeste, junto a un coche viejo hundido, está la Patriarch DRX, una pistola única con cargador de veintiuna balas. Y en una maleta roja, un sombrero."},
+    {"lay": "hero", "k": "TRUCO", "t": "O VE NADANDO", "b": "Ojo con los caimanes", "n": "Truco: no hace falta vaciarlo, puedes llegar nadando hasta el coche. Eso sí, cuidado con los caimanes. Sígueme para más secretos."}
+   ]
+  },
+  {
+   "id": "B_guia_perder_policia",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "Cómo perder a la policía en GTA 6: qué significa cada icono y cómo quitarlo",
+   "thumb": ["ADIÓS POLICÍA", "CADA ICONO", "GTA 6"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "CÓMO PERDER A LA POLICÍA", "b": "Todo lo que funciona, paso a paso", "n": "En GTA 6 no basta con correr más que la policía, porque te recuerdan: tu coche, tu ropa, tu cara y hasta con quién vas. En este vídeo te explico cómo funciona y cómo quitártelos de encima, paso a paso."},
+    {"lay": "list", "k": "LO NUEVO", "t": "LA POLICÍA TE RECUERDA", "b": "Iconos rojos bajo las estrellas", "n": "Lo primero: debajo de las estrellas de búsqueda, arriba a la derecha, aparecen iconos rojos. Cada uno es algo que la policía sabe de ti, y cada uno se quita de una forma distinta. Si ves tres iconos, tienes que hacer tres cosas."},
+    {"lay": "num", "k": "1", "t": "ROMPE LA LÍNEA DE VISIÓN", "b": "Callejones · túneles · aparcamientos", "n": "Paso uno: rompe la línea de visión. Métete por calles secundarias, callejones, túneles o aparcamientos. Mientras te vean, no hay nada que hacer."},
+    {"lay": "num", "k": "2", "t": "SAL DE LA ZONA DE BÚSQUEDA", "b": "Pasa el cursor por encima en el mapa", "n": "Paso dos: sal de la zona de búsqueda que aparece en el mapa. Si pasas el cursor por encima, el juego te dice qué sabe la policía: si conoce tu vehículo, tu aspecto o tu ropa."},
+    {"lay": "num", "k": "3", "t": "LIMPIA CADA ICONO", "b": "Uno por uno", "n": "Paso tres, el más importante: limpiar los iconos. Vamos uno por uno."},
+    {"lay": "list", "k": "ICONO DEL COCHE", "t": "PÍNTALO O CAMBIA DE COCHE", "b": "Taller de pintura, o coge otro sin testigos", "n": "Icono del coche: la policía conoce tu vehículo. Llévalo a pintar a un taller, o déjalo y coge otro donde nadie te vea."},
+    {"lay": "list", "k": "ICONO DE LA PERSONA", "t": "CAMBIA TU CARA", "b": "Gorra · gafas · máscara · peinado", "n": "Icono de la persona: conocen tu aspecto. Quítate la gorra o las gafas, o póntelas si no las llevabas. Y mejor todavía: usa una máscara durante el golpe."},
+    {"lay": "list", "k": "ICONO DE LA PERCHA", "t": "CAMBIA DE ROPA", "b": "Conjuntos guardados en el maletero", "n": "Icono de la percha: conocen tu ropa. Cámbiate el conjunto entero. Desde el armario de tu casa puedes guardar conjuntos en el maletero de tu coche personal, y también puedes cambiarte en tiendas de ropa o en el gimnasio."},
+    {"lay": "list", "k": "ICONO DE LA PAREJA", "t": "SEPARA A JASON Y LUCIA", "b": "Os buscan juntos", "n": "Icono de la pareja: buscan a Jason y a Lucia juntos. Separaos, y que cada uno se vaya por su lado."},
+    {"lay": "list", "k": "DOS MÁS", "t": "GUARDA EL ARMA · BORRA LA GRABACIÓN", "b": "Arma en mano · cámara de seguridad", "n": "Y dos más. Si sale el icono del arma, guárdala. Y si te grabó una cámara de seguridad, destruye la grabación en el propio local, porque cambiarte de ropa no la borra."},
+    {"lay": "stat", "k": "CUIDADO", "t": "ZONA CALIENTE", "b": "No vuelvas con el mismo coche ni la misma ropa", "n": "Ojo: aunque escapes, el barrio queda marcado durante un tiempo. Si vuelves con el mismo coche o la misma ropa, te pueden reconocer y empieza otra persecución."},
+    {"lay": "list", "k": "MI TRUCO", "t": "PREPÁRATE ANTES DEL GOLPE", "b": "Gorra y gafas puestas · ropa de repuesto", "n": "Mi truco: antes de un golpe, ponte gorra y gafas, y lleva ropa de repuesto en el maletero. Al escapar te lo quitas todo y en unos segundos eres otra persona."},
+    {"lay": "stat", "k": "6 ESTRELLAS", "t": "AQUÍ NO VALE ESCAPAR", "b": "Mejor no pasar de 5 estrellas", "n": "Y una advertencia: con seis estrellas, salir de la zona ya no termina la persecución. Lo mejor es no pasar nunca de cinco."},
+    {"lay": "hero", "k": "¿Y TÚ?", "t": "¿CUÁL ES TU RÉCORD DE ESTRELLAS?", "b": "Suscríbete a Zona Leonida", "n": "¿Cuál es tu récord de estrellas? Cuéntamelo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6."}
+   ]
+  },
+  {
+   "id": "C_edit_tormentas_leonida",
+   "fmt": "v",
+   "formato": "edit",
+   "title": "Tormentas, niebla y huracanes en GTA 6 (edit) #gta6 #shorts",
+   "thumb": ["TORMENTA", "EDIT", "GTA 6"],
+   "slides": [
+    {"lay": "hero", "k": "EDIT", "t": "TORMENTA", "b": "", "n": "Se acerca una tormenta a Leonida."},
+    {"lay": "hero", "k": "CIELO", "t": "NUBES REALES", "b": "", "n": "Nubes que se forman de verdad."},
+    {"lay": "hero", "k": "AIRE", "t": "VIENTO", "b": "", "n": "El viento mueve el pelo y el mar."},
+    {"lay": "hero", "k": "AGUA", "t": "LLUVIA", "b": "", "n": "La lluvia deja charcos en Vice City."},
+    {"lay": "hero", "k": "DESPUÉS", "t": "ARCOÍRIS", "b": "", "n": "Y después, un arcoíris."},
+    {"lay": "hero", "k": "AMANECER", "t": "NIEBLA", "b": "", "n": "Mañanas de niebla espesa."},
+    {"lay": "hero", "k": "TROPICAL", "t": "TORMENTA TROPICAL", "b": "", "n": "Tormentas que cruzan todo el mapa."},
+    {"lay": "hero", "k": "NIVEL MÁXIMO", "t": "HURACÁN", "b": "", "n": "Y lo más bestia: el huracán."},
+    {"lay": "hero", "k": "SECRETO", "t": "LO DESBLOQUEA FREDDIE", "b": "Misión secundaria · North Leonard County", "n": "Se desbloquea con la misión de Freddie."},
+    {"lay": "hero", "k": "ZONA LEONIDA", "t": "¿YA VISTE LLOVER?", "b": "Sígueme para más", "n": "¿Ya viste llover? Sígueme."}
+   ]
+  }
+ ]
+}

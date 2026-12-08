@@ -56,7 +56,10 @@
   "Errores: glitch de dinero de la bolsa del botín (agacharse, soltar desde rueda de objetos, girar cámara, recoger; suma el valor; tope tras varias vueltas; sobrevivió al parche 01.003.000)",
   "Disco Vice City Dreamin' de CircoLoco Records (anuncio Newswire 4 dic, marzo 2027, toda la emisora CircoLoco Records Radio, sencillo Addicted de Larry Latenight; The Album nº1 Billboard 200, primera banda sonora de videojuego)",
   "Guía: cómo ganar dinero por capítulos (Moses cap. 2 ~$1.000 sin rastreador, Bret caza cap. 2, derbi Ambrosia $3.800–6.300, robar a ladrones $1.000–15.000, Randy coches de lujo cap. 3, tiendas con pistola de ganzúas cap. 3, vuelos de Pete cap. 4 $10.000–20.000, depositar en cajero/BuckMe)",
-  "Preguntas: ¿GTA 6 tiene modo foto? (Photo Studio desde la pausa, desde el inicio, poses/luces/filtros/desenfoque/ocultar personaje, no cambia hora ni clima, Snapmatic solo para mirar)"
+  "Preguntas: ¿GTA 6 tiene modo foto? (Photo Studio desde la pausa, desde el inicio, poses/luces/filtros/desenfoque/ocultar personaje, no cambia hora ni clima, Snapmatic solo para mirar)",
+  "Preguntas: ¿se puede vaciar un lago? (embalse de Kalaga, presa Dawson, tejado+trampilla, panel en bajo+palanca, varios días; pistola única Patriarch DRX 21 balas + sombrero en maleta roja, orilla suroeste; también nadando; caimanes)",
+  "Guía: cómo perder a la policía (iconos rojos: coche, aspecto, ropa, pareja, arma, cámara; romper visión, salir de la zona de búsqueda, pintar/cambiar coche, gorra/gafas/máscara, ropa del maletero, separar a Jason y Lucia, borrar grabación, zona caliente, 6 estrellas no vale escapar)",
+  "Edit: clima de Leonida (nubes, viento, lluvia/charcos, arcoíris, niebla, tormentas tropicales, huracanes desbloqueados con la misión de Freddie)"
  ],
  "formatos": [
   {
@@ -263,6 +266,21 @@
    "fecha": "2026-12-07",
    "hueco": "C",
    "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hueco": "A",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-08",
+   "hueco": "C",
+   "formato": "edit"
   }
  ]
 }
