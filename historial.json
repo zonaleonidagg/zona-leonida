@@ -59,7 +59,10 @@
   "Preguntas: ¿GTA 6 tiene modo foto? (Photo Studio desde la pausa, desde el inicio, poses/luces/filtros/desenfoque/ocultar personaje, no cambia hora ni clima, Snapmatic solo para mirar)",
   "Preguntas: ¿se puede vaciar un lago? (embalse de Kalaga, presa Dawson, tejado+trampilla, panel en bajo+palanca, varios días; pistola única Patriarch DRX 21 balas + sombrero en maleta roja, orilla suroeste; también nadando; caimanes)",
   "Guía: cómo perder a la policía (iconos rojos: coche, aspecto, ropa, pareja, arma, cámara; romper visión, salir de la zona de búsqueda, pintar/cambiar coche, gorra/gafas/máscara, ropa del maletero, separar a Jason y Lucia, borrar grabación, zona caliente, 6 estrellas no vale escapar)",
-  "Edit: clima de Leonida (nubes, viento, lluvia/charcos, arcoíris, niebla, tormentas tropicales, huracanes desbloqueados con la misión de Freddie)"
+  "Edit: clima de Leonida (nubes, viento, lluvia/charcos, arcoíris, niebla, tormentas tropicales, huracanes desbloqueados con la misión de Freddie)",
+  "Guía: cabaña Evergreen Cabin (lago Tallaloko, East Lummox County; capítulo 2; foto a correos de Zanda Burg en base BURG submarina y de Marcus Fielding en Poppers Convenience de Watson Bay; código 7304; cuchillo Tallaloko + más de 60.000 $ en joyas; ir de noche)",
+  "Reseña: prensa 99 vs jugadores 5,6 (Metacritic 99 PS5/Xbox, OpenCritic ≥98; nota de usuarios 5,2→5,6→5–6; PS Store 4,8/5; review bombing y guerra de fans con Ocarina of Time; quejas reales: 30 FPS, bugs, comienzo lento; a quién le gusta)",
+  "Parche 01.003.001 (8 dic, ~600 MB PS5: Fully Catered, Power Play, The Cartel Heist, autoguardado, nivel de búsqueda, personajes invisibles/fusionados, taller de Joey, móvil atraviesa el mapa, calima, LOD; sin contenido nuevo)"
  ],
  "formatos": [
   {
@@ -281,6 +284,21 @@
    "fecha": "2026-12-08",
    "hueco": "C",
    "formato": "edit"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hueco": "B",
+   "formato": "resena"
+  },
+  {
+   "fecha": "2026-12-09",
+   "hueco": "C",
+   "formato": "informacion"
   }
  ]
 }
