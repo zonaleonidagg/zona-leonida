@@ -1,0 +1,59 @@
+{
+ "fecha": "2026-12-10",
+ "videos": [
+  {
+   "id": "A_guia_tesoros_kenton",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "Tesoros hundidos en GTA 6: cómo bucear y encontrarlos #gta6 #shorts",
+   "thumb": ["TESOROS", "BAJO EL MAR", "SHORT"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "TESOROS BAJO EL MAR", "b": "Barcos hundidos en los Cayos", "n": "GTA 6 esconde barcos hundidos llenos de tesoros, y así empiezas a buscarlos."},
+    {"lay": "stat", "k": "SE DESBLOQUEA CON", "t": "ISLAND DREAMS", "b": "Capítulo 1 · misión de Jason", "n": "Primero juega Island Dreams, una misión de Jason del capítulo uno. Ahí aprendes a bucear."},
+    {"lay": "num", "k": "1", "t": "VE AL ICONO KR", "b": "La tienda de Kenton · Key Lento", "n": "Paso uno: después Kenton te llama. Ve al icono verde KR en Key Lento y acepta el encargo."},
+    {"lay": "num", "k": "2", "t": "EL EQUIPO ESTÁ EN EL BARCO", "b": "Botella, máscara y aletas · no se compra", "n": "Paso dos: ve en barco al punto marcado. El equipo de buceo está en la parte de atrás del barco, no hay que comprarlo."},
+    {"lay": "num", "k": "3", "t": "DETECTOR DE METALES", "b": "Barre la arena junto al barco hundido", "n": "Paso tres: saca el detector de metales y barre la arena alrededor del barco hundido. La señal te guía hasta cada pieza."},
+    {"lay": "num", "k": "4", "t": "ENTRÉGASELO A KENTON", "b": "Y espera su siguiente aviso", "n": "Paso cuatro: lleva lo que encuentres a Kenton y él te avisa del siguiente lugar."},
+    {"lay": "hero", "k": "CONSEJO", "t": "CUENTA PARA EL 100 %", "b": "Y puedes hacerlo tras la historia", "n": "Cuenta para el cien por cien y puedes hacerlo incluso después de la historia. Sígueme para más guías."}
+   ]
+  },
+  {
+   "id": "B_informacion_game_awards_hoy",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "GTA 6 en The Game Awards HOY: sus 8 nominaciones, rivales y a qué hora verlo",
+   "thumb": ["8 NOMINACIONES", "¿GANA HOY?", "GTA 6"],
+   "slides": [
+    {"lay": "hero", "k": "HOY", "t": "GTA 6 EN THE GAME AWARDS", "b": "Esta noche · 10 de diciembre", "n": "Esta noche se celebran The Game Awards, los premios más vistos de los videojuegos, y GTA 6 llega como gran favorito. Te cuento todo lo que tienes que saber antes de la gala."},
+    {"lay": "stat", "k": "NOMINACIONES", "t": "8", "b": "El juego más nominado de 2026", "n": "GTA 6 tiene ocho nominaciones. Es el juego más nominado de toda la edición, por delante de cualquier otro lanzamiento del año."},
+    {"lay": "list", "k": "LA GRANDE", "t": "JUEGO DEL AÑO", "b": "007 First Light · Control Resonant · Phantom Blade Zero · Resident Evil Requiem · Zelda: Ocarina of Time", "n": "La categoría más importante es juego del año. Sus rivales son 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem y el nuevo Zelda Ocarina of Time."},
+    {"lay": "list", "k": "DIRECCIÓN Y GUION", "t": "DIRECCIÓN · NARRATIVA", "b": "Rivales: Control Resonant, Pragmata, The Blood of Dawnwalker...", "n": "También compite en mejor dirección de juego, frente a Control Resonant, Phantom Blade Zero, Pragmata y Resident Evil Requiem. Y en mejor narrativa, donde además aparecen 007 First Light y The Blood of Dawnwalker."},
+    {"lay": "list", "k": "ARTE Y SONIDO", "t": "ARTE · MÚSICA · AUDIO", "b": "Tres categorías técnicas", "n": "Tiene otras tres nominaciones técnicas: mejor dirección de arte, mejor banda sonora y música, y mejor diseño de audio. Ahí se cruza con juegos como Ace Combat ocho, Mouse P.I. For Hire o Star Wars Galactic Racer."},
+    {"lay": "stat", "k": "MEJOR ACTUACIÓN", "t": "MANNI L. PEREZ", "b": "La actriz de Lucia", "n": "Manni L. Perez, la actriz que da vida a Lucia, está nominada a mejor actuación. Compite con intérpretes de Resident Evil Requiem, Marvel's Wolverine, 007 First Light y Saros."},
+    {"lay": "list", "k": "LA OCTAVA", "t": "MEJOR ACCIÓN Y AVENTURA", "b": "Otra vez contra 007, Control, Pragmata, RE y Zelda", "n": "Y la octava nominación es mejor juego de acción y aventura, otra vez frente a 007, Control, Pragmata, Resident Evil y Zelda."},
+    {"lay": "list", "k": "VOTO DEL PÚBLICO", "t": "PLAYERS' VOICE", "b": "GTA 6 · Pragmata · RE Requiem · Zelda · Wuthering Waves", "n": "Aparte está el premio del público, Players' Voice. GTA 6 llegó a la final de cinco junto a Pragmata, Resident Evil Requiem, Zelda Ocarina of Time y Wuthering Waves. La votación cerró ayer y el ganador se anuncia esta noche."},
+    {"lay": "hero", "k": "EN DIRECTO", "t": "JUSTICE TOCA GTA 6", "b": "Primera vez sobre un escenario", "n": "Y hay sorpresa musical. El dúo francés Justice, autor de la música original del juego, tocará en directo The Music of Grand Theft Auto VI. Será la primera vez que interpretan estos temas en un escenario."},
+    {"lay": "stat", "k": "Y MAÑANA", "t": "ORIGINAL SCORE", "b": "Sale el 11 de diciembre", "n": "Y llega justo un día antes de que salga la banda sonora original de Justice, el once de diciembre."},
+    {"lay": "stat", "k": "A QUÉ HORA", "t": "7:30 PM", "b": "Hora del este · igual en Bogotá y Lima", "n": "¿A qué hora? La transmisión arranca a las siete y media de la noche, hora del este de Estados Unidos. Es la misma hora en Bogotá y en Lima. En Ciudad de México, a las seis y media, y en España, a la una y media de la madrugada."},
+    {"lay": "list", "k": "DÓNDE VERLO", "t": "GRATIS EN DIRECTO", "b": "YouTube · Twitch · X · Kick · Facebook · Instagram", "n": "Se puede ver gratis en YouTube, Twitch, X, Kick, Facebook e Instagram."},
+    {"lay": "hero", "k": "¿Y TÚ?", "t": "¿CUÁNTOS GANA?", "b": "Suscríbete a Zona Leonida", "n": "¿Cuántos premios crees que se lleva GTA 6 esta noche? Déjalo en los comentarios, y suscríbete a Zona Leonida para no perderte los resultados."}
+   ]
+  },
+  {
+   "id": "C_meme_conducir_legal",
+   "fmt": "v",
+   "formato": "meme",
+   "title": "Nadie conduce así en GTA 6... excepto yo #gta6 #shorts",
+   "thumb": ["SEMÁFORO EN ROJO", "YO EN GTA 6", "MEME"],
+   "slides": [
+    {"lay": "hero", "k": "MEME", "t": "CONDUCIR EN GTA 6", "b": "Expectativa vs realidad", "n": "Conducir en GTA 6 no es lo que esperabas."},
+    {"lay": "hero", "k": "NADIE:", "t": "YO EN GTA 6:", "b": "Parado en rojo con el intermitente puesto", "n": "Nadie. Yo en GTA 6: parado en el semáforo en rojo, con el intermitente puesto."},
+    {"lay": "hero", "k": "EL PASAJERO", "t": "¡ACELERA!", "b": "Yo: mirando a los dos lados", "n": "El pasajero de la misión: ¡acelera! Yo: mirando a los dos lados antes de cruzar."},
+    {"lay": "hero", "k": "NO SOY EL ÚNICO", "t": "LE PASA A PC GAMER", "b": "Un redactor no deja de cumplir las normas", "n": "Y no soy el único: un redactor de PC Gamer confesó que no puede dejar de respetar las normas de tráfico."},
+    {"lay": "stat", "k": "MIENTRAS TANTO", "t": "64 MINUTOS", "b": "Un camión cruzado en la autopista", "n": "Mientras tanto, un jugador dejó un camión cruzado en la autopista durante sesenta y cuatro minutos."},
+    {"lay": "hero", "k": "LOS NPC", "t": "PI, PI... Y A ESPERAR", "b": "Ni un solo drama", "n": "¿Y los conductores? Unos pitidos, y a esperar con toda la calma del mundo."},
+    {"lay": "hero", "k": "CONCLUSIÓN", "t": "MÁS PACIENCIA QUE YO", "b": "Leonida es otro nivel", "n": "Los conductores de Leonida tienen más paciencia que yo en un atasco. Sígueme para más memes."}
+   ]
+  }
+ ]
+}

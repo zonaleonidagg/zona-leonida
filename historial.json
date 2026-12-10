@@ -62,7 +62,10 @@
   "Edit: clima de Leonida (nubes, viento, lluvia/charcos, arcoíris, niebla, tormentas tropicales, huracanes desbloqueados con la misión de Freddie)",
   "Guía: cabaña Evergreen Cabin (lago Tallaloko, East Lummox County; capítulo 2; foto a correos de Zanda Burg en base BURG submarina y de Marcus Fielding en Poppers Convenience de Watson Bay; código 7304; cuchillo Tallaloko + más de 60.000 $ en joyas; ir de noche)",
   "Reseña: prensa 99 vs jugadores 5,6 (Metacritic 99 PS5/Xbox, OpenCritic ≥98; nota de usuarios 5,2→5,6→5–6; PS Store 4,8/5; review bombing y guerra de fans con Ocarina of Time; quejas reales: 30 FPS, bugs, comienzo lento; a quién le gusta)",
-  "Parche 01.003.001 (8 dic, ~600 MB PS5: Fully Catered, Power Play, The Cartel Heist, autoguardado, nivel de búsqueda, personajes invisibles/fusionados, taller de Joey, móvil atraviesa el mapa, calima, LOD; sin contenido nuevo)"
+  "Parche 01.003.001 (8 dic, ~600 MB PS5: Fully Catered, Power Play, The Cartel Heist, autoguardado, nivel de búsqueda, personajes invisibles/fusionados, taller de Joey, móvil atraviesa el mapa, calima, LOD; sin contenido nuevo)",
+  "Guía: tesoros hundidos con Kenton (Island Dreams cap. 1 de Jason, icono KR en Key Lento, equipo de buceo en la popa del barco, detector de metales en la arena, entregar a Kenton, cuenta para el 100 %, también tras la historia)",
+  "The Game Awards 2026 (10 dic): 8 nominaciones de GTA 6 y rivales, Manni L. Perez como Lucia, Players' Voice final de 5, Justice toca The Music of GTA VI, 7:30 PM ET, dónde verlo",
+  "Meme: conducir legal en GTA 6 (semáforo en rojo con intermitente, pasajero pide acelerar, redactor de PC Gamer que respeta las normas, camión 64 minutos en la autopista y NPC esperando)"
  ],
  "formatos": [
   {
@@ -299,6 +302,21 @@
    "fecha": "2026-12-09",
    "hueco": "C",
    "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hueco": "B",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-10",
+   "hueco": "C",
+   "formato": "meme"
   }
  ]
 }
