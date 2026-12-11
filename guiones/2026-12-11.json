@@ -1,0 +1,233 @@
+{
+ "fecha": "2026-12-11",
+ "videos": [
+  {
+   "id": "A_informacion_goty_game_awards",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6 es el Juego del Año: ganó 8 premios en The Game Awards #gta6 #shorts",
+   "thumb": [
+    "JUEGO DEL AÑO",
+    "8 PREMIOS",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "ÚLTIMA HORA",
+     "t": "GTA 6 ES EL JUEGO DEL AÑO",
+     "b": "The Game Awards 2026",
+     "n": "Ya es oficial: GTA 6 es el juego del año en The Game Awards."
+    },
+    {
+     "lay": "stat",
+     "k": "PREMIOS ANOCHE",
+     "t": "8 DE 9",
+     "b": "Siete del jurado + el voto del público",
+     "n": "Se llevó ocho premios: siete del jurado y el Players' Voice, el que vota el público."
+    },
+    {
+     "lay": "list",
+     "k": "LOS GRANDES",
+     "t": "DIRECCIÓN · NARRATIVA · ACCIÓN",
+     "b": "Mejor dirección · mejor narrativa · mejor acción y aventura",
+     "n": "Ganó mejor dirección, mejor narrativa y mejor juego de acción y aventura."
+    },
+    {
+     "lay": "list",
+     "k": "Y EL SONIDO",
+     "t": "MÚSICA · AUDIO",
+     "b": "Banda sonora y diseño de audio",
+     "n": "También mejor banda sonora y mejor diseño de audio."
+    },
+    {
+     "lay": "stat",
+     "k": "MEJOR ACTUACIÓN",
+     "t": "MANNI L. PEREZ",
+     "b": "La actriz de Lucia",
+     "n": "Y Manni L. Perez, la actriz de Lucia, ganó mejor actuación."
+    },
+    {
+     "lay": "stat",
+     "k": "LA ÚNICA QUE PERDIÓ",
+     "t": "DIRECCIÓN DE ARTE",
+     "b": "Ganó Zelda: Ocarina of Time",
+     "n": "La única que perdió fue dirección de arte, que fue para el nuevo Zelda Ocarina of Time."
+    },
+    {
+     "lay": "hero",
+     "k": "¿MERECIDO?",
+     "t": "PRIMER GOTY DE ROCKSTAR",
+     "b": "En The Game Awards",
+     "n": "Es el primer juego del año de Rockstar en estos premios. ¿Merecido? Comenta y sígueme."
+    }
+   ]
+  },
+  {
+   "id": "B_guia_platino_trofeos",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "Cómo sacar el PLATINO de GTA 6: los 55 trofeos y la ruta paso a paso",
+   "thumb": [
+    "PLATINO",
+    "55 TROFEOS",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "EL PLATINO DE GTA 6",
+     "b": "55 trofeos · ruta paso a paso",
+     "n": "¿Quieres el platino de GTA 6? En este vídeo te explico cuántos trofeos hay, cuánto tiempo vas a necesitar, qué es lo más difícil y el orden más cómodo para no perder horas dando vueltas por Leonida."
+    },
+    {
+     "lay": "stat",
+     "k": "EN TOTAL",
+     "t": "55 TROFEOS",
+     "b": "1 platino · 2 oro · 6 plata · 46 bronce",
+     "n": "Hay cincuenta y cinco trofeos: un platino, dos de oro, seis de plata y cuarenta y seis de bronce. Todos se sacan en solitario, sin nada online."
+    },
+    {
+     "lay": "stat",
+     "k": "CUÁNTO TARDAS",
+     "t": "≈ 200 HORAS",
+     "b": "Dificultad 4/10 · una sola partida",
+     "n": "Según las guías de PowerPyx y KeenGamer, se tarda unas doscientas horas. No es difícil: basta con una sola partida y el juego no tiene niveles de dificultad."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "NADA DE TRUCOS",
+     "b": "Desactivan trofeos y guardado",
+     "n": "Lo más importante: no uses trucos. Si activas uno, se desactivan los trofeos y el guardado en esa sesión."
+    },
+    {
+     "lay": "hero",
+     "k": "BUENA NOTICIA",
+     "t": "CASI NADA SE PIERDE",
+     "b": "Puedes completar todo tras la historia",
+     "n": "La buena noticia es que casi nada se puede perder. Lo que te quede pendiente lo puedes terminar después de la historia."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "LA HISTORIA Y LO OPCIONAL",
+     "b": "60–80 horas",
+     "n": "Paso uno: juega la historia y haz las misiones opcionales cuando aparezcan. Son entre sesenta y ochenta horas, y te dan muchos trofeos automáticos. Acabar la misión final da uno de los dos oros."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "ESCANEA TODO",
+     "b": "WAiNK · coches · animales",
+     "n": "Paso dos: mientras juegas, usa la app WAiNK en todos los sitios que puedas, descubre coches y estudia los animales que veas. El trofeo de plata You WAiNKer pide usarla en cien lugares."
+    },
+    {
+     "lay": "list",
+     "k": "PLATAS DE HABILIDAD",
+     "t": "ACROBACIAS · TIRO",
+     "b": "250 acrobacias · 42 oros en el campo de tiro",
+     "n": "Hay dos platas que piden práctica: Cunning Stunts, completar doscientas cincuenta acrobacias distintas, y The Shootist, conseguir el oro en las cuarenta y dos pruebas de los campos de tiro."
+    },
+    {
+     "lay": "list",
+     "k": "MÁS PLATAS",
+     "t": "CÁMARAS · CARTAS · EXTRAÑOS",
+     "b": "5 cámaras acorazadas · 3 colecciones · misiones de extraños",
+     "n": "Otras platas: Maximum Withdrawal, robar cinco cámaras acorazadas y escapar. Don't Touch My Deck, completar tres colecciones de cartas. Y Strangers and Freaks, terminar las misiones de personajes extraños."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "LA LISTA DEL 100 %",
+     "b": "Progreso > Estadísticas · ≈100 horas",
+     "n": "Paso tres: al terminar la historia se desbloquea la lista del cien por cien, en el menú de progreso. Es la parte más larga, unas cien horas."
+    },
+    {
+     "lay": "stat",
+     "k": "EL ORO MÁS DURO",
+     "t": "A LONG ROAD",
+     "b": "Llegar al 100 %",
+     "n": "Ahí está el trofeo más duro, el oro A Long Road, que pide llegar al cien por cien: carreras, retos, robos, coleccionables y actividades."
+    },
+    {
+     "lay": "list",
+     "k": "QUÉ INCLUYE EL 100 %",
+     "t": "CARRERAS · RETOS · COLECCIONABLES",
+     "b": "Carreras · campos de tiro · drones · cartas · tesoros de Kenton",
+     "n": "¿Qué entra en esa lista? Ganar carreras, completar retos, conseguir los oros de los campos de tiro y de las pruebas de dron, juntar colecciones de cartas y los tesoros de Kenton, y vender botines robados, entre muchas otras cosas. Consejo: ve tachando por zonas del mapa para no ir y volver."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "LIMPIEZA FINAL",
+     "b": "≈10 horas",
+     "n": "Paso cuatro: unas diez horas de limpieza para lo que se te haya escapado. Y con eso, el platino: Vice City, Got a Price."
+    },
+    {
+     "lay": "hero",
+     "k": "¿Y TÚ?",
+     "t": "¿CUÁNTOS LLEVAS?",
+     "b": "Suscríbete a Zona Leonida",
+     "n": "¿Cuántos trofeos llevas tú? Cuéntamelo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "C_preguntas_cambiar_jason_lucia",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Se puede cambiar entre Jason y Lucia cuando quieras en GTA 6? #gta6 #shorts",
+   "thumb": [
+    "¿JASON O LUCIA?",
+    "CAMBIO LIBRE",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿CAMBIAR CUANDO QUIERAS?",
+     "b": "Jason ⇄ Lucia",
+     "n": "¿Se puede cambiar entre Jason y Lucia cuando quieras? La respuesta es sí, pero con trampa."
+    },
+    {
+     "lay": "stat",
+     "k": "AL PRINCIPIO",
+     "t": "NO",
+     "b": "Se desbloquea en el capítulo 2",
+     "n": "Al principio, no. El cambio libre se desbloquea durante el capítulo dos de la historia."
+    },
+    {
+     "lay": "hero",
+     "k": "CÓMO SE HACE",
+     "t": "CRUCETA DERECHA + R1",
+     "b": "RB en Xbox",
+     "n": "Para cambiar, mantén la cruceta a la derecha y pulsa R1, o RB en Xbox."
+    },
+    {
+     "lay": "hero",
+     "k": "LA TRAMPA",
+     "t": "MISIONES J Y L",
+     "b": "Solo con Jason o solo con Lucia",
+     "n": "La trampa: las misiones marcadas con J o con L son solo para ese personaje, y algunas partes de la historia te bloquean el cambio."
+    },
+    {
+     "lay": "hero",
+     "k": "¿ICONO EN GRIS?",
+     "t": "ESTÁ OCUPADO",
+     "b": "Misión o viaje en curso",
+     "n": "Si su icono sale en gris, ese personaje está ocupado o de viaje. Espera un poco."
+    },
+    {
+     "lay": "hero",
+     "k": "¿POR QUÉ?",
+     "t": "COMO EN GTA 5",
+     "b": "Rob Nelson · Rockstar North",
+     "n": "Rob Nelson, de Rockstar North, explicó que lo limitan como en GTA 5 para cuidar la historia. Sígueme para más dudas."
+    }
+   ]
+  }
+ ]
+}

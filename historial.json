@@ -65,7 +65,10 @@
   "Parche 01.003.001 (8 dic, ~600 MB PS5: Fully Catered, Power Play, The Cartel Heist, autoguardado, nivel de búsqueda, personajes invisibles/fusionados, taller de Joey, móvil atraviesa el mapa, calima, LOD; sin contenido nuevo)",
   "Guía: tesoros hundidos con Kenton (Island Dreams cap. 1 de Jason, icono KR en Key Lento, equipo de buceo en la popa del barco, detector de metales en la arena, entregar a Kenton, cuenta para el 100 %, también tras la historia)",
   "The Game Awards 2026 (10 dic): 8 nominaciones de GTA 6 y rivales, Manni L. Perez como Lucia, Players' Voice final de 5, Justice toca The Music of GTA VI, 7:30 PM ET, dónde verlo",
-  "Meme: conducir legal en GTA 6 (semáforo en rojo con intermitente, pasajero pide acelerar, redactor de PC Gamer que respeta las normas, camión 64 minutos en la autopista y NPC esperando)"
+  "Meme: conducir legal en GTA 6 (semáforo en rojo con intermitente, pasajero pide acelerar, redactor de PC Gamer que respeta las normas, camión 64 minutos en la autopista y NPC esperando)",
+  "The Game Awards 2026: GTA 6 Juego del Año con 8 premios (7 del jurado + Players' Voice; dirección, narrativa, música, audio, acción/aventura, Manni L. Perez mejor actuación; perdió dirección de arte ante Zelda Ocarina of Time; primer GOTY de Rockstar en TGA)",
+  "Guía: platino de GTA 6 (55 trofeos 1/2/6/46, ≈200 h, dificultad 4/10, una partida, trucos desactivan trofeos; platas Cunning Stunts 250 acrobacias, The Shootist 42 oros, Maximum Withdrawal 5 cámaras, Don't Touch My Deck 3 colecciones, You WAiNKer 100 lugares, Strangers & Freaks; oro A Long Road 100 %; lista del 100 % tras la historia)",
+  "Preguntas: ¿cambiar entre Jason y Lucia cuando quieras? (se desbloquea en el capítulo 2, cruceta derecha + R1/RB, misiones J y L, icono gris = ocupado, Rob Nelson: limitado como en GTA 5)"
  ],
  "formatos": [
   {
@@ -317,6 +320,21 @@
    "fecha": "2026-12-10",
    "hueco": "C",
    "formato": "meme"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hueco": "A",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-11",
+   "hueco": "C",
+   "formato": "preguntas"
   }
  ]
 }
