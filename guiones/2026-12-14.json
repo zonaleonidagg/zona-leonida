@@ -1,0 +1,212 @@
+{
+ "fecha": "2026-12-14",
+ "videos": [
+  {
+   "id": "A_guia_viajar_en_tren",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "Cómo viajar en tren en GTA 6 (y el reto secreto) #gta6 #shorts",
+   "thumb": [
+    "SUBE AL TREN",
+    "25 ESTACIONES",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "VIAJA EN TREN POR LEONIDA",
+     "b": "Más barato que un taxi",
+     "n": "¿Sabías que en GTA 6 puedes cruzar Leonida en tren? Te explico cómo."
+    },
+    {
+     "lay": "stat",
+     "k": "PASO 1",
+     "t": "25 ESTACIONES",
+     "b": "Mapa → Vehículos → Estaciones de tren",
+     "n": "Paso uno: abre el mapa, entra en Vehículos y marca Estaciones de tren. Hay veinticinco, con icono azul, en las zonas que ya has descubierto."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 2",
+     "t": "ESPERA EN EL ANDÉN",
+     "b": "Los trenes van con horario",
+     "n": "Paso dos: ve al andén y espera. Los trenes siguen un horario, así que no puedes llamarlos."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 3",
+     "t": "SIÉNTATE Y SALTA EL VIAJE",
+     "b": "Elige parada en el mapa",
+     "n": "Paso tres: sube, siéntate y usa la opción de saltar el viaje para elegir tu parada en el mapa. El metro es gratis y el tren largo cobra poco, según la distancia."
+    },
+    {
+     "lay": "list",
+     "k": "RETO RAIL TOUR",
+     "t": "1 MILLA EN CADA CONDADO",
+     "b": "5 condados · 1 día del juego · sin saltar",
+     "n": "Y hay un reto: Rail Tour. Recorre al menos una milla en tren en cada uno de los cinco condados en un mismo día del juego, sin saltar ningún viaje."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "NO SE PUEDE CONDUCIR",
+     "b": "Pero frena si te pones en la vía",
+     "n": "Eso sí, no puedes conducir el tren, pero frena si te pones en la vía. Sígueme para más guías de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "B_informacion_noticias_semana_60_millones",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "GTA 6: 60 millones en 21 días, 67 premios GOTY y dos cerdos indultados en Miami",
+   "thumb": [
+    "60 MILLONES",
+    "EN 21 DÍAS",
+    "NOTICIAS"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIAS DE LA SEMANA",
+     "t": "60 MILLONES EN 21 DÍAS",
+     "b": "Y otras noticias de GTA 6",
+     "n": "GTA 6 habría vendido en tres semanas lo que GTA cinco tardó más de dos años en vender. Esa y otras cuatro noticias de la semana, en un par de minutos."
+    },
+    {
+     "lay": "stat",
+     "k": "NOTICIA 1 · ALINEA ANALYTICS",
+     "t": "≈ 60 MILLONES",
+     "b": "Estimación, no cifra oficial",
+     "n": "Primera noticia. La consultora Alinea Analytics calcula que GTA 6 ya ha vendido unos sesenta millones de copias en solo veintiún días desde el lanzamiento. Ojo: es una estimación, no una cifra oficial."
+    },
+    {
+     "lay": "stat",
+     "k": "GTA 5 VS GTA 6",
+     "t": "869 DÍAS → 21 DÍAS",
+     "b": "Tiempo en llegar a 60 millones",
+     "n": "Para comparar: según esa misma consultora, GTA cinco necesitó ochocientos sesenta y nueve días para llegar a esos sesenta millones. GTA 6 lo habría hecho en veintiuno."
+    },
+    {
+     "lay": "stat",
+     "k": "LO OFICIAL",
+     "t": "32,5 M RESERVAS",
+     "b": "Take-Two · 3.790 M$ el primer día",
+     "n": "Lo último oficial de Take-Two sigue siendo de noviembre: treinta y dos millones y medio de copias antes del lanzamiento, y tres mil setecientos noventa millones de dólares el primer día."
+    },
+    {
+     "lay": "stat",
+     "k": "NOTICIA 2 · RESETERA",
+     "t": "67 PREMIOS GOTY",
+     "b": "El siguiente: Ocarina of Time con 7",
+     "n": "Segunda noticia. Los foros de ResetEra llevan la cuenta de los premios a juego del año, y GTA 6 suma sesenta y siete. El siguiente, Ocarina of Time, tiene siete."
+    },
+    {
+     "lay": "hero",
+     "k": "Y ADEMÁS",
+     "t": "JUEGO DEL AÑO EN THE GAME AWARDS",
+     "b": "8 premios el 10 de diciembre",
+     "n": "Y eso contando The Game Awards del diez de diciembre, donde se llevó el juego del año y ocho premios en total."
+    },
+    {
+     "lay": "hero",
+     "k": "NOTICIA 3 · MIAMI-DADE",
+     "t": "DOS CERDOS LLAMADOS JASON Y LUCIA",
+     "b": "Indultados por la alcaldesa Daniella Levine Cava",
+     "n": "Tercera, la más curiosa. En Miami-Dade, la alcaldesa Daniella Levine Cava indultó a dos cerdos navideños llamados Jason y Lucia, como los protagonistas del juego."
+    },
+    {
+     "lay": "hero",
+     "k": "CERO ESTRELLAS",
+     "t": "VIVIRÁN EN UN SANTUARIO",
+     "b": "Tradición navideña · WLRN",
+     "n": "Es una tradición navideña de la zona, y la alcaldesa bromeó con que vivirán felices con cero estrellas de búsqueda. Se irán a un santuario de animales."
+    },
+    {
+     "lay": "hero",
+     "k": "NOTICIA 4 · ROB NELSON",
+     "t": "“NO ES MI GTA”",
+     "b": "Rockstar ya esperaba esa queja",
+     "n": "Cuarta. Rob Nelson, de Rockstar North, contó a GamesRadar que el estudio ya esperaba que algunos fans dijeran que esto no es su GTA por poner el romance de Jason y Lucia en el centro."
+    },
+    {
+     "lay": "list",
+     "k": "EL ROMANCE",
+     "t": "TÚ DECIDES CUÁNTO CUIDARLO",
+     "b": "Las escenas dependen de cómo los trates",
+     "n": "Ellos quieren estar juntos desde el principio, pero Rockstar dice que no quiso imponer el romance: las escenas más íntimas dependen de cómo cuides la relación."
+    },
+    {
+     "lay": "stat",
+     "k": "NOTICIA 5 · PARCHES",
+     "t": "ÚLTIMO: 8 DE DICIEMBRE",
+     "b": "930.087.001 · Fully Catered, autoguardado",
+     "n": "Y quinta: no hay parche nuevo. El último sigue siendo el del ocho de diciembre, que arregló misiones como Fully Catered, el autoguardado y el nivel de búsqueda."
+    },
+    {
+     "lay": "hero",
+     "k": "RESUMEN",
+     "t": "60 M · 67 GOTY · JASON Y LUCIA",
+     "b": "Suscríbete a Zona Leonida",
+     "n": "Resumen: sesenta millones estimados, sesenta y siete premios al juego del año y dos cerditos con nombre de criminales. Suscríbete a Zona Leonida y dime en comentarios qué noticia te ha sorprendido más."
+    }
+   ]
+  },
+  {
+   "id": "C_errores_glitches_tras_el_parche",
+   "fmt": "v",
+   "formato": "errores",
+   "title": "Rockstar parcheó el glitch de dinero… y salieron dos más #gta6 #shorts",
+   "thumb": [
+    "PARCHE: 1",
+    "GLITCHES: 2",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "stat",
+     "k": "ROCKSTAR VS JUGADORES",
+     "t": "1 PARCHE → 2 GLITCHES",
+     "b": "En uno o dos días",
+     "n": "Rockstar quitó el glitch de dinero de la bolsa el ocho de diciembre. Los jugadores tardaron uno o dos días en encontrar dos nuevos."
+    },
+    {
+     "lay": "hero",
+     "k": "GLITCH 1",
+     "t": "EL “MODO DIOS” DE LOS DRONES",
+     "b": "Carrera Top Fun Drone Race",
+     "n": "El primero: un youtuber vio que, si un personaje te empuja justo cuando empiezas una carrera de drones, la policía deja de verte."
+    },
+    {
+     "lay": "list",
+     "k": "EL PRECIO",
+     "t": "SIN MÓVIL · SIN MARCADORES",
+     "b": "Se quita reparando en una gasolinera",
+     "n": "El precio: te quedas sin móvil y sin marcadores en el mapa. Y para salir del modo dios… tienes que pagar una reparación en una gasolinera."
+    },
+    {
+     "lay": "hero",
+     "k": "GLITCH 2",
+     "t": "LA BOLSA QUE SE DUPLICA",
+     "b": "Jason y Lucia · cobertura · otra vez",
+     "n": "El segundo: Jason le pasa la bolsa a Lucia, se cubre a mitad de la animación y vuelve a pasarla. Dicen que el botín se duplica."
+    },
+    {
+     "lay": "hero",
+     "k": "PERO…",
+     "t": "NO SIEMPRE FUNCIONA",
+     "b": "Y el perista puede pagarte menos",
+     "n": "Pero muchos no consiguen repetirlo, y a veces el perista paga menos de lo que marca la bolsa. Así que paciencia."
+    },
+    {
+     "lay": "hero",
+     "k": "AVISO",
+     "t": "GUARDA ANTES DE PROBAR",
+     "b": "El próximo parche puede quitarlos",
+     "n": "Si lo pruebas, guarda antes, porque el próximo parche puede quitarlos. Sígueme para más errores de GTA 6."
+    }
+   ]
+  }
+ ]
+}
