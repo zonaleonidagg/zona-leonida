@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-12-15",
+ "videos": [
+  {
+   "id": "A_informacion_goty_prensa",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "La prensa ya eligió: GTA 6 es el juego del año 2026 #gta6 #shorts",
+   "thumb": ["JUEGO DEL AÑO", "LA PRENSA ELIGE", "SHORT"],
+   "slides": [
+    {"lay": "hero", "k": "NOTICIA", "t": "LA PRENSA YA ELIGIÓ", "b": "Juego del año 2026", "n": "Los grandes medios de videojuegos ya han dado su juego del año, y casi todos dicen lo mismo: GTA 6."},
+    {"lay": "stat", "k": "GAMESPOT", "t": "JUEGO DEL AÑO 2026", "b": "Destaca el mundo vivo y a Jason y Lucia", "n": "GameSpot lo nombró su juego del año. Destaca un mundo que sigue vivo aunque no hagas nada, y que la pareja de Jason y Lucia le da corazón a la historia."},
+    {"lay": "stat", "k": "GAMESRADAR", "t": "Nº 1 DE 25", "b": "2.º Resident Evil Requiem · 3.º Ocarina of Time", "n": "GamesRadar lo puso en el número uno de sus veinticinco mejores juegos del año. Por detrás, Resident Evil Requiem y el remake de Zelda Ocarina of Time."},
+    {"lay": "stat", "k": "IGN", "t": "MEJOR JUEGO DE 2026", "b": "Premios IGN 2026", "n": "Y en los premios de IGN también se llevó el de mejor juego de dos mil veintiséis."},
+    {"lay": "hero", "k": "SE SUMA A", "t": "TIME Y THE GAME AWARDS", "b": "Ocho premios el 10 de diciembre", "n": "Se suma a la revista TIME y a The Game Awards, donde ganó ocho premios, incluido el de juego del año."},
+    {"lay": "hero", "k": "¿Y TÚ?", "t": "¿SE LO MERECE?", "b": "Te leo en comentarios", "n": "¿Tú crees que se lo merece, o se lo habrías dado a otro? Dímelo en comentarios y sígueme para más noticias de GTA 6."}
+   ]
+  },
+  {
+   "id": "B_guia_codigos_cajas_fuertes",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "GTA 6: códigos de cajas fuertes y puertas que funcionan (guía completa)",
+   "thumb": ["CÓDIGOS", "CAJAS FUERTES", "GUÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "CÓDIGOS DE CAJAS FUERTES", "b": "Y de puertas y garajes", "n": "¿Encuentras una caja fuerte en GTA 6 y no tienes el código? Aquí tienes los códigos fijos que funcionan en todas las partidas, con dónde está cada caja."},
+    {"lay": "list", "k": "ANTES DE EMPEZAR", "t": "FIJOS · ALEATORIOS", "b": "Tiendas, gasolineras, casas de empeño y bancos cambian en cada partida", "n": "Antes de empezar, una aclaración. Hay cajas con código fijo, igual para todo el mundo. Pero las de tiendas, gasolineras, casas de empeño y bancos pequeños cambian en cada partida. Para esas, amenaza a un empleado o busca notas cerca."},
+    {"lay": "num", "k": "1", "t": "BROOKS BOATWORKS · 6823", "b": "Port Gellhorn · escondite de Kolt & Associates", "n": "Empezamos en Port Gellhorn, con los escondites de la banda Kolt and Associates. Primero, Brooks Boatworks: la caja está en la oficina del edificio principal. Código: seis, ocho, dos, tres."},
+    {"lay": "num", "k": "2", "t": "KINGPIN BOWLING · 0300", "b": "Port Gellhorn · oficina del fondo", "n": "Segundo, la bolera Kingpin Bowling, también de Kolt and Associates. La caja está en la oficina del fondo. Código: cero, tres, cero, cero. Ve preparado, que hay varios pandilleros armados."},
+    {"lay": "num", "k": "3", "t": "LA CASCARA MOTEL · 6969", "b": "Port Gellhorn · último piso", "n": "Tercero, el motel La Cascara. La caja está en la habitación del último piso. Código: seis, nueve, seis, nueve."},
+    {"lay": "num", "k": "4", "t": "DELIGHTS · 2008", "b": "Misión Afternoon Delight · oficina de Frankie", "n": "Y el cuarto de Port Gellhorn sale en la historia: en la misión Afternoon Delight, la caja de la oficina de Frankie, en el club Delights, se abre con el dos, cero, cero, ocho."},
+    {"lay": "list", "k": "VICE CITY", "t": "CASA GUARDIA 1965 · WATSON BAY 1819", "b": "Little Cuba · Watson Bay", "n": "Vamos a Vice City. En Little Cuba, el escondite Casa Guardia de los hermanos Guardia se abre con el uno, nueve, seis, cinco. Y en el piso franco de Watson Bay, con el uno, ocho, uno, nueve."},
+    {"lay": "list", "k": "MÁS ESCONDITES", "t": "JANJAK'S 4444 · NOVA AUTO 7777", "b": "La Perle · Hamlet", "n": "Dos fáciles de recordar: el taller Janjak's Garage, en La Perle, es cuatro, cuatro, cuatro, cuatro. Y el desguace Nova Auto Junkyard, en Hamlet, siete, siete, siete, siete."},
+    {"lay": "list", "k": "Y TAMBIÉN", "t": "6769 · 2121 · 1982 · 9256", "b": "Sunrise RV Park · Farm Fix · Thirsty Wolf · Leonida Carrier", "n": "Más escondites con código fijo: el almacén del muelle de Sunrise RV Park, seis, siete, seis, nueve. El laboratorio Farm Fix, dos, uno, dos, uno. El club de moteros Thirsty Wolf, uno, nueve, ocho, dos. Y el almacén Leonida Carrier, en Balsero, nueve, dos, cinco, seis."},
+    {"lay": "stat", "k": "PELICAN VALLEY", "t": "0072 → 0212", "b": "Caja del puesto de investigación + puerta del muelle", "n": "Ahora los secretos del mundo abierto. En el puesto de investigación de Pelican Valley, la caja fuerte es cero, cero, siete, dos. Y la puerta del muelle, cero, dos, uno, dos. Dentro te espera el subfusil Crabshack VF cinco y algo de dinero."},
+    {"lay": "stat", "k": "HOTEL MARBELLE", "t": "955214", "b": "Crosstown · dinero y un reloj de colección", "n": "En el hotel abandonado Marbelle, en Crosstown, la caja de la planta baja lleva seis cifras: nueve, cinco, cinco, dos, uno, cuatro. Dentro hay dinero y un reloj de colección."},
+    {"lay": "stat", "k": "GRASSRIVERS", "t": "44017", "b": "Tráiler abandonado · Cottonmouth Lake", "n": "Y en el tráiler abandonado junto a Cottonmouth Lake, en Grassrivers, el código es cuatro, cuatro, cero, uno, siete."},
+    {"lay": "list", "k": "PUERTAS", "t": "0420 · 7700 · 2727", "b": "Laboratorio de ácido · trastero de Brian · garaje del Vamos", "n": "Y tres puertas de la historia. El laboratorio de ácido detrás de la tienda Moonstone: cero, cuatro, dos, cero. El trastero de Brian: siete, siete, cero, cero. Y el cobertizo del Declasse Vamos: dos, siete, dos, siete."},
+    {"lay": "hero", "k": "CONSEJO FINAL", "t": "¿NO FUNCIONA? ES ALEATORIO", "b": "Amenaza al empleado o busca la nota", "n": "Si un código no te funciona, seguramente es de los aleatorios: amenaza al empleado o busca una nota cerca. Suscríbete a Zona Leonida para más guías de GTA 6, y dime en comentarios qué caja no consigues abrir."}
+   ]
+  },
+  {
+   "id": "C_preguntas_robar_cajero",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Se puede robar un cajero en GTA 6? Así se arranca de la pared #gta6 #shorts",
+   "thumb": ["¿ROBAR UN CAJERO?", "SÍ SE PUEDE", "SHORT"],
+   "slides": [
+    {"lay": "hero", "k": "PREGUNTA", "t": "¿SE PUEDE ROBAR UN CAJERO?", "b": "", "n": "¿Se puede arrancar un cajero automático en GTA 6? Sí, y solo necesitas un cabrestante."},
+    {"lay": "hero", "k": "PASO 1", "t": "CONSIGUE UN CABRESTANTE", "b": "Taller de modificaciones o camioneta robada", "n": "Paso uno: ponle un cabrestante a una camioneta en un taller de modificaciones, o roba una que ya lo lleve."},
+    {"lay": "hero", "k": "PASO 2", "t": "MARCHA ATRÁS Y ENGANCHA", "b": "Baja el gancho hasta el cajero", "n": "Paso dos: ve marcha atrás hasta el cajero y baja el gancho hasta que quede enganchado."},
+    {"lay": "hero", "k": "PASO 3", "t": "ACELERA A FONDO", "b": "Salta la alarma: llega la policía", "n": "Paso tres: acelera a fondo para arrancarlo de la pared. Saltará la alarma, así que aléjate rápido."},
+    {"lay": "hero", "k": "PASO 4", "t": "ROMPE EL CAJERO", "b": "Golpéalo y recoge el dinero", "n": "Paso cuatro: arrástralo contra obstáculos hasta que se rompa, bájate y recoge el dinero."},
+    {"lay": "stat", "k": "OJO", "t": "BILLETES MARCADOS", "b": "Bloqueador de tintas: misión Credit Check (cap. 3)", "n": "Ojo: el dinero va marcado. Sin el bloqueador de tintas de la misión Credit Check, del capítulo tres, la tinta puede arruinarte el botín. Sígueme para más trucos de GTA 6."}
+   ]
+  }
+ ]
+}
