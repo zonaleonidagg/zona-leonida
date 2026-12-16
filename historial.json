@@ -80,7 +80,10 @@
   "Errores: 2 glitches tras el parche del 8 dic (modo dios de Top Fun Drone Race: sin móvil ni marcadores, se quita reparando en gasolinera; bolsa duplicada pasándola entre Jason y Lucia con cobertura, difícil de repetir, el perista puede pagar menos)",
   "Juego del año de la prensa 2026 (GameSpot 8 dic: mundo vivo y Jason/Lucia; GamesRadar nº1 de 25 el 7 dic, 2.º RE Requiem, 3.º Ocarina of Time; IGN mejor juego de 2026; se suma a TIME y TGA)",
   "Guía: códigos de cajas fuertes y puertas (fijos vs aleatorios en tiendas/empeño/bancos; Brooks Boatworks 6823, Kingpin 0300, La Cascara 6969, Delights 2008, Casa Guardia 1965, Watson Bay 1819, Janjak's 4444, Nova Auto 7777, Sunrise RV 6769, Farm Fix 2121, Thirsty Wolf 1982, Leonida Carrier 9256, Pelican Valley 0072/0212 Crabshack VF5, Marbelle 955214, Cottonmouth 44017, puertas 0420/7700/2727)",
-  "Preguntas: ¿se puede robar un cajero? (cabrestante en taller o camioneta robada, marcha atrás y enganchar, acelerar, alarma y policía, romperlo, billetes marcados y bloqueador de tintas de Credit Check cap. 3)"
+  "Preguntas: ¿se puede robar un cajero? (cabrestante en taller o camioneta robada, marcha atrás y enganchar, acelerar, alarma y policía, romperlo, billetes marcados y bloqueador de tintas de Credit Check cap. 3)",
+  "Preguntas: ¿nieva en GTA 6 por Navidad? (nieve oculta en los archivos mostrada por el modder Nima el 5 dic con menú de mods: huellas, crujido, marcas de ruedas; Rockstar sin confirmar; teoría de GTA 6 Online; anuncio festivo de Acción de Gracias en radio WKTT)",
+  "Reseña: ¿regalar GTA 6 en Navidad? (Metacritic 98–99, GOTY TGA 8 premios; destacan mundo/Jason y Lucia/misiones; critican 30 FPS, bugs, inicio lento; KotaWorld 9,5 tras un mes, optimización 6; PEGI 18 / ESRB M 17+; control parental; 79,99/99,99 $, Zelnick sin rebaja navideña; solo PS5/Xbox Series; consejo estándar + tarjeta regalo)",
+  "Guía: robar una joyería con estiércol (tractor con esparcidor, aparcar apuntando a la puerta, Manure Spray en la rueda de armas, todos huyen, alarma y cámaras, caja/vitrinas/caja fuerte; no siempre funciona, tractor lento)"
  ],
  "formatos": [
   {
@@ -407,6 +410,21 @@
    "fecha": "2026-12-15",
    "hueco": "C",
    "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hueco": "A",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hueco": "B",
+   "formato": "resena"
+  },
+  {
+   "fecha": "2026-12-16",
+   "hueco": "C",
+   "formato": "guia"
   }
  ]
 }

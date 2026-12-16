@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-16",
+ "videos": [
+  {
+   "id": "A_preguntas_nieve_navidad",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Nieva en GTA 6 por Navidad? La nieve escondida en Leonida #gta6 #shorts",
+   "thumb": [
+    "¿NIEVE EN LEONIDA?",
+    "ESCONDIDA",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿NIEVA EN GTA 6?",
+     "b": "Navidad en Leonida",
+     "n": "¿Nieva en Leonida por Navidad? La nieve existe, pero tú no la puedes ver."
+    },
+    {
+     "lay": "hero",
+     "k": "5 DE DICIEMBRE",
+     "t": "ESTÁ EN LOS ARCHIVOS",
+     "b": "No es un mod con texturas nuevas",
+     "n": "El cinco de diciembre, el modder Nima enseñó Leonida nevada. Y no es un mod: ese clima ya está escondido en los archivos del juego."
+    },
+    {
+     "lay": "hero",
+     "k": "DETALLES",
+     "t": "HUELLAS Y MARCAS DE RUEDAS",
+     "b": "Hasta suena al pisar",
+     "n": "Jason deja huellas, se oye crujir la nieve y los coches dejan marcas de ruedas."
+    },
+    {
+     "lay": "hero",
+     "k": "¿Y EN MI PARTIDA?",
+     "t": "NO APARECE",
+     "b": "Hizo falta un menú de mods",
+     "n": "Pero en una partida normal no sale. Hizo falta un menú de mods, y Rockstar no ha confirmado nada."
+    },
+    {
+     "lay": "hero",
+     "k": "LA TEORÍA",
+     "t": "¿PARA GTA 6 ONLINE?",
+     "b": "Como cada Navidad en GTA Online · sin confirmar",
+     "n": "Nima cree que es para GTA seis Online, como cada Navidad en GTA Online. Pero es solo una teoría."
+    },
+    {
+     "lay": "hero",
+     "k": "PISTA EXTRA",
+     "t": "ANUNCIO FESTIVO EN LA RADIO",
+     "b": "Emisora WKTT · Acción de Gracias",
+     "n": "Y por Acción de Gracias sonó en la radio WKTT un anuncio festivo nuevo. ¿Sorpresa navideña? Síguenos y te avisamos."
+    }
+   ]
+  },
+  {
+   "id": "B_resena_regalar_gta6_navidad",
+   "fmt": "h",
+   "formato": "resena",
+   "title": "¿Regalar GTA 6 esta Navidad? Lo que dice la prensa y para quién es (y para quién no)",
+   "thumb": [
+    "¿REGALAR GTA 6?",
+    "ANTES DE COMPRAR",
+    "RESEÑA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA DE REGALO",
+     "t": "¿REGALAR GTA 6 ESTA NAVIDAD?",
+     "b": "Notas, edad, precio y a quién le gusta",
+     "n": "¿Estás pensando en regalar GTA 6 esta Navidad? Antes de comprarlo, mira esto: lo que dice la prensa, para qué edad es, cuánto cuesta y a quién le va a encantar... y a quién no."
+    },
+    {
+     "lay": "stat",
+     "k": "METACRITIC",
+     "t": "98–99 / 100",
+     "b": "Fuente: Metacritic (PS5 y Xbox Series)",
+     "n": "Empecemos por las notas. En Metacritic tiene una media de entre noventa y ocho y noventa y nueve sobre cien, según la consola. Es de los juegos mejor valorados de la historia."
+    },
+    {
+     "lay": "stat",
+     "k": "THE GAME AWARDS",
+     "t": "JUEGO DEL AÑO · 8 PREMIOS",
+     "b": "También nº 1 para GameSpot, IGN y GamesRadar",
+     "n": "Además, ganó el Juego del Año en The Game Awards con ocho premios, y medios como GameSpot, IGN y GamesRadar también lo eligieron como el mejor de dos mil veintiséis."
+    },
+    {
+     "lay": "list",
+     "k": "LO QUE MÁS DESTACAN",
+     "t": "MUNDO · PAREJA · MISIONES",
+     "b": "Un mundo enorme y vivo · Jason y Lucia bien escritos · Mucho que rejugar",
+     "n": "¿Qué es lo que más destaca la prensa? Un mundo enorme y lleno de detalles que parece vivo, una pareja protagonista, Jason y Lucia, muy bien escrita, y misiones variadas que dan ganas de volver a jugar."
+    },
+    {
+     "lay": "list",
+     "k": "LO QUE MÁS CRITICAN",
+     "t": "30 FPS · BUGS · INICIO LENTO",
+     "b": "Sin modo rendimiento en consola",
+     "n": "¿Y lo que más critica? Que va a treinta imágenes por segundo, sin modo rendimiento. Que tiene bastantes fallos. Y que el comienzo de la historia es lento y muy guiado."
+    },
+    {
+     "lay": "stat",
+     "k": "UN MES DESPUÉS",
+     "t": "KOTAWORLD: 9,5 / 10",
+     "b": "Optimización: 6 / 10",
+     "n": "Y con un mes de juego encima, ¿se mantiene? La web italiana KotaWorld le da un nueve con cinco tras un mes jugando en PS5. Lo peor valorado: la optimización, con un seis, por bajones de fluidez y errores."
+    },
+    {
+     "lay": "stat",
+     "k": "EDAD",
+     "t": "PEGI 18 · ESRB M 17+",
+     "b": "Violencia gráfica, sexo, drogas y lenguaje fuerte",
+     "n": "Ahora lo importante si es un regalo: la edad. En Europa es PEGI dieciocho y en América, M para mayores de diecisiete. Tiene violencia muy gráfica, escenas de sexo, consumo de drogas y lenguaje fuerte. No es un juego para niños."
+    },
+    {
+     "lay": "list",
+     "k": "TRUCO PARA PADRES",
+     "t": "CONTROL PARENTAL",
+     "b": "PlayStation Family · ajustes de edad de Xbox",
+     "n": "Si en casa hay menores, configura el control parental de la consola antes de envolverlo. En PlayStation, por ejemplo, se hace desde la app PlayStation Family."
+    },
+    {
+     "lay": "list",
+     "k": "LE VA A ENCANTAR SI...",
+     "t": "EXPLORA · HISTORIA · SECRETOS",
+     "b": "Mundo abierto, personajes y buscar curiosidades",
+     "n": "¿A quién le va a encantar? A quien disfruta explorando sin prisa, a quien le gustan las historias con personajes fuertes, y a quien se pasa horas buscando secretos y curiosidades."
+    },
+    {
+     "lay": "list",
+     "k": "QUIZÁ NO SI...",
+     "t": "FLUIDEZ · ACCIÓN DIRECTA · ONLINE",
+     "b": "GTA 6 Online todavía no tiene fecha",
+     "n": "¿Y a quién quizá no? A quien no soporta jugar a treinta imágenes por segundo, a quien quiere acción desde el minuto uno, o a quien solo busca jugar online, porque GTA seis Online todavía no tiene fecha."
+    },
+    {
+     "lay": "stat",
+     "k": "PRECIO",
+     "t": "79,99 $ → 99,99 $",
+     "b": "Estándar · Ultimate (precios en EE. UU.)",
+     "n": "Hablemos de precio. La edición estándar cuesta setenta y nueve con noventa y nueve dólares, y la Ultimate, noventa y nueve con noventa y nueve. Take-Two dijo que no tenía pensado rebajarlo en Navidad, aunque algunas tiendas sí hacen ofertas por su cuenta."
+    },
+    {
+     "lay": "list",
+     "k": "PLATAFORMA",
+     "t": "PS5 · XBOX SERIES X|S",
+     "b": "No hay versión oficial de PC",
+     "n": "Y mira bien la consola: solo salió en PlayStation cinco y Xbox Series. No hay versión oficial para PC, así que no lo regales para ordenador."
+    },
+    {
+     "lay": "list",
+     "k": "NUESTRO CONSEJO",
+     "t": "ESTÁNDAR + TARJETA REGALO",
+     "b": "La Ultimate solo si es muy fan",
+     "n": "Nuestro consejo: para la mayoría basta con la edición estándar. La Ultimate, solo si es muy fan. Y si no sabes qué consola tiene, una tarjeta regalo de su tienda nunca falla."
+    },
+    {
+     "lay": "hero",
+     "k": "VEREDICTO",
+     "t": "UN REGALAZO... PARA ADULTOS",
+     "b": "Suscríbete a Zona Leonida",
+     "n": "En resumen: para un jugador adulto, es uno de los mejores regalos de este año. Si te ha servido, suscríbete a Zona Leonida y cuéntanos en los comentarios a quién se lo vas a regalar."
+    }
+   ]
+  },
+  {
+   "id": "C_guia_joyeria_estiercol",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "Cómo vaciar una joyería con estiércol en GTA 6 (sin disparar) #gta6 #shorts",
+   "thumb": [
+    "ROBO CON ESTIÉRCOL",
+    "SIN DISPARAR",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "TRUCO VIRAL",
+     "t": "ROBA UNA JOYERÍA CON ESTIÉRCOL",
+     "b": "Sin disparar ni una bala",
+     "n": "Puedes vaciar una joyería en GTA 6 sin disparar. Solo necesitas un tractor... y mucho estiércol."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 1",
+     "t": "TRACTOR + ESPARCIDOR",
+     "b": "Búscalo en las granjas del campo",
+     "n": "Paso uno: consigue un tractor con esparcidor de estiércol en las granjas del campo."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 2",
+     "t": "APARCA FRENTE A LA PUERTA",
+     "b": "Esparcidor apuntando a la entrada",
+     "n": "Paso dos: aparca con el esparcidor apuntando a la puerta de la joyería."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 3",
+     "t": "RUEDA DE ARMAS: MANURE SPRAY",
+     "b": "Todos salen corriendo",
+     "n": "Paso tres: en la rueda de armas elige rociar estiércol. Todos salen corriendo."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 4",
+     "t": "ALARMA, CÁMARAS Y A VACIAR",
+     "b": "Caja · vitrinas · caja fuerte",
+     "n": "Paso cuatro: entra, apaga la alarma y las cámaras, y vacía caja, vitrinas y caja fuerte."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "NO SIEMPRE FUNCIONA",
+     "b": "Y el tractor es lentísimo",
+     "n": "Ojo: a veces un guardia vuelve, y el tractor es lentísimo para huir. Sigue a Zona Leonida para más trucos."
+    }
+   ]
+  }
+ ]
+}
