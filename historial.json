@@ -83,7 +83,10 @@
   "Preguntas: ¿se puede robar un cajero? (cabrestante en taller o camioneta robada, marcha atrás y enganchar, acelerar, alarma y policía, romperlo, billetes marcados y bloqueador de tintas de Credit Check cap. 3)",
   "Preguntas: ¿nieva en GTA 6 por Navidad? (nieve oculta en los archivos mostrada por el modder Nima el 5 dic con menú de mods: huellas, crujido, marcas de ruedas; Rockstar sin confirmar; teoría de GTA 6 Online; anuncio festivo de Acción de Gracias en radio WKTT)",
   "Reseña: ¿regalar GTA 6 en Navidad? (Metacritic 98–99, GOTY TGA 8 premios; destacan mundo/Jason y Lucia/misiones; critican 30 FPS, bugs, inicio lento; KotaWorld 9,5 tras un mes, optimización 6; PEGI 18 / ESRB M 17+; control parental; 79,99/99,99 $, Zelnick sin rebaja navideña; solo PS5/Xbox Series; consejo estándar + tarjeta regalo)",
-  "Guía: robar una joyería con estiércol (tractor con esparcidor, aparcar apuntando a la puerta, Manure Spray en la rueda de armas, todos huyen, alarma y cámaras, caja/vitrinas/caja fuerte; no siempre funciona, tractor lento)"
+  "Guía: robar una joyería con estiércol (tractor con esparcidor, aparcar apuntando a la puerta, Manure Spray en la rueda de armas, todos huyen, alarma y cámaras, caja/vitrinas/caja fuerte; no siempre funciona, tractor lento)",
+  "Guía: quitar la niebla de todo el mapa (avioneta fumigadora en aeródromo de Southpoint, al norte de la 1.ª casa de Jason en Key Lento, desde el capítulo 1; combustible no da para todo, aterrizar y coger otro avión que reaparece; evitar base de Mile Zero; trofeo bronce The Goodtime State)",
+  "Preguntas: ¿hay trucos en GTA 6? (61 trucos en 5 grupos tras acabar la historia, cada uno con su reto en la pestaña de Progreso; móvil + L1/R1 o LB/RB + cruceta; munición infinita 25 platas en campos de tiro, chaleco 100 entrenamientos, borrachera 2.500 $ en alcohol; paracaídas 50 saltos, flamenco hinchable 50 flamencos de cocaína, hora dorada 4 h de la mano; 21 vehículos, Rhino con retos de supervivencia; no hay truco para quitar estrellas; sin guardar ni trofeos en la sesión; MetaForge y Conquest Capped)",
+  "Noticias: 9 días sin parche antes de Navidad (último 1.003.001 del 8 dic; Rockstar sin anuncio ni fecha del 1.004; peticiones: repetir misiones, quedarse barcos y aviones, carreras sin rubber banding, mejor aparición al cargar; GamePro y PlayFront 17 dic)"
  ],
  "formatos": [
   {
@@ -425,6 +428,21 @@
    "fecha": "2026-12-16",
    "hueco": "C",
    "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hueco": "B",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-17",
+   "hueco": "C",
+   "formato": "informacion"
   }
  ]
 }
