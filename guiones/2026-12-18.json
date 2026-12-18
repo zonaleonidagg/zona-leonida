@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-18",
+ "videos": [
+  {
+   "id": "A_guia_tatuaje_secreto_recreativa",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "El tatuaje SECRETO de GTA 6 escondido en una recreativa #gta6 #shorts",
+   "thumb": [
+    "TATUAJE SECRETO",
+    "EN UNA RECREATIVA",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA RÁPIDA",
+     "t": "TATUAJE SECRETO EN VICE CITY",
+     "b": "Electric Fang Tattoo · Stockyard",
+     "n": "En Vice City hay un tatuaje secreto escondido en una recreativa. Así se consigue."
+    },
+    {
+     "lay": "hero",
+     "k": "REQUISITO",
+     "t": "EDICIÓN ULTIMATE",
+     "b": "La tienda forma parte de la edición Ultimate",
+     "n": "Necesitas la edición Ultimate o la mejora a Ultimate."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 1",
+     "t": "CORAL AVENUE, STOCKYARD",
+     "b": "Puerta lateral bajo el neón rojo",
+     "n": "Paso uno: ve a Electric Fang Tattoo, en Coral Avenue, Stockyard. Entra por la puerta lateral bajo el neón rojo."
+    },
+    {
+     "lay": "hero",
+     "k": "PASO 2",
+     "t": "USA LA RECREATIVA",
+     "b": "Máquina DELUXX rosa y amarilla",
+     "n": "Paso dos: usa la recreativa rosa y amarilla. La tienda se vuelve psicodélica unos segundos."
+    },
+    {
+     "lay": "hero",
+     "k": "PREMIO",
+     "t": "TATUAJE BUTTERFLY LADY",
+     "b": "Un diseño secreto para la espalda",
+     "n": "Y se desbloquea Butterfly Lady, un tatuaje secreto para la espalda. Cómpralo y póntelo."
+    },
+    {
+     "lay": "hero",
+     "k": "EXTRA",
+     "t": "ROPA GRATIS EN STOCK 305",
+     "b": "Usa otra vez la máquina con el tatuaje puesto",
+     "n": "Extra: con el tatuaje puesto, usa otra vez la máquina y recoge una camiseta gratis en Stock trescientos cinco."
+    },
+    {
+     "lay": "hero",
+     "k": "CONSEJO",
+     "t": "HAZLO CON JASON",
+     "b": "Lucia no puede tatuarse hasta el capítulo 2",
+     "n": "Hazlo con Jason: Lucia no se tatúa hasta el capítulo dos. Sigue a Zona Leonida."
+    }
+   ]
+  },
+  {
+   "id": "B_informacion_pistas_liberty_city",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "¿Vuelve Liberty City? Las 3 pistas escondidas en GTA 6 que lo cambian todo",
+   "thumb": [
+    "¿LIBERTY CITY?",
+    "3 PISTAS",
+    "INFORMACIÓN"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PISTAS",
+     "t": "¿VUELVE LIBERTY CITY?",
+     "b": "Tres pistas escondidas en GTA 6",
+     "n": "En diciembre, los jugadores de GTA 6 han encontrado tres pistas sobre Liberty City que han disparado las teorías. ¿Una expansión? ¿GTA siete? ¿Un remake de GTA cuatro? Te cuento qué hay de verdad."
+    },
+    {
+     "lay": "stat",
+     "k": "CONTEXTO",
+     "t": "2008",
+     "b": "Último GTA principal en Liberty City: GTA IV",
+     "n": "Primero, un poco de contexto. Liberty City es la Nueva York de Rockstar, y el último GTA principal ambientado allí fue GTA cuatro, en dos mil ocho."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "LA POSTAL DEL MOTEL",
+     "b": "Capítulo 2 · recepción de un motel",
+     "n": "Pista uno: una postal. En el capítulo dos, en la recepción de un motel, hay un expositor de postales, y en uno de los huecos aparece una de Liberty City."
+    },
+    {
+     "lay": "stat",
+     "k": "EL DETALLE",
+     "t": "HUECO 7 · ETIQUETA 107",
+     "b": "La difundió GTA VI Countdown el 5 de diciembre",
+     "n": "El detalle está en el sitio: el séptimo hueco, con la etiqueta ciento siete. Muchos fans lo leen como un guiño a GTA siete. La cuenta GTA VI Countdown lo compartió el cinco de diciembre."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "EL MAPA DEL MINIJUEGO",
+     "b": "Street Trash III: Dezombifier",
+     "n": "Pista dos: un minijuego. Dentro de GTA 6 hay un juego de zombis con vista desde arriba, Street Trash tres, Dezombifier, que los personajes juegan en una consola."
+    },
+    {
+     "lay": "hero",
+     "k": "EL MODDER SPECLIZER",
+     "t": "UNA CIUDAD ENORME",
+     "b": "Calles que recuerdan a Nueva York",
+     "n": "El modder Speclizer cargó ese mapa y lo recorrió con la cámara normal del juego. Lo publicó el tres de diciembre, y es mucho más grande y detallado de lo que necesita un minijuego. Sus calles recuerdan muchísimo a Nueva York."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "EL CARGUERO PLATYPUS IV",
+     "b": "En el puerto de Millport",
+     "n": "Pista tres: el carguero Platypus cuatro, en Millport. En él aparece el mapa de Liberty City de GTA cuatro, con el nombre de la ciudad y un número: dos, nueve, cero, cuatro, dos, ocho."
+    },
+    {
+     "lay": "stat",
+     "k": "LA TEORÍA",
+     "t": "29 · 04 · 28",
+     "b": "GTA IV salió el 29 de abril de 2008",
+     "n": "Si lo lees como una fecha, sale el veintinueve de abril de dos mil veintiocho. Y GTA cuatro salió un veintinueve de abril, pero de dos mil ocho. Sería justo su vigésimo aniversario."
+    },
+    {
+     "lay": "list",
+     "k": "TEORÍAS",
+     "t": "DLC · GTA 7 · REMAKE DE GTA IV",
+     "b": "Ninguna está confirmada",
+     "n": "Con estas pistas, la comunidad baraja tres teorías: una expansión de Liberty City para GTA 6, que GTA siete vuelva allí, o un remake de GTA cuatro."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO CON EL HYPE",
+     "t": "PASÓ CON RED DEAD 2",
+     "b": "Tenía el mapa del primer juego y no hubo expansión",
+     "n": "Pero ojo con el hype. Como recuerda GamesRadar, Red Dead Redemption dos llevaba dentro el mapa del primer juego, y aquella expansión nunca llegó."
+    },
+    {
+     "lay": "stat",
+     "k": "ROCKSTAR",
+     "t": "SIN CONFIRMAR",
+     "b": "Ni expansión ni GTA 7 anunciados",
+     "n": "Y Rockstar no ha dicho nada. No hay ninguna expansión anunciada, y GTA 6 Online sigue sin fecha. Puede que solo sean guiños para los fans de toda la vida."
+    },
+    {
+     "lay": "hero",
+     "k": "TU OPINIÓN",
+     "t": "¿DLC, GTA 7 O GUIÑO?",
+     "b": "Te leo en comentarios",
+     "n": "¿Tú qué crees: expansión, GTA siete o un simple guiño? Déjalo en comentarios, y suscríbete a Zona Leonida para no perderte ninguna pista de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "C_top_guinos_cine_series",
+   "fmt": "v",
+   "formato": "top",
+   "title": "Top 5 guiños a pelis y series escondidos en GTA 6 #gta6 #shorts",
+   "thumb": [
+    "TOP 5",
+    "PELIS Y SERIES",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "TOP 5",
+     "t": "GUIÑOS A PELIS Y SERIES",
+     "b": "Escondidos en Leonida",
+     "n": "Cinco guiños a pelis y series escondidos en GTA 6."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "COLLATERAL",
+     "b": "Encuentro aleatorio en Vice City",
+     "n": "Cinco: Collateral. Un hombre de traje y gafas de sol se sube al coche de Jason y le da órdenes."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "SAW",
+     "b": "Hyde Island · solo en barco",
+     "n": "Cuatro: Saw. En Hyde Island, solo accesible en barco, te espera una trampa digna de la saga."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "TORTUGAS NINJA",
+     "b": "En las alcantarillas",
+     "n": "Tres: las Tortugas Ninja, con un guiño escondido en las alcantarillas."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "FAST AND FURIOUS",
+     "b": "Garaje en Vespucci Island",
+     "n": "Dos: Fast and Furious. En un garaje de Vespucci Island está el deportivo verde de Brian, y te lo llevas."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "DEXTER",
+     "b": "Trinity Apartments · Washington Island",
+     "n": "Y uno: Dexter. En Trinity Apartments hay un piso como el suyo, con sus herramientas en la azotea."
+    },
+    {
+     "lay": "hero",
+     "k": "¿TE FALTA ALGUNO?",
+     "t": "COMENTA TU FAVORITO",
+     "b": "",
+     "n": "¿Cuál te falta? Comenta y sigue a Zona Leonida."
+    }
+   ]
+  }
+ ]
+}

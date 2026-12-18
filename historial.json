@@ -86,7 +86,10 @@
   "Guía: robar una joyería con estiércol (tractor con esparcidor, aparcar apuntando a la puerta, Manure Spray en la rueda de armas, todos huyen, alarma y cámaras, caja/vitrinas/caja fuerte; no siempre funciona, tractor lento)",
   "Guía: quitar la niebla de todo el mapa (avioneta fumigadora en aeródromo de Southpoint, al norte de la 1.ª casa de Jason en Key Lento, desde el capítulo 1; combustible no da para todo, aterrizar y coger otro avión que reaparece; evitar base de Mile Zero; trofeo bronce The Goodtime State)",
   "Preguntas: ¿hay trucos en GTA 6? (61 trucos en 5 grupos tras acabar la historia, cada uno con su reto en la pestaña de Progreso; móvil + L1/R1 o LB/RB + cruceta; munición infinita 25 platas en campos de tiro, chaleco 100 entrenamientos, borrachera 2.500 $ en alcohol; paracaídas 50 saltos, flamenco hinchable 50 flamencos de cocaína, hora dorada 4 h de la mano; 21 vehículos, Rhino con retos de supervivencia; no hay truco para quitar estrellas; sin guardar ni trofeos en la sesión; MetaForge y Conquest Capped)",
-  "Noticias: 9 días sin parche antes de Navidad (último 1.003.001 del 8 dic; Rockstar sin anuncio ni fecha del 1.004; peticiones: repetir misiones, quedarse barcos y aviones, carreras sin rubber banding, mejor aparición al cargar; GamePro y PlayFront 17 dic)"
+  "Noticias: 9 días sin parche antes de Navidad (último 1.003.001 del 8 dic; Rockstar sin anuncio ni fecha del 1.004; peticiones: repetir misiones, quedarse barcos y aviones, carreras sin rubber banding, mejor aparición al cargar; GamePro y PlayFront 17 dic)",
+  "Guía: tatuaje secreto Butterfly Lady (Electric Fang Tattoo, Coral Avenue, Stockyard; edición Ultimate; recreativa DELUXX rosa y amarilla, tienda psicodélica; espalda; camiseta gratis en Stock 305 usando de nuevo la máquina; Lucia no se tatúa hasta el cap. 2)",
+  "Pistas de Liberty City (postal en motel cap. 2 hueco 7 etiqueta 107, GTA VI Countdown 5 dic; mapa del minijuego Street Trash III: Dezombifier cargado por Speclizer 3 dic; carguero Platypus IV en Millport 290428 = 29/04/2028, 20 años de GTA IV; teorías DLC/GTA 7/remake; RDR2 sin expansión; Rockstar sin confirmar)",
+  "Top 5 guiños a pelis y series (Collateral encuentro aleatorio, Saw en Hyde Island, Tortugas Ninja en alcantarillas, Fast and Furious Maibatsu Penumbra en Vespucci Island, Dexter en Trinity Apartments de Washington Island)"
  ],
  "formatos": [
   {
@@ -443,6 +446,21 @@
    "fecha": "2026-12-17",
    "hueco": "C",
    "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hueco": "B",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "hueco": "C",
+   "formato": "top"
   }
  ]
 }
