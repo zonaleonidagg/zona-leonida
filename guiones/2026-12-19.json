@@ -1,0 +1,59 @@
+{
+ "fecha": "2026-12-19",
+ "videos": [
+  {
+   "id": "A_informacion_premios_playstation_blog",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6 arrasa en los premios de PlayStation: 9 platinos #gta6 #shorts",
+   "thumb": ["9 PLATINOS", "PREMIOS PLAYSTATION", "SHORT"],
+   "slides": [
+    {"lay": "hero", "k": "NOTICIA", "t": "9 PLATINOS PARA GTA 6", "b": "Premios del año del PlayStation Blog", "n": "GTA 6 acaba de arrasar en los premios del año del PlayStation Blog: nueve platinos."},
+    {"lay": "stat", "k": "VOTAN LOS JUGADORES", "t": "9 DE 19", "b": "Categorías ganadas · 18 de diciembre", "n": "Los votan los jugadores, se anunciaron el dieciocho de diciembre, y GTA 6 se llevó nueve de las diecinueve categorías."},
+    {"lay": "list", "k": "GANÓ EN", "t": "HISTORIA · GRÁFICOS · BANDA SONORA", "b": "Arte, audio, accesibilidad y DualSense", "n": "Mejor historia, mejores gráficos, dirección de arte, diseño de audio, banda sonora, accesibilidad y mejor uso del DualSense."},
+    {"lay": "hero", "k": "MEJOR PERSONAJE NUEVO", "t": "LUCIA CAMINOS", "b": "Jason Duval, segundo", "n": "Lucia fue elegida mejor personaje nuevo, con Jason justo detrás en segundo puesto."},
+    {"lay": "stat", "k": "Y ADEMÁS", "t": "MEJOR JUEGO DE PS5", "b": "Por delante de Resident Evil Requiem", "n": "Y además, mejor juego de PS5 del año, por delante de Resident Evil Requiem."},
+    {"lay": "stat", "k": "ROCKSTAR", "t": "11 PLATINOS", "b": "Estudio del año + GTA Online", "n": "Rockstar suma once platinos en total: también ganó estudio del año, y GTA Online, mejor juego en curso."},
+    {"lay": "hero", "k": "¿Y TÚ?", "t": "¿SE LO MERECE?", "b": "Sigue a Zona Leonida", "n": "¿Se lo merece todo? Déjalo en comentarios y sígueme para más noticias de GTA 6."}
+   ]
+  },
+  {
+   "id": "B_guia_coches_clasicos_wyman",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "Los 5 coches clásicos de Wyman en GTA 6: todas las ubicaciones (Ultimate Edition)",
+   "thumb": ["5 CLÁSICOS", "TODAS LAS PIEZAS", "GUÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "LOS 5 CLÁSICOS DE WYMAN", "b": "Ultimate Edition · 15 restos", "n": "En GTA 6 hay cinco coches clásicos escondidos por Leonida, y un mecánico llamado Wyman te los restaura. Hoy te digo dónde está cada pieza, paso a paso."},
+    {"lay": "stat", "k": "REQUISITO", "t": "ULTIMATE EDITION", "b": "Capítulo 2 · tras el Thrillbilly Mud Club", "n": "Primero, el requisito: es contenido exclusivo de la Ultimate Edition. Se activa en el capítulo dos, después de las carreras de barro del Thrillbilly Mud Club, cuando recoges el buggy Dominator del sesenta y siete en el garaje Paradise de Watson Bay. Poco después, Wyman te escribe."},
+    {"lay": "list", "k": "CÓMO FUNCIONA", "t": "ESCANEA · AVISA · PAGA", "b": "App WAiNK · 15 restos · pestaña Exploración", "n": "El sistema es sencillo. Buscas coches abandonados del mismo modelo, los escaneas con la app WAiNK del móvil y Wyman aprovecha sus piezas. Son quince restos en total, y el progreso aparece en la pestaña de Exploración."},
+    {"lay": "num", "k": "1", "t": "'67 TRANSGRESSOR", "b": "3 restos · Port Gellhorn", "n": "Coche uno: el Transgressor del sesenta y siete. Sus tres restos están en Port Gellhorn."},
+    {"lay": "list", "k": "TRANSGRESSOR", "t": "TANGLEWOOD · GELLHORN AVE · DIRT MERCHANTS", "b": "Caravanas · casa azul con girasoles · cabaña de madera", "n": "Uno, en el parque de caravanas de Tanglewood Lane. Dos, detrás de una casa azul con girasoles en Gellhorn Avenue. Y tres, en el extremo sur del pueblo, junto a una cabaña de madera cerca de la tienda de motos Dirt Merchants."},
+    {"lay": "num", "k": "2", "t": "'70 RIATA", "b": "3 restos · los cayos", "n": "Coche dos: el Riata del setenta, repartido por los cayos. Uno está debajo de una casa en Sunset Drive, en Key Lento. Otro, en un garaje abierto al final de la calle Cangrejo, en Southwind. Y el último, detrás de una gasolinera abandonada en Old Fort Road, al norte del Grassrivers Cafe and Deli."},
+    {"lay": "num", "k": "3", "t": "'64 MAMBA GT", "b": "4 restos · dos bajo el agua", "n": "Coche tres: el Mamba GT del sesenta y cuatro, con cuatro restos."},
+    {"lay": "list", "k": "MAMBA GT", "t": "PRISIÓN · AMBROSIA · CHARCA · PUENTE ROTO", "b": "Granja gris · callejón · Thrillbilly · Moreau", "n": "Uno en el garaje de una granja gris al norte de la prisión estatal de Leonida. Otro en un callejón al sur de la gasolinera Xero de Ambrosia. El tercero, hundido en una charca junto al Thrillbilly Mud Club. Y el cuarto, en el agua, bajo el puente roto del norte de Moreau."},
+    {"lay": "num", "k": "4", "t": "REYNOLDS KIT CAR", "b": "5 restos · el más largo", "n": "Coche cuatro: el Reynolds Kit Car, el más largo, con cinco restos."},
+    {"lay": "list", "k": "KIT CAR", "t": "SALTON · CASANOVA · WATSON BAY · CAPRI · WILD HOG", "b": "Fuerza garajes · contenedor con herramienta de corte", "n": "Están en el taller Willie's Service Center de Salton, en Vice City; en una casa de Casanova Island; detrás de Donnie's Auto Repair, en Watson Bay; en el garaje de una mansión del noroeste de Capri; y dentro de un contenedor en Wild Hog Point. Para abrir ese contenedor necesitas la herramienta de corte del capítulo tres."},
+    {"lay": "stat", "k": "RESTAURAR", "t": "1.500 $ POR COCHE", "b": "Se paga con la app BuckMe", "n": "Cuando completas los restos de un coche, Wyman te cobra mil quinientos dólares por restaurarlo, y se paga con la app BuckMe."},
+    {"lay": "num", "k": "5", "t": "'72 DEVIANT", "b": "Sin restos · espera su llamada", "n": "Coche cinco, el premio final: el Deviant del setenta y dos. Aquí no hay que buscar nada. Unos días después de restaurar los otros cuatro, Wyman te llama, vuelves a pagarle y lo recoges en su desguace, a las afueras de Capri."},
+    {"lay": "list", "k": "CONSEJOS", "t": "REGÍSTRALOS · NO TE RETRASES", "b": "100 $ en Pay 'n' Spray · antes del capítulo 4", "n": "Dos consejos. Registra cada coche en un Pay and Spray por cien dólares o guárdalo en tu garaje; si no, vuelve al desguace. Y no lo dejes para tarde: varias guías avisan de que, a partir del capítulo cuatro, Wyman puede dejar de aceptar pagos."},
+    {"lay": "hero", "k": "¿CUÁL ES TU FAVORITO?", "t": "SUSCRÍBETE", "b": "Más guías en Zona Leonida", "n": "¿Con cuál de los cinco te quedas? Dímelo en comentarios, y suscríbete a Zona Leonida para más guías de GTA 6 en español."}
+   ]
+  },
+  {
+   "id": "C_preguntas_robar_avion_combate",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Se puede robar un avión de combate en GTA 6? #gta6 #shorts",
+   "thumb": ["¿ROBAR UN CAZA?", "SÍ, AQUÍ", "SHORT"],
+   "slides": [
+    {"lay": "hero", "k": "PREGUNTA", "t": "¿SE PUEDE ROBAR UN CAZA?", "b": "", "n": "¿Se puede robar un avión de combate en GTA 6? Sí, y te digo dónde."},
+    {"lay": "stat", "k": "EL AVIÓN", "t": "P-996 LAZER", "b": "Ametralladora + misiles", "n": "Es el P nueve nueve seis Lazer, con ametralladora y misiles."},
+    {"lay": "hero", "k": "DÓNDE", "t": "MILE ZERO AIR STATION", "b": "Base militar · suroeste de Leonida", "n": "Está en la base aérea Mile Zero, en el suroeste del mapa, al final de los cayos."},
+    {"lay": "stat", "k": "CUÁNDO", "t": "DESDE EL CAPÍTULO 1", "b": "Tras la primera misión de Jason", "n": "Y se puede muy pronto: basta con terminar la primera misión de Jason en el capítulo uno."},
+    {"lay": "list", "k": "CÓMO", "t": "ENTRA · CORRE · DESPEGA", "b": "Rompe la barrera · busca los cazas · súbete ya", "n": "Entra en coche rompiendo la barrera, ve hacia los cazas de la base, súbete al primero que alcances y despega sin pararte."},
+    {"lay": "hero", "k": "CUIDADO", "t": "SOLDADOS Y ESTRELLAS", "b": "Te lo pueden destruir antes de despegar", "n": "Ojo: hay soldados y blindados, el nivel de búsqueda sube rápido y pueden destruirte el avión antes de despegar. Sígueme para más dudas de GTA 6."}
+   ]
+  }
+ ]
+}
