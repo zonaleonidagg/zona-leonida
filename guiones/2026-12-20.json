@@ -1,0 +1,240 @@
+{
+ "fecha": "2026-12-20",
+ "videos": [
+  {
+   "id": "A_preguntas_zoo_wildland",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Hay un zoo en GTA 6? Sí, y puedes saltar con los tigres #gta6 #shorts",
+   "thumb": [
+    "¿HAY ZOO?",
+    "WILDLAND ZOO",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿HAY ZOO EN GTA 6?",
+     "b": "",
+     "n": "¿Hay un zoo en GTA 6? Sí, y casi nadie lo ha visitado."
+    },
+    {
+     "lay": "hero",
+     "k": "SE LLAMA",
+     "t": "WILDLAND ZOO",
+     "b": "Isla Waxman · entre Vice City y Vice Beach",
+     "n": "Se llama Wildland Zoo y ocupa casi toda la isla Waxman, entre Vice City y Vice Beach."
+    },
+    {
+     "lay": "list",
+     "k": "ANIMALES",
+     "t": "TIGRES · MONOS · CAIMANES",
+     "b": "Tigres de Bengala · chimpancés · macacos",
+     "n": "Tiene tigres de Bengala, chimpancés, macacos, caimanes y aves de la zona."
+    },
+    {
+     "lay": "stat",
+     "k": "NO TE LO PIERDAS",
+     "t": "LOROS QUE HABLAN",
+     "b": "Imitan lo que dice la gente",
+     "n": "Y una casa de pájaros tropicales con loros que imitan a las personas."
+    },
+    {
+     "lay": "hero",
+     "k": "¿SE PUEDE?",
+     "t": "SALTAR CON LOS TIGRES",
+     "b": "Pero no son nada amistosos",
+     "n": "¿Se puede saltar al recinto de los tigres? Se puede, pero no son nada amistosos y los guardias te verán."
+    },
+    {
+     "lay": "stat",
+     "k": "EXTRA",
+     "t": "ORCA EN EL ACUARIO",
+     "b": "Vice City Oceanarium · Barentine Drive",
+     "n": "Y si te quedas con ganas, en el acuario de Barentine Drive hay una orca y manatíes."
+    },
+    {
+     "lay": "hero",
+     "k": "¿LO CONOCÍAS?",
+     "t": "SÍGUEME",
+     "b": "Más dudas de GTA 6",
+     "n": "¿Lo conocías? Sígueme para más dudas de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "B_top_armas_unicas",
+   "fmt": "h",
+   "formato": "top",
+   "title": "Top 7 armas únicas de GTA 6 y dónde conseguirlas (una se pierde para siempre)",
+   "thumb": [
+    "7 ARMAS ÚNICAS",
+    "¡NO LA PIERDAS!",
+    "TOP"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "TOP 7",
+     "t": "ARMAS ÚNICAS DE GTA 6",
+     "b": "Dónde están y cómo conseguirlas",
+     "n": "En GTA 6 hay armas únicas escondidas por todo Leonida, y una de ellas se puede perder para siempre. Este es mi top siete, con dónde encontrar cada una."
+    },
+    {
+     "lay": "list",
+     "k": "¿QUÉ SON?",
+     "t": "DISEÑO EXCLUSIVO · MEJORAS FIJAS",
+     "b": "Icono de pistola amarillo · no se modifican",
+     "n": "Primero, qué son. Las armas únicas son versiones especiales de armas normales, con un diseño exclusivo y mejoras ya puestas que no se pueden cambiar. En el mapa y en el menú de progreso las reconoces por un icono de pistola amarillo."
+    },
+    {
+     "lay": "stat",
+     "k": "DÓNDE SALEN",
+     "t": "OPERACIONES ILEGALES",
+     "b": "Limpia el lugar y busca el arma",
+     "n": "Muchas están en operaciones ilegales: laboratorios, almacenes y narcopisos que puedes asaltar. Limpias el lugar y el arma está dentro."
+    },
+    {
+     "lay": "num",
+     "k": "7",
+     "t": "NIPPER .38 ZODIAC",
+     "b": "Laboratorio de Ocean Beach",
+     "n": "Número siete: la Nipper punto treinta y ocho Zodiac, una pistola compacta que encuentras en la operación ilegal del laboratorio de Ocean Beach."
+    },
+    {
+     "lay": "num",
+     "k": "6",
+     "t": "ES9 QUARTER MILE",
+     "b": "Chatfield Storage · isla Waxman",
+     "n": "Número seis: la pistola militar ES nueve Quarter Mile, en el almacén Chatfield Storage and Logistics, en la isla Waxman."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "W-10 CHROMIUM",
+     "b": "Narcopiso de La Perle",
+     "n": "Número cinco: el subfusil W diez Chromium, con acabado cromado. Está en el narcopiso de La Perle, al norte de Vice City."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "556 CLUNKER",
+     "b": "Brooks Boatworks · Port Gellhorn",
+     "n": "Número cuatro: la carabina cincuenta y cinco seis Clunker, en el astillero Brooks Boatworks de Port Gellhorn."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "AKULUS KINGFISHERS",
+     "b": "Sunrise RV Park · norte de Cottonmouth Lake",
+     "n": "Número tres: el revólver pesado Akulus de los Kingfishers, en el parque de caravanas Sunrise, al norte del lago Cottonmouth."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "SM-69 KILLTELLIGENCE",
+     "b": "Primera cacería de Bret Vogel · capítulo 2",
+     "n": "Número dos: el rifle de caza SM sesenta y nueve Killtelligence. Este no se busca: es el premio de la primera misión de caza de Bret Vogel, en el capítulo dos."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "KALINGA .50 DE GIL",
+     "b": "Misión Safe Word · capítulo 3 · ¡perdible!",
+     "n": "Y número uno: la Kalinga punto cincuenta de Gil, para muchos la mejor pistola del juego. Está en la caja fuerte de prácticas al final de la misión Safe Word, en el capítulo tres."
+    },
+    {
+     "lay": "stat",
+     "k": "OJO",
+     "t": "SI NO LA ABRES, LA PIERDES",
+     "b": "Hace falta tener 1.500 $",
+     "n": "Ojo con esta: si no abres esa caja fuerte durante la misión, la pierdes para siempre. Y necesitas tener mil quinientos dólares para conseguirla, así que llega con dinero."
+    },
+    {
+     "lay": "num",
+     "k": "+",
+     "t": "W-22 KINGFISHERS",
+     "b": "Cabañas de pesca · Wetman Bay",
+     "n": "Y una mención especial: el rifle de caza menor W veintidós de los Kingfishers. Está en la operación ilegal de las cabañas de pesca de Wetman Bay, y es perfecto si te gusta cazar animales pequeños sin hacer mucho ruido."
+    },
+    {
+     "lay": "list",
+     "k": "CONSEJOS",
+     "t": "SIRVEN A LOS DOS · USA LA TAQUILLA",
+     "b": "Jason y Lucia · taquilla de armas",
+     "n": "Dos consejos antes de irte. Cuando consigues un arma única, la tienen tanto Jason como Lucia, así que no hace falta buscarla dos veces. Y para cambiar entre ellas usa la taquilla de armas, que no está en todas las tiendas de armas."
+    },
+    {
+     "lay": "hero",
+     "k": "¿CUÁL TE FALTA?",
+     "t": "SUSCRÍBETE",
+     "b": "Más guías en Zona Leonida",
+     "n": "¿Cuál te falta? Dímelo en comentarios, y suscríbete a Zona Leonida para más guías de GTA 6 en español."
+    }
+   ]
+  },
+  {
+   "id": "C_guia_estudiar_animales",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "Cómo estudiar animales en GTA 6: solo necesitas 100 para el 100 % #gta6 #shorts",
+   "thumb": [
+    "100 DE 255",
+    "ESTUDIA ANIMALES",
+    "SHORT"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "ESTUDIA ANIMALES",
+     "b": "Para el 100 %",
+     "n": "Si buscas el cien por cien de GTA 6, tienes que estudiar animales. Así se hace."
+    },
+    {
+     "lay": "stat",
+     "k": "CUÁNTOS",
+     "t": "100 DE 255",
+     "b": "No hace falta completarlos todos",
+     "n": "Hay doscientas cincuenta y cinco entradas, pero solo necesitas cien, las que tú quieras."
+    },
+    {
+     "lay": "list",
+     "k": "CÓMO",
+     "t": "PRISMÁTICOS · ZOOM · R1",
+     "b": "Rueda de armas · cruceta arriba · mantén R1 o RB",
+     "n": "Saca los prismáticos de la rueda de armas, haz zoom con la cruceta arriba y mantén R uno, o RB en Xbox, hasta que termine."
+    },
+    {
+     "lay": "hero",
+     "k": "TRUCO",
+     "t": "CADA RAZA CUENTA",
+     "b": "Perros y gatos por separado",
+     "n": "Truco: cada raza de perro y de gato cuenta por separado, así que estudia todas las que veas por la calle."
+    },
+    {
+     "lay": "hero",
+     "k": "SIN CAZAR",
+     "t": "NO HACE FALTA DISPARAR",
+     "b": "Basta con observarlos",
+     "n": "Y no hace falta cazar: basta con observarlos."
+    },
+    {
+     "lay": "stat",
+     "k": "SOLO AQUÍ",
+     "t": "ORCA Y MANATÍES",
+     "b": "Acuario de Barentine Drive",
+     "n": "La orca y los manatíes solo están en el acuario de Barentine Drive."
+    },
+    {
+     "lay": "hero",
+     "k": "PROGRESO",
+     "t": "MENÚ · PROGRESO · ANIMALES",
+     "b": "Sigue a Zona Leonida",
+     "n": "Tu avance lo ves en el menú, en Progreso y Animales. Sígueme para más guías de GTA 6."
+    }
+   ]
+  }
+ ]
+}

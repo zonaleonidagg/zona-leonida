@@ -92,7 +92,10 @@
   "Top 5 guiños a pelis y series (Collateral encuentro aleatorio, Saw en Hyde Island, Tortugas Ninja en alcantarillas, Fast and Furious Maibatsu Penumbra en Vespucci Island, Dexter en Trinity Apartments de Washington Island)",
   "Premios PS Blog GOTY 2026 (18 dic, votados por jugadores: GTA VI 9 platinos de 19 — personaje nuevo Lucia con Jason plata, historia, gráficos, dirección de arte, audio, banda sonora, accesibilidad, DualSense, mejor juego de PS5 ante RE Requiem; Rockstar 11 con estudio del año y GTA Online mejor juego en curso)",
   "Guía: coches clásicos de Wyman (Ultimate Edition, cap. 2 tras Thrillbilly Mud Club y buggy Dominator '67 en garaje Paradise de Watson Bay; 15 restos con WAiNK; Transgressor '67 3 en Port Gellhorn, Riata '70 3 en Key Lento/Southwind/Old Fort Rd, Mamba GT '64 4 prisión/Ambrosia/charca Thrillbilly/puente roto Moreau, Reynolds Kit Car 5 Salton/Casanova/Watson Bay/Capri/Wild Hog Point con herramienta de corte cap. 3; 1.500 $ por restauración con BuckMe; Deviant '72 por llamada; registrar 100 $ en Pay 'n' Spray; antes del cap. 4)",
-  "Preguntas: ¿se puede robar un avión de combate? (P-996 Lazer en Mile Zero Air Station, suroeste/cayos, tras la primera misión de Jason en cap. 1; romper barrera, subir y despegar ya; ametralladora y misiles; soldados, blindados y estrellas)"
+  "Preguntas: ¿se puede robar un avión de combate? (P-996 Lazer en Mile Zero Air Station, suroeste/cayos, tras la primera misión de Jason en cap. 1; romper barrera, subir y despegar ya; ametralladora y misiles; soldados, blindados y estrellas)",
+  "Preguntas: ¿hay zoo en GTA 6? (Wildland Zoo en isla Waxman entre Vice City y Vice Beach; tigres de Bengala, chimpancés, macacos, caimanes, aves; loros que imitan a la gente; se puede saltar al recinto del tigre pero atacan y los guardias reaccionan; orca y manatíes en el Vice City Oceanarium de Barentine Drive)",
+  "Top 7 armas únicas y dónde (Nipper .38 Zodiac lab de Ocean Beach, ES9 Quarter Mile Chatfield Storage isla Waxman, W-10 Chromium narcopiso de La Perle, 556 Clunker Brooks Boatworks Port Gellhorn, Akulus Kingfishers Sunrise RV Park, SM-69 Killtelligence 1.ª caza de Bret Vogel cap. 2, Kalinga .50 de Gil caja fuerte de Safe Word cap. 3 perdible 1.500 $; mención W-22 Kingfishers cabañas de pesca Wetman Bay; no modificables, icono amarillo, para Jason y Lucia, taquilla de armas)",
+  "Guía: estudiar animales (255 entradas, bastan 100 para el 100 %; prismáticos en la rueda, zoom con cruceta arriba, mantener R1/RB; cada raza de perro y gato cuenta; no hace falta cazar; orca y manatíes solo en el acuario de Barentine Drive; Menú > Progreso > Animales)"
  ],
  "formatos": [
   {
@@ -479,6 +482,21 @@
    "fecha": "2026-12-19",
    "hueco": "C",
    "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hueco": "A",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hueco": "B",
+   "formato": "top"
+  },
+  {
+   "fecha": "2026-12-20",
+   "hueco": "C",
+   "formato": "guia"
   }
  ]
 }
