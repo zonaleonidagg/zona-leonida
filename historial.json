@@ -95,7 +95,10 @@
   "Preguntas: ¿se puede robar un avión de combate? (P-996 Lazer en Mile Zero Air Station, suroeste/cayos, tras la primera misión de Jason en cap. 1; romper barrera, subir y despegar ya; ametralladora y misiles; soldados, blindados y estrellas)",
   "Preguntas: ¿hay zoo en GTA 6? (Wildland Zoo en isla Waxman entre Vice City y Vice Beach; tigres de Bengala, chimpancés, macacos, caimanes, aves; loros que imitan a la gente; se puede saltar al recinto del tigre pero atacan y los guardias reaccionan; orca y manatíes en el Vice City Oceanarium de Barentine Drive)",
   "Top 7 armas únicas y dónde (Nipper .38 Zodiac lab de Ocean Beach, ES9 Quarter Mile Chatfield Storage isla Waxman, W-10 Chromium narcopiso de La Perle, 556 Clunker Brooks Boatworks Port Gellhorn, Akulus Kingfishers Sunrise RV Park, SM-69 Killtelligence 1.ª caza de Bret Vogel cap. 2, Kalinga .50 de Gil caja fuerte de Safe Word cap. 3 perdible 1.500 $; mención W-22 Kingfishers cabañas de pesca Wetman Bay; no modificables, icono amarillo, para Jason y Lucia, taquilla de armas)",
-  "Guía: estudiar animales (255 entradas, bastan 100 para el 100 %; prismáticos en la rueda, zoom con cruceta arriba, mantener R1/RB; cada raza de perro y gato cuenta; no hace falta cazar; orca y manatíes solo en el acuario de Barentine Drive; Menú > Progreso > Animales)"
+  "Guía: estudiar animales (255 entradas, bastan 100 para el 100 %; prismáticos en la rueda, zoom con cruceta arriba, mantener R1/RB; cada raza de perro y gato cuenta; no hace falta cazar; orca y manatíes solo en el acuario de Barentine Drive; Menú > Progreso > Animales)",
+  "Guía: cambiar el cuerpo (membresía en recepción del gimnasio; fuerza = músculo: pesas, dominadas; cardio = definición: correr, bici, nadar, kayak, saco; comer de más/comida basura engorda, comer poco o irregular adelgaza; entrenar descansado y comido; app de fitness del móvil; Jason y Lucia cambian por separado)",
+  "Preguntas: qué pierdes al morir o ser arrestado (efectivo a 0 $, pequeña comisión de BuckMe, ahorro familiar y dinero en casa a salvo, armas recogidas se pierden y compradas en maletero/taquilla Ammu-Nation, bolsas del botín perdidas, coches robados se van y el tuyo puede ir al depósito, apareces cerca/hospital con tu pareja, misión vuelve al punto de control; consejos: depositar, comprar armas, escapar antes de vender)",
+  "Noticia: figuras oficiales de GTA 6 de Sideshow × Rockstar (anuncio 17 dic en el Holiday Special, escala 1:6 ≈30 cm, personajes/precio/fecha sin confirmar, registro RSVP; fans apuestan por Jason y Lucia)"
  ],
  "formatos": [
   {
@@ -497,6 +500,21 @@
    "fecha": "2026-12-20",
    "hueco": "C",
    "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hueco": "B",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hueco": "C",
+   "formato": "informacion"
   }
  ]
 }
