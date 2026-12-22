@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-22",
+ "videos": [
+  {
+   "id": "A_guia_casa_navidad",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "La casa de Navidad secreta de GTA 6 (y su barco reno) #gta6 #shorts",
+   "thumb": [
+    "CASA DE NAVIDAD",
+    "KEY LENTO",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA NAVIDEÑA",
+     "t": "LA CASA DE NAVIDAD DE GTA 6",
+     "b": "Luces, renos y un barco con nariz roja",
+     "n": "En GTA 6 hay una casa decorada de Navidad, y casi nadie sabe dónde está. Te llevo."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "VE A KEY LENTO",
+     "b": "Calle Sunset Drive, junto al agua",
+     "n": "Paso uno: ve a Key Lento, en los cayos, y busca la calle Sunset Drive, en la zona oeste, junto al agua."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "PASA LA TORRE BADGER",
+     "b": "Al suroeste de la primera casa de Jason",
+     "n": "Paso dos: está un poco más allá de la torre de Badger, al suroeste de la primera casa de Jason. No necesitas ninguna misión."
+    },
+    {
+     "lay": "hero",
+     "k": "TRUCO",
+     "t": "VE DE NOCHE",
+     "b": "La decoración está todo el año, las luces solo de noche",
+     "n": "Truco: ve de noche. La decoración está todo el año, pero las luces solo se encienden al oscurecer."
+    },
+    {
+     "lay": "list",
+     "k": "ESCANEA CON WAINK",
+     "t": "CASA · BARCO RUDOLPH TAO · CANICHE",
+     "b": "Curiosidades · Vehículos destacados · Animales",
+     "n": "Paso tres: saca la app WAiNK y escanea la casa, el barco Rudolph Tao con su nariz de reno y el caniche vestido de Papá Noel. Cada uno se apunta en tu colección."
+    },
+    {
+     "lay": "hero",
+     "k": "EXTRA",
+     "t": "¿TE LLEVAS EL BARCO?",
+     "b": "Tiene alarma, pero no rastreador",
+     "n": "Y si quieres el barco, engánchalo con un coche con remolque: tiene alarma, pero no rastreador. Sígueme para más guías de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "B_info_record_circana",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "GTA 6 bate el récord: el mayor lanzamiento de la historia en Estados Unidos (datos de Circana)",
+   "thumb": [
+    "RÉCORD HISTÓRICO",
+    "7.140 MILLONES $",
+    "NOTICIA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIA",
+     "t": "EL MAYOR LANZAMIENTO DE LA HISTORIA",
+     "b": "En Estados Unidos, según Circana",
+     "n": "Ya es oficial: GTA 6 es el mayor lanzamiento de un videojuego en la historia de Estados Unidos. Lo dicen los datos de ventas de noviembre de Circana, y hay récords que nadie esperaba. Te los cuento uno a uno."
+    },
+    {
+     "lay": "stat",
+     "k": "QUIÉN LO DICE",
+     "t": "CIRCANA · MAT PISCATELLA",
+     "b": "Ventas del 1 al 28 de noviembre",
+     "n": "Primero, de dónde salen estos datos. Circana es la empresa que mide las ventas de videojuegos en Estados Unidos, y su analista Mat Piscatella publicó el informe de noviembre, que cubre del uno al veintiocho."
+    },
+    {
+     "lay": "stat",
+     "k": "RÉCORD 1",
+     "t": "Nº1 DE NOVIEMBRE Y DE 2026",
+     "b": "Con solo nueve días a la venta",
+     "n": "Récord uno: GTA 6 fue el juego más vendido de noviembre y ya es el más vendido de todo dos mil veintiséis. Y eso que salió el diecinueve de noviembre, así que en el informe solo cuentan sus primeros nueve días."
+    },
+    {
+     "lay": "stat",
+     "k": "RÉCORD 2",
+     "t": "EL MÁS VENDIDO DE PS5 Y XBOX SERIES",
+     "b": "En dinero, de toda la generación",
+     "n": "Récord dos: en dólares, ya es el juego más vendido de la historia de PS5 y de Xbox Series. En unos días ha superado a todo lo que salió en esta generación."
+    },
+    {
+     "lay": "stat",
+     "k": "RÉCORD 3",
+     "t": "MÁS QUE EL BLACK FRIDAY",
+     "b": "En unidades, en PS5 y Xbox Series",
+     "n": "Récord tres, y este es curioso: según Circana, la semana del estreno de GTA 6 vendió más unidades en PS5 y en Xbox Series que la semana del Black Friday. Fue más fuerte que las rebajas más grandes del año."
+    },
+    {
+     "lay": "stat",
+     "k": "EL MERCADO ENTERO",
+     "t": "7.140 MILLONES $",
+     "b": "Gasto en videojuegos en noviembre · +31 %",
+     "n": "Y arrastró a todo el mercado. En noviembre, los estadounidenses gastaron siete mil ciento cuarenta millones de dólares en videojuegos, un treinta y uno por ciento más que el año pasado."
+    },
+    {
+     "lay": "stat",
+     "k": "ANTES → AHORA",
+     "t": "6.970 M$ (2020) → 7.140 M$ (2026)",
+     "b": "Nuevo récord de un mes de noviembre",
+     "n": "Es el mejor noviembre de la historia. El récord anterior era de dos mil veinte, en plena pandemia y con las consolas nuevas recién salidas: seis mil novecientos setenta millones."
+    },
+    {
+     "lay": "list",
+     "k": "TOP 3 DE NOVIEMBRE",
+     "t": "1 GTA 6 · 2 OCARINA OF TIME · 3 CALL OF DUTY",
+     "b": "Modern Warfare 4 baja del primer puesto",
+     "n": "El podio del mes: primero GTA 6, segundo el nuevo Zelda Ocarina of Time de Switch 2, y tercero Call of Duty Modern Warfare 4, que el mes anterior era el número uno."
+    },
+    {
+     "lay": "stat",
+     "k": "SORPRESA",
+     "t": "GTA V: PUESTO 18 → 9",
+     "b": "El juego de 2013 vuelve al top 10",
+     "n": "Y la sorpresa: GTA cinco, un juego de dos mil trece, subió del puesto dieciocho al nueve. Mucha gente se ha puesto a jugarlo, o a repetirlo, por la fiebre de GTA 6."
+    },
+    {
+     "lay": "stat",
+     "k": "CONSOLAS",
+     "t": "XBOX SERIES +207 %",
+     "b": "PS5 +26 % · Switch 2, la más vendida",
+     "n": "En consolas, el gasto subió un cincuenta y seis por ciento. La más vendida fue Switch 2, pero el gran salto fue de Xbox Series, que vendió en dinero un doscientos siete por ciento más. PS5 subió un veintiséis por ciento."
+    },
+    {
+     "lay": "hero",
+     "k": "Y PODRÍA SER MÁS",
+     "t": "FALTARON CONSOLAS",
+     "b": "Piscatella: muy probable que el stock frenara las ventas",
+     "n": "Y podría haber sido todavía más. Según Piscatella, es muy probable que la falta de consolas en las tiendas frenara las ventas de noviembre."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "SIN CIFRA EXACTA DE COPIAS",
+     "b": "Circana no publica las unidades de GTA 6",
+     "n": "Un detalle importante: Circana no ha dado cuántas copias exactas vendió GTA 6. Las cifras de millones que ves por internet son estimaciones de otras empresas, no datos oficiales."
+    },
+    {
+     "lay": "hero",
+     "k": "¿Y TÚ?",
+     "t": "¿TE COMPRASTE CONSOLA POR GTA 6?",
+     "b": "Cuéntalo en comentarios",
+     "n": "¿Tú te compraste consola solo para GTA 6? Cuéntamelo en comentarios, y suscríbete a Zona Leonida para no perderte ninguna noticia."
+    }
+   ]
+  },
+  {
+   "id": "C_resena_ajustes_recomendados",
+   "fmt": "v",
+   "formato": "resena",
+   "title": "Cambia estos ajustes de GTA 6 antes de jugar #gta6 #shorts",
+   "thumb": [
+    "AJUSTES",
+    "CÁMBIALOS YA",
+    "RECOMENDACIÓN"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "RECOMENDACIÓN",
+     "t": "CAMBIA ESTOS AJUSTES YA",
+     "b": "Según Red Bull Gaming y MetaForge",
+     "n": "Si GTA 6 se te ve borroso o te marea, cambia estos ajustes que recomiendan Red Bull Gaming y MetaForge."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "DESENFOQUE DE MOVIMIENTO: 0",
+     "b": "Imagen más nítida al girar la cámara",
+     "n": "Uno: desenfoque de movimiento a cero. Imagen mucho más nítida."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "SIN TEMBLOR DE CÁMARA",
+     "b": "Temblor: no · Balanceo: muy bajo",
+     "n": "Dos: quita el temblor de cámara y baja el balanceo. Adiós mareos."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "APUNTADO PARCIAL · AYUDA 4",
+     "b": "Te ayuda sin jugar por ti",
+     "n": "Tres: apuntado parcial y ayuda en cuatro. Te ayuda sin jugar por ti."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "SUBTÍTULOS: SÍ",
+     "b": "Con fondo y nombre de quien habla",
+     "n": "Cuatro: subtítulos activados, con fondo y nombre de quien habla."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "TELE EN MODO JUEGO",
+     "b": "Suavizado de movimiento: apagado",
+     "n": "Cinco: en la tele, modo juego y suavizado de movimiento apagado."
+    },
+    {
+     "lay": "hero",
+     "k": "SI HACES DIRECTOS",
+     "t": "SILENCIAR MÚSICA CON LICENCIA",
+     "b": "Reduce avisos, pero no protege del todo",
+     "n": "Y si haces directos, silencia la música con licencia. Sígueme para más consejos de GTA 6."
+    }
+   ]
+  }
+ ]
+}

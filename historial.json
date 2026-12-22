@@ -98,7 +98,10 @@
   "Guía: estudiar animales (255 entradas, bastan 100 para el 100 %; prismáticos en la rueda, zoom con cruceta arriba, mantener R1/RB; cada raza de perro y gato cuenta; no hace falta cazar; orca y manatíes solo en el acuario de Barentine Drive; Menú > Progreso > Animales)",
   "Guía: cambiar el cuerpo (membresía en recepción del gimnasio; fuerza = músculo: pesas, dominadas; cardio = definición: correr, bici, nadar, kayak, saco; comer de más/comida basura engorda, comer poco o irregular adelgaza; entrenar descansado y comido; app de fitness del móvil; Jason y Lucia cambian por separado)",
   "Preguntas: qué pierdes al morir o ser arrestado (efectivo a 0 $, pequeña comisión de BuckMe, ahorro familiar y dinero en casa a salvo, armas recogidas se pierden y compradas en maletero/taquilla Ammu-Nation, bolsas del botín perdidas, coches robados se van y el tuyo puede ir al depósito, apareces cerca/hospital con tu pareja, misión vuelve al punto de control; consejos: depositar, comprar armas, escapar antes de vender)",
-  "Noticia: figuras oficiales de GTA 6 de Sideshow × Rockstar (anuncio 17 dic en el Holiday Special, escala 1:6 ≈30 cm, personajes/precio/fecha sin confirmar, registro RSVP; fans apuestan por Jason y Lucia)"
+  "Noticia: figuras oficiales de GTA 6 de Sideshow × Rockstar (anuncio 17 dic en el Holiday Special, escala 1:6 ≈30 cm, personajes/precio/fecha sin confirmar, registro RSVP; fans apuestan por Jason y Lucia)",
+  "Guía: casa de Navidad (Sunset Drive, oeste de Key Lento, pasada la torre Badger R&D, al suroeste de la 1.ª casa de Jason; decoración todo el año, luces de noche; WAiNK: casa en Curiosidades, barco Nagasaki Rudolph Tao en Vehículos destacados, caniche navideño en Animales; barco con alarma sin rastreador, remolque)",
+  "Circana noviembre 2026 (1–28 nov): GTA 6 mayor lanzamiento de la historia en EE. UU. en dólares, nº1 de noviembre y de 2026, más vendido de PS5/Xbox Series en dólares, semana de estreno > Black Friday en unidades; gasto récord 7.140 M$ +31 % (antes 6.970 M$ en 2020); top 3 GTA 6/Ocarina of Time/CoD MW4; GTA V 18→9; hardware +56 % 1.100 M$, Switch 2 1.ª, Xbox Series +207 %, PS5 +26 %; falta de stock; Circana sin cifra de unidades",
+  "Reseña/recomendación: ajustes recomendados (Red Bull Gaming y MetaForge: desenfoque 0, sin temblor y balanceo bajo, apuntado parcial y ayuda 4, subtítulos con fondo y nombres, TV modo juego sin suavizado, silenciar música con licencia en directos)"
  ],
  "formatos": [
   {
@@ -515,6 +518,21 @@
    "fecha": "2026-12-21",
    "hueco": "C",
    "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hueco": "B",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-22",
+   "hueco": "C",
+   "formato": "resena"
   }
  ]
 }
