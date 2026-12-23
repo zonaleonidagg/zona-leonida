@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-23",
+ "videos": [
+  {
+   "id": "A_info_caida_xbox",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "Xbox se cayó 6 horas y muchos no pudieron jugar GTA 6: cómo evitarlo #gta6 #shorts",
+   "thumb": [
+    "XBOX CAÍDO",
+    "SIN GTA 6",
+    "NOTICIA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIA",
+     "t": "XBOX SE CAYÓ Y SIN GTA 6",
+     "b": "Lunes 22 de diciembre",
+     "n": "Ayer muchos jugadores de Xbox no pudieron abrir GTA 6. Te cuento qué pasó y cómo evitarlo."
+    },
+    {
+     "lay": "stat",
+     "k": "CUÁNTO DURÓ",
+     "t": "UNAS 6 HORAS",
+     "b": "De las 5:30 de la mañana a casi mediodía, hora del este de EE. UU.",
+     "n": "El inicio de sesión de Xbox falló unas seis horas, desde las cinco y media de la mañana hasta casi el mediodía, hora del este de Estados Unidos."
+    },
+    {
+     "lay": "hero",
+     "k": "LA CAUSA",
+     "t": "SERVIDORES DESINCRONIZADOS",
+     "b": "Según Xbox Support",
+     "n": "Xbox dice que fue un error de sincronización en sus servidores. No fue culpa de Rockstar."
+    },
+    {
+     "lay": "hero",
+     "k": "A QUIÉN AFECTÓ",
+     "t": "JUEGOS DIGITALES",
+     "b": "Si tu consola no era tu Xbox principal",
+     "n": "Afectó a quien tenía el juego digital en una consola que no era su Xbox principal."
+    },
+    {
+     "lay": "list",
+     "k": "CÓMO EVITARLO",
+     "t": "PERFIL · AJUSTES · GENERAL · PERSONALIZACIÓN",
+     "b": "Mi Xbox principal: actívalo en tu consola",
+     "n": "La solución: en ajustes, general, personalización, marca esa consola como tu Xbox principal. Así tus juegos digitales arrancan aunque caiga el servicio."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "MÁXIMO 5 CAMBIOS AL AÑO",
+     "b": "Elige bien la consola",
+     "n": "Ojo: solo puedes cambiarla cinco veces al año. Sígueme para más noticias de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "B_guia_emisoras_secretas",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "Las 2 emisoras SECRETAS de GTA 6 y cómo desbloquearlas para siempre",
+   "thumb": [
+    "EMISORAS SECRETAS",
+    "DESBLOQUÉALAS",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "2 EMISORAS SECRETAS",
+     "b": "No vienen en la radio al empezar",
+     "n": "GTA 6 esconde dos emisoras de radio secretas que no aparecen al empezar el juego. Si no las has desbloqueado, te estás perdiendo música. Hoy te enseño a conseguir las dos, paso a paso."
+    },
+    {
+     "lay": "list",
+     "k": "LAS DOS",
+     "t": "THE VAULT · THE SNIPER OF LA PERLE",
+     "b": "Una de club y una mixtape",
+     "n": "Son estas dos: The Vault, con la música electrónica de una discoteca de Vice City, y The Sniper of La Perle, una mixtape de Kodak Black. Según las guías de VGC y Gfinity, son las únicas emisoras exclusivas que se quedan para siempre en tu radio."
+    },
+    {
+     "lay": "hero",
+     "k": "LO QUE NECESITAS",
+     "t": "LA APP WAINK",
+     "b": "Se desbloquean escaneando carteles",
+     "n": "Para las dos necesitas lo mismo: la app WAiNK del móvil. Se desbloquean escaneando carteles con la cámara del teléfono."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "VE A THE VAULT",
+     "b": "Centro de Vice City, una manzana al oeste de Nine1Nine",
+     "n": "Empezamos con The Vault. Ve a la discoteca The Vault, en el centro de Vice City, una manzana al oeste del club Nine1Nine. En el mapa tiene un icono propio."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "ESCANEA EL CARTEL ROJO",
+     "b": "Junto a la taquilla, al subir las escaleras",
+     "n": "Entra por la puerta principal y sube el primer tramo de escaleras. Junto a la taquilla verás un cartel rojo de The Vault. Escanéalo con WAiNK y listo."
+    },
+    {
+     "lay": "stat",
+     "k": "RECOMPENSA",
+     "t": "THE VAULT FM",
+     "b": "La música del club, en tu coche",
+     "n": "Desde ese momento, The Vault FM aparece en la radio del coche. Pone la misma música electrónica y de baile que suena dentro de la discoteca, con remezclas de artistas como DJ Koze o Four Tet."
+    },
+    {
+     "lay": "hero",
+     "k": "SEGUNDA EMISORA",
+     "t": "THE SNIPER OF LA PERLE",
+     "b": "4 carteles para escanear",
+     "n": "Ahora la segunda, que es más larga: The Sniper of La Perle. Aquí tienes que escanear cuatro carteles, casi todos en el barrio de La Perle, en Vice City."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "AUNT ZOLA'S SOUL FOOD",
+     "b": "En el tablón de anuncios, dentro del restaurante",
+     "n": "Cartel uno: el restaurante Aunt Zola's Soul Food, en La Perle. Está dentro, en un pequeño cartel en el tablón de la pared."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "TWA PONYA TATTOO",
+     "b": "En una mesita, justo al entrar",
+     "n": "Cartel dos: el estudio de tatuajes Twa Ponya, enfrente del restaurante. Está en una mesita, a la derecha nada más entrar."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "DRIP DROPS",
+     "b": "En el mostrador de la tienda de ropa",
+     "n": "Cartel tres: la tienda de ropa Drip Drops, a una manzana del tatuador. Está en el mostrador, junto a la caja."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "JACK OF HEARTS",
+     "b": "Estudio de grabación del 2.º piso · capítulo 3",
+     "n": "Cartel cuatro, el más difícil: el club Jack of Hearts, en Crosstown, al lado de La Perle. Sube al segundo piso, entra en el estudio de grabación y gira a la izquierda: el cartel está sobre el equipo. Ojo, no puedes entrar hasta el capítulo tres."
+    },
+    {
+     "lay": "hero",
+     "k": "DÓNDE ESCUCHARLA",
+     "t": "EN PROGRAMAS A LA CARTA",
+     "b": "No sale en la lista de emisoras",
+     "n": "Con los cuatro escaneados, la mixtape queda desbloqueada. Pero cuidado: como es una mixtape, no sale en la lista normal de emisoras. La encontrarás en la sección de podcasts y programas a la carta de la radio."
+    },
+    {
+     "lay": "hero",
+     "k": "DATO",
+     "t": "LA RADIO DEL MUD CLUB NO SE QUEDA",
+     "b": "Solo suena allí",
+     "n": "Un dato extra: otras emisoras exclusivas, como la que suena en el Thrillbilly Mud Club, solo se escuchan en ese lugar y no se quedan en tu radio."
+    },
+    {
+     "lay": "hero",
+     "k": "¿Y TÚ?",
+     "t": "¿CUÁL ES TU EMISORA FAVORITA?",
+     "b": "Cuéntalo en comentarios",
+     "n": "¿Cuál es tu emisora favorita de GTA 6? Cuéntamelo en comentarios, y suscríbete a Zona Leonida para más guías en español."
+    }
+   ]
+  },
+  {
+   "id": "C_preguntas_mascotas",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Se puede tener mascota en GTA 6? La respuesta te sorprende #gta6 #shorts",
+   "thumb": [
+    "¿MASCOTA?",
+    "SOLO UNA",
+    "PREGUNTAS"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿SE PUEDE TENER MASCOTA?",
+     "b": "Perros, gatos... ¿o algo más raro?",
+     "n": "¿Se puede tener mascota en GTA 6? Es de las dudas más buscadas, y la respuesta tiene truco."
+    },
+    {
+     "lay": "hero",
+     "k": "RESPUESTA CORTA",
+     "t": "PERRO O GATO: NO",
+     "b": "No hay tienda ni refugio para adoptar",
+     "n": "Perro o gato propio, no: no hay tienda de mascotas ni refugio para adoptar, y los animales no te siguen."
+    },
+    {
+     "lay": "list",
+     "k": "PERO SÍ PUEDES",
+     "t": "ACARICIAR · REÑIR · ESTUDIAR",
+     "b": "Acércate a un perro a pie",
+     "n": "Pero sí puedes acercarte a un perro a pie y elegir entre acariciarlo, reñirle o estudiarlo."
+    },
+    {
+     "lay": "hero",
+     "k": "SI LO ACARICIAS",
+     "t": "SUENA UN AVISO Y SALE UN ANGELITO",
+     "b": "Señal de buena acción",
+     "n": "Si lo acaricias, suena un aviso y aparece un pequeño angelito en pantalla."
+    },
+    {
+     "lay": "hero",
+     "k": "LA SORPRESA",
+     "t": "DOLORES, LA SERPIENTE DE JASON",
+     "b": "En su casa de Key Lento",
+     "n": "Y la sorpresa: Jason sí tiene mascota. Es Dolores, una serpiente que vive en un terrario en su casa de Key Lento."
+    },
+    {
+     "lay": "stat",
+     "k": "DALE DE COMER",
+     "t": "UN RATÓN = MÁS CONCENTRACIÓN",
+     "b": "Acércate al terrario y pulsa el botón",
+     "n": "Acércate al terrario y dale de comer un ratón: sube la concentración de Jason. Sígueme para más dudas de GTA 6."
+    }
+   ]
+  }
+ ]
+}

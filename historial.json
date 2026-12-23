@@ -101,7 +101,10 @@
   "Noticia: figuras oficiales de GTA 6 de Sideshow × Rockstar (anuncio 17 dic en el Holiday Special, escala 1:6 ≈30 cm, personajes/precio/fecha sin confirmar, registro RSVP; fans apuestan por Jason y Lucia)",
   "Guía: casa de Navidad (Sunset Drive, oeste de Key Lento, pasada la torre Badger R&D, al suroeste de la 1.ª casa de Jason; decoración todo el año, luces de noche; WAiNK: casa en Curiosidades, barco Nagasaki Rudolph Tao en Vehículos destacados, caniche navideño en Animales; barco con alarma sin rastreador, remolque)",
   "Circana noviembre 2026 (1–28 nov): GTA 6 mayor lanzamiento de la historia en EE. UU. en dólares, nº1 de noviembre y de 2026, más vendido de PS5/Xbox Series en dólares, semana de estreno > Black Friday en unidades; gasto récord 7.140 M$ +31 % (antes 6.970 M$ en 2020); top 3 GTA 6/Ocarina of Time/CoD MW4; GTA V 18→9; hardware +56 % 1.100 M$, Switch 2 1.ª, Xbox Series +207 %, PS5 +26 %; falta de stock; Circana sin cifra de unidades",
-  "Reseña/recomendación: ajustes recomendados (Red Bull Gaming y MetaForge: desenfoque 0, sin temblor y balanceo bajo, apuntado parcial y ayuda 4, subtítulos con fondo y nombres, TV modo juego sin suavizado, silenciar música con licencia en directos)"
+  "Reseña/recomendación: ajustes recomendados (Red Bull Gaming y MetaForge: desenfoque 0, sin temblor y balanceo bajo, apuntado parcial y ayuda 4, subtítulos con fondo y nombres, TV modo juego sin suavizado, silenciar música con licencia en directos)",
+  "Noticia: caída de Xbox del 22 dic (≈6 h, 5:30 a.m.–mediodía ET, error de sincronización de servidores según Xbox Support; GTA 6 digital no arrancaba si la consola no era 'Mi Xbox principal'; solución: Perfil y sistema > Ajustes > General > Personalización > Mi Xbox principal, máx. 5 cambios al año)",
+  "Guía: 2 emisoras secretas (The Vault FM: cartel rojo junto a la taquilla de la discoteca The Vault, centro de Vice City al oeste de Nine1Nine; The Sniper of La Perle, mixtape de Kodak Black: 4 carteles con WAiNK en Aunt Zola's Soul Food, Twa Ponya Tattoo, Drip Drops y estudio del 2.º piso de Jack of Hearts en Crosstown desde cap. 3; se escucha en programas a la carta; radio del Thrillbilly Mud Club no se queda)",
+  "Preguntas: ¿se puede tener mascota? (no se adoptan perros ni gatos ni te siguen; con perros: acariciar/reñir/estudiar, aviso y angelito al acariciar; Dolores, serpiente de Jason en terrario de su casa de Key Lento, darle un ratón sube la concentración/Focus)"
  ],
  "formatos": [
   {
@@ -533,6 +536,21 @@
    "fecha": "2026-12-22",
    "hueco": "C",
    "formato": "resena"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hueco": "A",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-23",
+   "hueco": "C",
+   "formato": "preguntas"
   }
  ]
 }
