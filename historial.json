@@ -104,7 +104,10 @@
   "Reseña/recomendación: ajustes recomendados (Red Bull Gaming y MetaForge: desenfoque 0, sin temblor y balanceo bajo, apuntado parcial y ayuda 4, subtítulos con fondo y nombres, TV modo juego sin suavizado, silenciar música con licencia en directos)",
   "Noticia: caída de Xbox del 22 dic (≈6 h, 5:30 a.m.–mediodía ET, error de sincronización de servidores según Xbox Support; GTA 6 digital no arrancaba si la consola no era 'Mi Xbox principal'; solución: Perfil y sistema > Ajustes > General > Personalización > Mi Xbox principal, máx. 5 cambios al año)",
   "Guía: 2 emisoras secretas (The Vault FM: cartel rojo junto a la taquilla de la discoteca The Vault, centro de Vice City al oeste de Nine1Nine; The Sniper of La Perle, mixtape de Kodak Black: 4 carteles con WAiNK en Aunt Zola's Soul Food, Twa Ponya Tattoo, Drip Drops y estudio del 2.º piso de Jack of Hearts en Crosstown desde cap. 3; se escucha en programas a la carta; radio del Thrillbilly Mud Club no se queda)",
-  "Preguntas: ¿se puede tener mascota? (no se adoptan perros ni gatos ni te siguen; con perros: acariciar/reñir/estudiar, aviso y angelito al acariciar; Dolores, serpiente de Jason en terrario de su casa de Key Lento, darle un ratón sube la concentración/Focus)"
+  "Preguntas: ¿se puede tener mascota? (no se adoptan perros ni gatos ni te siguen; con perros: acariciar/reñir/estudiar, aviso y angelito al acariciar; Dolores, serpiente de Jason en terrario de su casa de Key Lento, darle un ratón sube la concentración/Focus)",
+  "Preguntas: quiz de Nochebuena (8 premios en TGA, app WAiNK, máximo 6 estrellas, casa de Navidad en Key Lento, Dolores la serpiente de Jason)",
+  "Guía: barco fantasma y cuchillo maldito (faro de la isla Little Hardin, Leonard County, noreste; de noche hacia medianoche; fareros fantasma desde arriba; foto opcional al pie de la escalera; diario junto a la chimenea de la casa en ruinas al noroeste; equipo de buceo en barco del muelle; navegar al este, niebla y motor apagado; bucear con detector de metales hasta barco hundido; cuchillo único verde; tras la 1 AM mirar al noreste con prismáticos desde el faro; si amanece, otra noche; sin dinero ni trofeo confirmado)",
+  "Meme: Nochebuena en Leonida (GTA Online con nieve y gorros de reno hasta el 6 ene vs GTA 6 sin nieve ni evento, casa de Navidad de Key Lento, 'un robo más y voy', policía 6 estrellas)"
  ],
  "formatos": [
   {
@@ -551,6 +554,21 @@
    "fecha": "2026-12-23",
    "hueco": "C",
    "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hueco": "A",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-24",
+   "hueco": "C",
+   "formato": "meme"
   }
  ]
 }
