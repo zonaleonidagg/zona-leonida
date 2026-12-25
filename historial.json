@@ -107,7 +107,10 @@
   "Preguntas: ¿se puede tener mascota? (no se adoptan perros ni gatos ni te siguen; con perros: acariciar/reñir/estudiar, aviso y angelito al acariciar; Dolores, serpiente de Jason en terrario de su casa de Key Lento, darle un ratón sube la concentración/Focus)",
   "Preguntas: quiz de Nochebuena (8 premios en TGA, app WAiNK, máximo 6 estrellas, casa de Navidad en Key Lento, Dolores la serpiente de Jason)",
   "Guía: barco fantasma y cuchillo maldito (faro de la isla Little Hardin, Leonard County, noreste; de noche hacia medianoche; fareros fantasma desde arriba; foto opcional al pie de la escalera; diario junto a la chimenea de la casa en ruinas al noroeste; equipo de buceo en barco del muelle; navegar al este, niebla y motor apagado; bucear con detector de metales hasta barco hundido; cuchillo único verde; tras la 1 AM mirar al noreste con prismáticos desde el faro; si amanece, otra noche; sin dinero ni trofeo confirmado)",
-  "Meme: Nochebuena en Leonida (GTA Online con nieve y gorros de reno hasta el 6 ene vs GTA 6 sin nieve ni evento, casa de Navidad de Key Lento, 'un robo más y voy', policía 6 estrellas)"
+  "Meme: Nochebuena en Leonida (GTA Online con nieve y gorros de reno hasta el 6 ene vs GTA 6 sin nieve ni evento, casa de Navidad de Key Lento, 'un robo más y voy', policía 6 estrellas)",
+  "Guía: avioneta estrellada y yate Undaunted (Pelican Valley en Grassrivers al noroeste de Key Lento, sin marcador; paquetes y libreta del piloto; al oeste de Bobcat Key; dinero abajo y 3 paquetes arriba; subfusil Vatra en el fondo bajo el yate; vender a un perista)",
+  "Preguntas: qué hacer después del final, sin spoilers (misma partida, vuelve a antes de la misión final y se puede repetir; Jason y Lucia; se conserva dinero/armas/vehículos/garajes/progreso y secundarias; sin menú para repetir misiones; 61 trucos tras la historia; lista del 100 % en Progreso: 100 flamencos, 100 lugares WAiNK, 100 animales, 33 descubrimientos submarinos empezando por Kenton; robos y Maximum Withdrawal 5 cámaras; carreras/billar/minigolf/buceo; 6 estrellas; GTA 6 Online sin fecha)",
+  "Noticia: GTA 6 nº1 en PlayStation (PS Blog 7 dic: nº1 de descargas PS5 de noviembre en EE. UU./Canadá y Europa con ≈12 días; top 3 EE. UU. GTA 6, CoD MW4, FC 27; TrueTrophies: más jugado cada semana desde el lanzamiento, Fortnite 2.º y Roblox 3.º)"
  ],
  "formatos": [
   {
@@ -569,6 +572,21 @@
    "fecha": "2026-12-24",
    "hueco": "C",
    "formato": "meme"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hueco": "B",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-25",
+   "hueco": "C",
+   "formato": "informacion"
   }
  ]
 }
