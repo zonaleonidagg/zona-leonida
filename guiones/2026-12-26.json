@@ -1,0 +1,57 @@
+{
+ "fecha": "2026-12-26",
+ "videos": [
+  {
+   "id": "A_guia_motel_la_cascara",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "GTA 6: cómo robar el motel La Cascara (código 6969, arma única y Dominator) #gta6 #shorts",
+   "thumb": ["LA CASCARA", "CÓDIGO 6969", "GUÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA", "t": "EL MOTEL LA CASCARA", "b": "Caja fuerte · arma única · coche con nitro", "n": "El motel La Cascara es uno de los robos más rentables de GTA 6, y así se hace."},
+    {"lay": "stat", "k": "DÓNDE Y CUÁNDO", "t": "PORT GELLHORN", "b": "Capítulo 2 · robo a Kolt and Associates", "n": "Está en Port Gellhorn y se desbloquea en el capítulo dos. Es un golpe contra la banda Kolt."},
+    {"lay": "num", "k": "1", "t": "PREPÁRATE BIEN", "b": "Chaleco · silenciador · Zombix y adrenalina", "n": "Uno: ve con chaleco, silenciador y botiquines, porque es de los robos más largos y duros."},
+    {"lay": "num", "k": "2", "t": "SUBE AL ÚLTIMO PISO", "b": "Escaleras del extremo izquierdo · pastillas en la mesa", "n": "Dos: sube por las escaleras del lado izquierdo hasta el último piso, elimina a los guardias y coge las pastillas."},
+    {"lay": "stat", "k": "3 · TRAS LA REJA", "t": "CÓDIGO 6969", "b": "Caja fuerte con miles de dólares en efectivo", "n": "Tres: tras la puerta enrejada está la caja fuerte. El código es seis, nueve, seis, nueve."},
+    {"lay": "num", "k": "4", "t": "SMG ÚNICA VF5C", "b": "Maletín de la sala de al lado · va a tu taquilla", "n": "Cuatro: en la sala de al lado hay un subfusil único, el Scrapper VF5C, que se queda en tu taquilla."},
+    {"lay": "hero", "k": "5 · HUIDA", "t": "VAPID FIREBUG DOMINATOR", "b": "Aparcado junto al motel · con nitro", "n": "Y cinco: baja y llévate el Vapid Firebug Dominator, un coche con nitro aparcado junto al motel. Sígueme para más guías de GTA 6."}
+   ]
+  },
+  {
+   "id": "B_info_noticias_semana_26dic",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "GTA 6: 2 exabytes de descargas, el vídeo de Travis Scott con Lucia y la votación de Japón",
+   "thumb": ["2 EXABYTES", "NOTICIAS GTA 6", "SEMANA"],
+   "slides": [
+    {"lay": "hero", "k": "NOTICIAS DE LA SEMANA", "t": "GTA 6 ROMPE INTERNET", "b": "Descargas récord · Travis Scott · Japón · vinilos · parches", "n": "Esta semana de Navidad GTA 6 no ha parado: descargas récord, un videoclip con la actriz de Lucia, una votación en Japón que sorprende y ventas de vinilos que nadie esperaba. Te lo cuento todo en dos minutos."},
+    {"lay": "stat", "k": "AKAMAI · 22 DIC", "t": "CASI 2 EXABYTES", "b": "Más de 1.990 petabytes descargados del 9 al 19 de noviembre", "n": "Empezamos por las cifras. Akamai, una de las empresas que reparte las descargas, publicó el veintidós de diciembre que entregó casi dos exabytes de GTA 6 a las consolas, más de mil novecientos noventa petabytes, entre el nueve y el diecinueve de noviembre."},
+    {"lay": "stat", "k": "PICO DEL LANZAMIENTO", "t": "65 TBPS", "b": "55 Tbps al abrir la precarga · 40 Tbps después", "n": "El día del lanzamiento el tráfico llegó a unos sesenta y cinco terabits por segundo. Al abrir la precarga ya rondaba los cincuenta y cinco."},
+    {"lay": "stat", "k": "ATAQUES FRENADOS", "t": "+1.000 ATAQUES DDOS", "b": "Desde agosto · el mayor, de 471 Gbps en la semana de estreno", "n": "Y no todo fue tráfico normal: Akamai dice que frenó más de mil ataques de denegación de servicio contra Rockstar desde agosto. El mayor, de cuatrocientos setenta y un gigabits por segundo, llegó en la semana del estreno."},
+    {"lay": "hero", "k": "MÚSICA · 23 DIC", "t": "TRAVIS SCOTT × LUCIA", "b": "Videoclip de Burn This Sh*t Down · dirige Gabriel Moses", "n": "Segunda noticia. El veintitrés de diciembre Travis Scott estrenó el videoclip de una de sus dos canciones de la banda sonora de GTA 6, dirigido por Gabriel Moses."},
+    {"lay": "list", "k": "QUIÉN SALE", "t": "MANNI L. PEREZ", "b": "La actriz de Lucia · premio a mejor actuación en The Game Awards", "n": "La protagonista es Manni L. Perez, la actriz que da vida a Lucia y que ganó el premio a mejor actuación en The Game Awards. El vídeo dura unos cinco minutos y está lleno de guiños al juego."},
+    {"lay": "stat", "k": "FAMITSU · 22 DIC", "t": "Nº2 EN JAPÓN", "b": "Votación de 186 creadores japoneses", "n": "Tercera. La revista japonesa Famitsu preguntó a ciento ochenta y seis creadores y famosos del mundo del videojuego por sus juegos del año. GTA 6 quedó segundo."},
+    {"lay": "num", "k": "TOP 5", "t": "OCARINA OF TIME PRIMERO", "b": "1 Ocarina of Time · 2 GTA 6 · 3 RE Requiem · 4 Pokopia · 5 Onimusha", "n": "El primero fue el remake de Zelda Ocarina of Time. Detrás de GTA 6 quedaron Resident Evil Requiem, Pokémon Pokopia y Onimusha Way of the Sword. Un resultado distinto al de The Game Awards, donde ganó GTA 6."},
+    {"lay": "stat", "k": "LUMINATE · EE. UU.", "t": "94.281 VINILOS", "b": "Nº1 en vinilo del 20 nov al 10 dic · 43.722 CD, nº3", "n": "Cuarta. Según los datos de Luminate en Estados Unidos, el disco de la banda sonora vendió noventa y cuatro mil doscientos ochenta y un vinilos entre el veinte de noviembre y el diez de diciembre. Fue el vinilo más vendido de esas fechas. En CD vendió cuarenta y tres mil setecientos veintidós copias, tercero de la lista."},
+    {"lay": "stat", "k": "PARCHES", "t": "SIN PARCHE 1.004", "b": "El último sigue siendo el del 8 de diciembre", "n": "Y quinta, la que más preguntáis. El parche uno punto cero cero cuatro todavía no ha llegado. El último sigue siendo el del ocho de diciembre, y Rockstar no ha dado fecha para el siguiente."},
+    {"lay": "list", "k": "RESUMEN", "t": "LA SEMANA EN 5 DATOS", "b": "2 exabytes · Travis Scott y Lucia · nº2 en Famitsu · nº1 en vinilo · sin parche", "n": "Resumen: casi dos exabytes de descargas, el videoclip de Travis Scott con Lucia, segundo puesto en Japón, número uno en vinilos y seguimos esperando parche."},
+    {"lay": "hero", "k": "ZONA LEONIDA", "t": "¿QUÉ NOTICIA TE SORPRENDIÓ MÁS?", "b": "Suscríbete para no perderte nada de GTA 6", "n": "¿Cuál te ha sorprendido más? Déjamelo en los comentarios, y suscríbete a Zona Leonida para tener cada semana todas las noticias de GTA 6 en español."}
+   ]
+  },
+  {
+   "id": "C_comparacion_policia_gta5_gta6",
+   "fmt": "v",
+   "formato": "comparacion",
+   "title": "Policía de GTA 5 vs GTA 6: lo que ha cambiado #gta6 #shorts",
+   "thumb": ["5 → 6 ESTRELLAS", "GTA 5 VS GTA 6", "POLICÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GTA 5 VS GTA 6", "t": "LA POLICÍA HA CAMBIADO", "b": "", "n": "Si escapas de la policía como en GTA 5, en GTA 6 te van a pillar. Mira lo que ha cambiado."},
+    {"lay": "stat", "k": "ESTRELLAS", "t": "5 → 6", "b": "GTA 5 se quedaba en cinco · GTA 6 vuelve a seis", "n": "Antes: cinco estrellas como máximo en GTA 5. Ahora: GTA 6 vuelve a las seis estrellas."},
+    {"lay": "stat", "k": "QUIÉN AVISA", "t": "TESTIGOS → DENUNCIA", "b": "Si nadie te ve ni salta una alarma, no hay aviso", "n": "En GTA 6 un delito solo llega a la policía si alguien lo ve o salta una alarma. Los testigos importan."},
+    {"lay": "list", "k": "ANTES → AHORA", "t": "SOLO ESTRELLAS → 4 ICONOS", "b": "Ropa · cara · coche · si vais en pareja", "n": "Antes solo veías estrellas. Ahora hay cuatro iconos que te dicen qué sabe la policía: tu ropa, tu cara, tu coche y si vais los dos juntos."},
+    {"lay": "stat", "k": "ESTRELLAS ROJAS", "t": "BLANCAS → ROJAS", "b": "Rojas: te buscan, pero ya no te persiguen", "n": "Si rompes el contacto, las estrellas pasan de blancas a rojas: te siguen buscando, pero ya no te persiguen."},
+    {"lay": "hero", "k": "TRUCO", "t": "CAMBIA DE COCHE Y SEPARAOS", "b": "Desde 3 estrellas, mejor a pie por callejones", "n": "Cambia de coche para quitar ese icono, separa a Jason y Lucia, y desde tres estrellas escapa a pie por los callejones. Sígueme para más comparaciones."}
+   ]
+  }
+ ]
+}

@@ -110,7 +110,10 @@
   "Meme: Nochebuena en Leonida (GTA Online con nieve y gorros de reno hasta el 6 ene vs GTA 6 sin nieve ni evento, casa de Navidad de Key Lento, 'un robo más y voy', policía 6 estrellas)",
   "Guía: avioneta estrellada y yate Undaunted (Pelican Valley en Grassrivers al noroeste de Key Lento, sin marcador; paquetes y libreta del piloto; al oeste de Bobcat Key; dinero abajo y 3 paquetes arriba; subfusil Vatra en el fondo bajo el yate; vender a un perista)",
   "Preguntas: qué hacer después del final, sin spoilers (misma partida, vuelve a antes de la misión final y se puede repetir; Jason y Lucia; se conserva dinero/armas/vehículos/garajes/progreso y secundarias; sin menú para repetir misiones; 61 trucos tras la historia; lista del 100 % en Progreso: 100 flamencos, 100 lugares WAiNK, 100 animales, 33 descubrimientos submarinos empezando por Kenton; robos y Maximum Withdrawal 5 cámaras; carreras/billar/minigolf/buceo; 6 estrellas; GTA 6 Online sin fecha)",
-  "Noticia: GTA 6 nº1 en PlayStation (PS Blog 7 dic: nº1 de descargas PS5 de noviembre en EE. UU./Canadá y Europa con ≈12 días; top 3 EE. UU. GTA 6, CoD MW4, FC 27; TrueTrophies: más jugado cada semana desde el lanzamiento, Fortnite 2.º y Roblox 3.º)"
+  "Noticia: GTA 6 nº1 en PlayStation (PS Blog 7 dic: nº1 de descargas PS5 de noviembre en EE. UU./Canadá y Europa con ≈12 días; top 3 EE. UU. GTA 6, CoD MW4, FC 27; TrueTrophies: más jugado cada semana desde el lanzamiento, Fortnite 2.º y Roblox 3.º)",
+  "Guía: robo del motel La Cascara (Port Gellhorn, cap. 2, Kolt and Associates; chaleco/silenciador/Zombix; escaleras izquierda al último piso, pastillas; caja fuerte tras la reja código 6969; SMG única Scrapper VF5C a la taquilla; Vapid Firebug Dominator con nitro junto al motel)",
+  "Noticias de la semana 26 dic (Akamai 22 dic: casi 2 exabytes/1.990 PB del 9 al 19 nov, pico 65 Tbps, +1.000 DDoS desde agosto, mayor 471 Gbps; Travis Scott videoclip Burn This Sh*t Down 23 dic con Manni L. Perez, dir. Gabriel Moses; Famitsu 186 creadores: 1 Ocarina of Time, 2 GTA 6, 3 RE Requiem, 4 Pokopia, 5 Onimusha; Luminate 20 nov–10 dic: 94.281 vinilos nº1, 43.722 CD nº3; parche 1.004 sin fecha, último 8 dic)",
+  "Comparación: policía GTA 5 vs GTA 6 (5→6 estrellas, denuncia solo con testigos o alarma, 4 iconos ropa/cara/coche/pareja, estrellas blancas→rojas, cambiar coche, separarse, a pie por callejones desde 3 estrellas)"
  ],
  "formatos": [
   {
@@ -587,6 +590,21 @@
    "fecha": "2026-12-25",
    "hueco": "C",
    "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hueco": "B",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-26",
+   "hueco": "C",
+   "formato": "comparacion"
   }
  ]
 }
