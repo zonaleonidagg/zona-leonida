@@ -1,0 +1,226 @@
+{
+ "fecha": "2026-12-27",
+ "videos": [
+  {
+   "id": "A_info_sixm_y_vineta",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6: Take-Two registra SixM y aparece un ajuste oculto para la viñeta #gta6 #shorts",
+   "thumb": [
+    "SIXM",
+    "AJUSTE OCULTO",
+    "NOTICIAS"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIAS DE HOY",
+     "t": "2 PISTAS DE LO QUE VIENE",
+     "b": "Una marca nueva · un ajuste escondido",
+     "n": "Dos noticias de GTA 6 que acaban de salir y que pueden cambiar lo que viene."
+    },
+    {
+     "lay": "stat",
+     "k": "MARCA REGISTRADA",
+     "t": "SIXM",
+     "b": "Take-Two · Reino Unido 21 dic · EE. UU. 23 dic",
+     "n": "Primera: Take-Two, la dueña de Rockstar, ha registrado la marca SixM en Reino Unido y en Estados Unidos esta misma semana."
+    },
+    {
+     "lay": "list",
+     "k": "¿POR QUÉ IMPORTA?",
+     "t": "FIVEM → SIXM",
+     "b": "FiveM: servidores de rol de GTA 5 · Rockstar compró su equipo en 2023",
+     "n": "El nombre recuerda a FiveM, la plataforma de servidores de rol de GTA cinco, cuyo equipo compró Rockstar en dos mil veintitrés."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "SIN CONFIRMAR",
+     "b": "El registro no nombra a GTA 6 · Rockstar no ha dicho nada",
+     "n": "Ojo: el registro no menciona GTA 6 y Rockstar no ha anunciado nada. Por ahora es solo una pista."
+    },
+    {
+     "lay": "stat",
+     "k": "ENCONTRADO EN LOS ARCHIVOS",
+     "t": "REDUCIR VIÑETA",
+     "b": "Lo descubrió el dataminer Tex2 · 26 dic",
+     "n": "Segunda: el dataminer Tex2 ha encontrado en los archivos del juego un ajuste oculto para reducir la viñeta, esos bordes oscuros de la pantalla."
+    },
+    {
+     "lay": "hero",
+     "k": "¿CUÁNDO?",
+     "t": "AÚN ESCONDIDO",
+     "b": "Rockstar no lo ha confirmado ni le ha puesto fecha",
+     "n": "Todavía no aparece en el menú y Rockstar no lo ha confirmado. Sígueme para enterarte en cuanto se active."
+    }
+   ]
+  },
+  {
+   "id": "B_guia_bunker_freddie_gibbs",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "GTA 6: cómo entrar al búnker secreto de Freddie Gibbs (minas, drones y recompensa)",
+   "thumb": [
+    "BÚNKER SECRETO",
+    "FREDDIE GIBBS",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "EL BÚNKER DE FREDDIE GIBBS",
+     "b": "Minas · drones · miles de dólares",
+     "n": "En el norte de Leonida hay un búnker rodeado de minas y drones, y dentro te espera el rapero Freddie Gibbs. Es uno de los secretos más curiosos del mapa, y casi nadie lo encuentra por casualidad. Te explico paso a paso cómo entrar y qué te llevas."
+    },
+    {
+     "lay": "stat",
+     "k": "DÓNDE ESTÁ",
+     "t": "LAGO LEONIDA",
+     "b": "Orilla norte · North Leonard County",
+     "n": "Está en la orilla norte del lago Leonida, en el condado de North Leonard. No tiene marcador en el mapa, así que tienes que ir tú a buscarlo."
+    },
+    {
+     "lay": "list",
+     "k": "CÓMO RECONOCERLO",
+     "t": "VALLA ELECTRIFICADA",
+     "b": "Carteles de aviso · torre de agua · puerta en el suelo",
+     "n": "Lo reconocerás enseguida: una valla electrificada, carteles de peligro, una torre de agua y una gran puerta metálica metida en el suelo."
+    },
+    {
+     "lay": "hero",
+     "k": "ANTES DE IR",
+     "t": "LLEVA MUNICIÓN",
+     "b": "Un arma con buen alcance para minas y drones",
+     "n": "Antes de ir, llena la munición y lleva un arma con buen alcance, porque te va a hacer falta para las minas y para los drones. Y un consejo: guarda la partida antes, por si algo sale mal."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "ENTRADA POR EL TÚNEL",
+     "b": "Lado este · mueve el contenedor naranja",
+     "n": "Primera forma de entrar: en el lado este del recinto hay un contenedor solo en el suelo. Muévelo y verás unas escaleras que bajan a un túnel que te deja dentro."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "ENTRADA POR LA TORRE",
+     "b": "Esquina noreste · escalera · tejado del cobertizo",
+     "n": "Segunda forma: ve a la esquina noreste, sube por la escalera de la torre de agua hasta la primera plataforma, salta al tejado del cobertizo y baja al patio."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "CUIDADO CON LAS MINAS",
+     "b": "Dispárales de lejos · pisa tubos y cables",
+     "n": "Tres: el patio está lleno de minas. Dispárales desde lejos para abrir camino. Un truco: pisa los tubos y cables del suelo, porque encima no hay minas."
+    },
+    {
+     "lay": "hero",
+     "k": "ERROR TÍPICO",
+     "t": "NO CORRAS HACIA LA PUERTA",
+     "b": "Despeja el camino mina a mina",
+     "n": "El error más típico es correr directo hacia la puerta. Ve despacio, despeja el camino mina a mina y no te despegues de la valla."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "DERRIBA LOS DRONES",
+     "b": "Patrullan dentro de la valla",
+     "n": "Cuatro: dentro de la valla patrullan drones de vigilancia. Derríbalos antes de acercarte a la puerta del búnker."
+    },
+    {
+     "lay": "num",
+     "k": "5",
+     "t": "LLAMA A LA PUERTA",
+     "b": "Sin código · Freddie te pide volver más tarde",
+     "n": "Cinco: llega a la puerta del búnker. No necesitas ningún código. Freddie te habla por el interfono y te dice que vuelvas cuando termine de mejorar su seguridad."
+    },
+    {
+     "lay": "stat",
+     "k": "SEGUNDA VISITA",
+     "t": "ESPERA SU MENSAJE",
+     "b": "Unos días del juego después · más drones",
+     "n": "Ahora toca esperar unos días del juego hasta que Freddie te mande un mensaje. Cuando vuelvas habrá más drones, y la entrada que usaste puede estar bloqueada, así que prueba la otra."
+    },
+    {
+     "lay": "stat",
+     "k": "RECOMPENSA",
+     "t": "6.250–7.500 $",
+     "b": "Según las guías · sales o te quedas: los dos valen",
+     "n": "Al llegar a la puerta empieza una escena con Freddie. Las guías hablan de una recompensa de entre seis mil doscientos cincuenta y siete mil quinientos dólares, y puedes irte o quedarte en el búnker: las dos opciones terminan el encuentro."
+    },
+    {
+     "lay": "list",
+     "k": "RESUMEN",
+     "t": "BÚNKER EN 5 PASOS",
+     "b": "Lago Leonida · túnel o torre · minas · drones · volver tras el mensaje",
+     "n": "Resumen: lago Leonida, entra por el túnel o por la torre, dispara a las minas, derriba los drones y vuelve cuando Freddie te escriba."
+    },
+    {
+     "lay": "hero",
+     "k": "ZONA LEONIDA",
+     "t": "¿QUÉ SECRETO QUIERES AHORA?",
+     "b": "Suscríbete para más guías de GTA 6",
+     "n": "¿Qué secreto quieres que busque ahora? Déjamelo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6 en español."
+    }
+   ]
+  },
+  {
+   "id": "C_preguntas_relacion_jason_lucia",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Cómo se sube la relación de Jason y Lucia en GTA 6? #gta6 #shorts",
+   "thumb": [
+    "JASON + LUCIA",
+    "4 CORAZONES",
+    "DUDA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "LA DUDA",
+     "t": "¿CÓMO SUBO LA RELACIÓN?",
+     "b": "Jason y Lucia",
+     "n": "¿Tu relación entre Jason y Lucia está bajo mínimos? Así funciona y así se sube."
+    },
+    {
+     "lay": "stat",
+     "k": "EL MEDIDOR",
+     "t": "4 NIVELES",
+     "b": "De Running on Empty (1/4) a Hot Together (4/4)",
+     "n": "La relación tiene cuatro niveles con corazones. Abajo está Running on Empty, y arriba del todo, Hot Together."
+    },
+    {
+     "lay": "list",
+     "k": "LO QUE SUMA",
+     "t": "TIEMPO JUNTOS",
+     "b": "Daros la mano · invitar a algo · actividades juntos",
+     "n": "Suma pasar tiempo juntos: daros la mano, invitar a una bebida o algo de comer y hacer actividades en pareja, como el minigolf o el gimnasio."
+    },
+    {
+     "lay": "list",
+     "k": "TAMBIÉN SUMA",
+     "t": "GOLPES EN PAREJA",
+     "b": "Robos juntos · contestar llamadas y mensajes",
+     "n": "También suben los robos que hacéis juntos y contestar sus llamadas y mensajes."
+    },
+    {
+     "lay": "list",
+     "k": "LO QUE RESTA",
+     "t": "IGNORARLA",
+     "b": "Llamadas sin contestar · mucho tiempo separados",
+     "n": "Lo que más baja la relación es ignorar sus llamadas y mensajes o pasar mucho tiempo separados."
+    },
+    {
+     "lay": "hero",
+     "k": "TRUCO",
+     "t": "ÁRBOL OLD GOLIATH",
+     "b": "Grabad vuestras iniciales en Ambrosia: gran subida",
+     "n": "Y un truco: id juntos al árbol Old Goliath en Ambrosia y grabad vuestras iniciales para una gran subida. Sígueme para más dudas de GTA 6."
+    }
+   ]
+  }
+ ]
+}

@@ -113,7 +113,10 @@
   "Noticia: GTA 6 nº1 en PlayStation (PS Blog 7 dic: nº1 de descargas PS5 de noviembre en EE. UU./Canadá y Europa con ≈12 días; top 3 EE. UU. GTA 6, CoD MW4, FC 27; TrueTrophies: más jugado cada semana desde el lanzamiento, Fortnite 2.º y Roblox 3.º)",
   "Guía: robo del motel La Cascara (Port Gellhorn, cap. 2, Kolt and Associates; chaleco/silenciador/Zombix; escaleras izquierda al último piso, pastillas; caja fuerte tras la reja código 6969; SMG única Scrapper VF5C a la taquilla; Vapid Firebug Dominator con nitro junto al motel)",
   "Noticias de la semana 26 dic (Akamai 22 dic: casi 2 exabytes/1.990 PB del 9 al 19 nov, pico 65 Tbps, +1.000 DDoS desde agosto, mayor 471 Gbps; Travis Scott videoclip Burn This Sh*t Down 23 dic con Manni L. Perez, dir. Gabriel Moses; Famitsu 186 creadores: 1 Ocarina of Time, 2 GTA 6, 3 RE Requiem, 4 Pokopia, 5 Onimusha; Luminate 20 nov–10 dic: 94.281 vinilos nº1, 43.722 CD nº3; parche 1.004 sin fecha, último 8 dic)",
-  "Comparación: policía GTA 5 vs GTA 6 (5→6 estrellas, denuncia solo con testigos o alarma, 4 iconos ropa/cara/coche/pareja, estrellas blancas→rojas, cambiar coche, separarse, a pie por callejones desde 3 estrellas)"
+  "Comparación: policía GTA 5 vs GTA 6 (5→6 estrellas, denuncia solo con testigos o alarma, 4 iconos ropa/cara/coche/pareja, estrellas blancas→rojas, cambiar coche, separarse, a pie por callejones desde 3 estrellas)",
+  "Noticias 27 dic: marca SixM de Take-Two (Reino Unido 21 dic, EE. UU. 23 dic; FiveM y compra de Cfx.re en 2023; no menciona GTA 6, sin confirmar) y ajuste oculto 'Reduce Vignetting' hallado por Tex2 el 26 dic (oculto en el menú, sin confirmar)",
+  "Guía: búnker de Freddie Gibbs (orilla norte del lago Leonida, North Leonard County; valla electrificada, torre de agua; entrada por túnel moviendo contenedor del lado este o por la torre de agua del noreste; minas: disparar de lejos, pisar tubos/cables; drones; interfono sin código, volver tras su mensaje días después; recompensa 6.250–7.500 $)",
+  "Preguntas: cómo subir la relación de Jason y Lucia (4 niveles, Running on Empty 1/4 a Hot Together 4/4; suma: de la mano, invitar a bebida/comida, minigolf/gimnasio, robos juntos, contestar llamadas; resta: ignorar llamadas/mensajes, mucho tiempo separados; Old Goliath)"
  ],
  "formatos": [
   {
@@ -605,6 +608,21 @@
    "fecha": "2026-12-26",
    "hueco": "C",
    "formato": "comparacion"
+  },
+  {
+   "fecha": "2026-12-27",
+   "hueco": "A",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-27",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-27",
+   "hueco": "C",
+   "formato": "preguntas"
   }
  ]
 }
