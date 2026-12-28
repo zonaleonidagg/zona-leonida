@@ -116,7 +116,10 @@
   "Comparación: policía GTA 5 vs GTA 6 (5→6 estrellas, denuncia solo con testigos o alarma, 4 iconos ropa/cara/coche/pareja, estrellas blancas→rojas, cambiar coche, separarse, a pie por callejones desde 3 estrellas)",
   "Noticias 27 dic: marca SixM de Take-Two (Reino Unido 21 dic, EE. UU. 23 dic; FiveM y compra de Cfx.re en 2023; no menciona GTA 6, sin confirmar) y ajuste oculto 'Reduce Vignetting' hallado por Tex2 el 26 dic (oculto en el menú, sin confirmar)",
   "Guía: búnker de Freddie Gibbs (orilla norte del lago Leonida, North Leonard County; valla electrificada, torre de agua; entrada por túnel moviendo contenedor del lado este o por la torre de agua del noreste; minas: disparar de lejos, pisar tubos/cables; drones; interfono sin código, volver tras su mensaje días después; recompensa 6.250–7.500 $)",
-  "Preguntas: cómo subir la relación de Jason y Lucia (4 niveles, Running on Empty 1/4 a Hot Together 4/4; suma: de la mano, invitar a bebida/comida, minigolf/gimnasio, robos juntos, contestar llamadas; resta: ignorar llamadas/mensajes, mucho tiempo separados; Old Goliath)"
+  "Preguntas: cómo subir la relación de Jason y Lucia (4 niveles, Running on Empty 1/4 a Hot Together 4/4; suma: de la mano, invitar a bebida/comida, minigolf/gimnasio, robos juntos, contestar llamadas; resta: ignorar llamadas/mensajes, mucho tiempo separados; Old Goliath)",
+  "Preguntas: botín en inodoros (cisterna con joyas o droga, enfoque L3+R3 para verlo y levantar la tapa o disparar con silenciador, vender a perista/casa de empeño; también buzones de los Cayos y maleteros)",
+  "Guía: modo enfoque (L3+R3, exploración vs combate con barra morada, resalta dinero/notas/armas/objetos de valor, códigos de caja fuerte aleatorios, puertas con alarma, puntos débiles y piezas de coches, localizar policía sin minimapa, mejora permanente con pesca y billar, temporal con comida/bebida/dormir/ducha, joyas/droga/billetes marcados al perista, al morir pierdes efectivo y bolsas)",
+  "Errores: perder el peinado original de Lucia (cap. 2 misión New Look en Pearl House de Port Gellhorn, ninguna peluquería lo vende, cambiar solo el color, alternativa 90s Beachy Waves en Barnacle Beauties de Key Lento)"
  ],
  "formatos": [
   {
@@ -623,6 +626,21 @@
    "fecha": "2026-12-27",
    "hueco": "C",
    "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hueco": "A",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hueco": "C",
+   "formato": "errores"
   }
  ]
 }
