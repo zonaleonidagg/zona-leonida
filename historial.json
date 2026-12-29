@@ -119,7 +119,10 @@
   "Preguntas: cómo subir la relación de Jason y Lucia (4 niveles, Running on Empty 1/4 a Hot Together 4/4; suma: de la mano, invitar a bebida/comida, minigolf/gimnasio, robos juntos, contestar llamadas; resta: ignorar llamadas/mensajes, mucho tiempo separados; Old Goliath)",
   "Preguntas: botín en inodoros (cisterna con joyas o droga, enfoque L3+R3 para verlo y levantar la tapa o disparar con silenciador, vender a perista/casa de empeño; también buzones de los Cayos y maleteros)",
   "Guía: modo enfoque (L3+R3, exploración vs combate con barra morada, resalta dinero/notas/armas/objetos de valor, códigos de caja fuerte aleatorios, puertas con alarma, puntos débiles y piezas de coches, localizar policía sin minimapa, mejora permanente con pesca y billar, temporal con comida/bebida/dormir/ducha, joyas/droga/billetes marcados al perista, al morir pierdes efectivo y bolsas)",
-  "Errores: perder el peinado original de Lucia (cap. 2 misión New Look en Pearl House de Port Gellhorn, ninguna peluquería lo vende, cambiar solo el color, alternativa 90s Beachy Waves en Barnacle Beauties de Key Lento)"
+  "Errores: perder el peinado original de Lucia (cap. 2 misión New Look en Pearl House de Port Gellhorn, ninguna peluquería lo vende, cambiar solo el color, alternativa 90s Beachy Waves en Barnacle Beauties de Key Lento)",
+  "Errores: glitch de los 2 perritos calientes (Emerald Springs, Kelly County; puesto Chihuahua Hotdogs 2 × 4 $; taquilla del teleférico, rampa de madera, zona triangular con barandilla; de espaldas, soltar bolsa detrás y recogerla girando la cámara sin moverse; Bubs 1.200→120.000 $ según VGTimes, Reddit en Xbox Series S; puede quedarse a 0, sin parche a 29 dic)",
+  "Reseña: ¿te regalaron GTA 6? (Metacritic 98 PS5 con 160 reseñas, OpenCritic 98; TechRadar 5/5 mundo vivo, 30 FPS y tramos flojos; Shacknews 10 robos/conducción/búsqueda, GPS con estrellas; Dexerto sobresaliente, robos lo mejor, historia menos profunda que RDR2, inicio lento; 8 consejos: actualizar, BuckMe, enfoque, cambiar ropa, registrar coches en Pay 'n' Spray, tiempo en pareja hasta Hot Together, guardar a mano, trucos tras la historia desactivan trofeos)",
+  "Guía: Jason y Lucia viejos (encuentro aleatorio en gasolinera Eager Beaver de Port Gellhorn, Kelly County; quieto en un coche o pasar por delante; Jason canoso sin camiseta '¡esa es mi cara!', Lucia rubia canosa con cuchillo; no se calma, pelear; suelta inyección de adrenalina)"
  ],
  "formatos": [
   {
@@ -641,6 +644,21 @@
    "fecha": "2026-12-28",
    "hueco": "C",
    "formato": "errores"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hueco": "A",
+   "formato": "errores"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hueco": "B",
+   "formato": "resena"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hueco": "C",
+   "formato": "guia"
   }
  ]
 }
