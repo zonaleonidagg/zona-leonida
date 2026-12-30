@@ -122,7 +122,10 @@
   "Errores: perder el peinado original de Lucia (cap. 2 misión New Look en Pearl House de Port Gellhorn, ninguna peluquería lo vende, cambiar solo el color, alternativa 90s Beachy Waves en Barnacle Beauties de Key Lento)",
   "Errores: glitch de los 2 perritos calientes (Emerald Springs, Kelly County; puesto Chihuahua Hotdogs 2 × 4 $; taquilla del teleférico, rampa de madera, zona triangular con barandilla; de espaldas, soltar bolsa detrás y recogerla girando la cámara sin moverse; Bubs 1.200→120.000 $ según VGTimes, Reddit en Xbox Series S; puede quedarse a 0, sin parche a 29 dic)",
   "Reseña: ¿te regalaron GTA 6? (Metacritic 98 PS5 con 160 reseñas, OpenCritic 98; TechRadar 5/5 mundo vivo, 30 FPS y tramos flojos; Shacknews 10 robos/conducción/búsqueda, GPS con estrellas; Dexerto sobresaliente, robos lo mejor, historia menos profunda que RDR2, inicio lento; 8 consejos: actualizar, BuckMe, enfoque, cambiar ropa, registrar coches en Pay 'n' Spray, tiempo en pareja hasta Hot Together, guardar a mano, trucos tras la historia desactivan trofeos)",
-  "Guía: Jason y Lucia viejos (encuentro aleatorio en gasolinera Eager Beaver de Port Gellhorn, Kelly County; quieto en un coche o pasar por delante; Jason canoso sin camiseta '¡esa es mi cara!', Lucia rubia canosa con cuchillo; no se calma, pelear; suelta inyección de adrenalina)"
+  "Guía: Jason y Lucia viejos (encuentro aleatorio en gasolinera Eager Beaver de Port Gellhorn, Kelly County; quieto en un coche o pasar por delante; Jason canoso sin camiseta '¡esa es mi cara!', Lucia rubia canosa con cuchillo; no se calma, pelear; suelta inyección de adrenalina)",
+  "Guía: volar bajo los puentes (202 acrobacias Bajo los puentes; Pausa > Progreso > Actividades > Acrobacias; Lapwing Mallard pequeña y ágil; entrar y salir sin chocar; cuentan para Cunning Stunts 250 acrobacias; guardar antes y alinearse de frente)",
+  "Resumen del año 2026 (2 retrasos: otoño 2025 → 26 may 2026 → 19 nov 2026; PS5/Xbox Series sin PC; 3.790 M$ primer día y 32,5 M reservas; Circana mayor lanzamiento en dólares de EE. UU. y nº1 de 2026; Metacritic 99→98, Guinness; TGA 10 dic 8 premios; 3 parches 01.002.002/01.003.000/01.003.001, 1.004 sin fecha; Jacqueline 82 años, residencia Domitys de Serris, Xbox de Microsoft el 23 dic vía ICI Paris Île-de-France; demanda en Nueva York de actor de captura de movimiento por Boobie (TMZ 28 dic), casting lo niega; Online: Kotaku verano 2027 como pronto; disco Vice City Dreamin' marzo 2027)",
+  "Meme: propósitos de Año Nuevo (conducir legal → 6 estrellas, ahorrar en BuckMe → arrestado con efectivo, cuidar a Lucia → 14 llamadas perdidas, solo un robo más a las 4 AM, 100 % con 202 puentes y 100 flamencos, 1 de enero mismos propósitos)"
  ],
  "formatos": [
   {
@@ -659,6 +662,21 @@
    "fecha": "2026-12-29",
    "hueco": "C",
    "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hueco": "B",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hueco": "C",
+   "formato": "meme"
   }
  ]
 }

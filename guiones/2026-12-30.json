@@ -1,0 +1,58 @@
+{
+ "fecha": "2026-12-30",
+ "videos": [
+  {
+   "id": "A_guia_volar_bajo_puentes",
+   "fmt": "v",
+   "formato": "guia",
+   "title": "En GTA 6 puedes volar bajo 202 puentes: así se hace #gta6 #shorts",
+   "thumb": ["202 PUENTES", "VUELA POR DEBAJO", "GUÍA"],
+   "slides": [
+    {"lay": "hero", "k": "GUÍA RÁPIDA", "t": "202 PUENTES", "b": "", "n": "En GTA 6 puedes pasar volando por debajo de doscientos dos puentes. Te explico cómo empezar."},
+    {"lay": "hero", "k": "DÓNDE VERLOS", "t": "PROGRESO → ACTIVIDADES", "b": "Acrobacias · Bajo los puentes", "n": "Pausa el juego y entra en Progreso, Actividades y Acrobacias. Ahí ves cuántos has descubierto y cuántos te faltan."},
+    {"lay": "list", "k": "EL AVIÓN", "t": "LAPWING MALLARD", "b": "Pequeño y ágil · mejor que uno rápido", "n": "Usa la Lapwing Mallard. Es una avioneta pequeña y ágil, y aquí importa más girar bien que ir rápido."},
+    {"lay": "list", "k": "LA REGLA", "t": "PASA Y SAL LIMPIO", "b": "Entra por debajo · sal por el otro lado · sin chocar", "n": "Entra por el hueco bajo el puente y sal por el otro lado sin estrellarte. Si chocas, no cuenta."},
+    {"lay": "stat", "k": "TROFEO", "t": "250 ACROBACIAS", "b": "Cunning Stunts · también cuentan saltos y vuelos", "n": "Cada puente suma para el trofeo Cunning Stunts, que pide doscientas cincuenta acrobacias junto a saltos y otros vuelos."},
+    {"lay": "hero", "k": "CONSEJO", "t": "GUARDA ANTES DE DESPEGAR", "b": "Alinéate de frente · gira antes del puente", "n": "Consejo: guarda la partida antes de despegar y alinéate de frente antes de llegar al puente. Sígueme para más guías."}
+   ]
+  },
+  {
+   "id": "B_informacion_resumen_2026",
+   "fmt": "h",
+   "formato": "informacion",
+   "title": "GTA 6: todo lo que pasó en 2026 (récords, premios, parches y qué llega en 2027)",
+   "thumb": ["EL AÑO DE GTA 6", "RÉCORDS + 2027", "RESUMEN"],
+   "slides": [
+    {"lay": "hero", "k": "RESUMEN 2026", "t": "EL AÑO DE GTA 6", "b": "Lanzamiento · récords · premios · lo que viene", "n": "Dos mil veintiséis ha sido, sin discusión, el año de GTA 6. Hoy repasamos los momentos clave: la espera, el lanzamiento, los récords, los premios, los parches y lo que esperamos para dos mil veintisiete."},
+    {"lay": "stat", "k": "LA ESPERA", "t": "2 RETRASOS", "b": "Otoño 2025 → 26 de mayo 2026 → 19 de noviembre 2026", "n": "Empezamos por la espera. GTA 6 iba a salir en otoño de dos mil veinticinco, pero Rockstar lo retrasó primero al veintiséis de mayo y después al diecinueve de noviembre de dos mil veintiséis."},
+    {"lay": "hero", "k": "19 DE NOVIEMBRE", "t": "POR FIN EN LEONIDA", "b": "PS5 y Xbox Series X|S · sin versión oficial de PC", "n": "Y el diecinueve de noviembre, por fin, llegamos a Leonida con Jason y Lucia, en PlayStation cinco y Xbox Series. De momento, sin versión oficial para PC."},
+    {"lay": "stat", "k": "VENTAS", "t": "3.790 M$", "b": "Primer día · 32,5 millones de reservas", "n": "Las cifras fueron históricas: tres mil setecientos noventa millones de dólares el primer día y treinta y dos millones y medio de reservas."},
+    {"lay": "stat", "k": "EE. UU.", "t": "Nº1 DE 2026", "b": "Circana: mayor lanzamiento de la historia en dólares", "n": "Según Circana, en Estados Unidos es el mayor lanzamiento de la historia en dólares, y el juego más vendido de noviembre y de todo dos mil veintiséis."},
+    {"lay": "stat", "k": "LA PRENSA", "t": "99 → 98", "b": "Metacritic PS5 · récord Guinness al juego más aclamado", "n": "La prensa se rindió. Arrancó con noventa y nueve en Metacritic, se quedó en noventa y ocho tras las primeras notas mixtas, y Guinness lo reconoció como el juego más aclamado."},
+    {"lay": "stat", "k": "THE GAME AWARDS", "t": "8 PREMIOS", "b": "Juego del Año · 10 de diciembre", "n": "El diez de diciembre llegó la gran noche: Juego del Año en The Game Awards, con ocho premios en total, incluido el voto del público."},
+    {"lay": "list", "k": "PARCHES", "t": "3 ACTUALIZACIONES", "b": "01.002.002 · 01.003.000 (30 nov) · 01.003.001 (8 dic)", "n": "Rockstar ha publicado tres parches: el primero tras el lanzamiento, otro el treinta de noviembre y el último el ocho de diciembre. El siguiente, el uno punto cero cero cuatro, aún no tiene fecha."},
+    {"lay": "list", "k": "LA HISTORIA BONITA", "t": "JACQUELINE, 82 AÑOS", "b": "Residencia de Serris (Francia) · Microsoft le regaló una Xbox", "n": "La historia más bonita: Jacqueline, de ochenta y dos años, se hizo viral jugando en su residencia de Francia. Pidió una consola en la radio y, el veintitrés de diciembre, Microsoft le envió una Xbox con GTA 6 y mandos para compartir."},
+    {"lay": "list", "k": "LA POLÉMICA", "t": "UNA DEMANDA POR BOOBIE", "b": "Actor de captura de movimiento · Nueva York", "n": "Y la polémica de última hora: un actor que trabajó en captura de movimiento ha demandado a Rockstar en Nueva York. Dice que se usaron sus rasgos para Boobie más allá de lo acordado. Según la prensa, el director de casting lo niega."},
+    {"lay": "hero", "k": "2027", "t": "¿Y GTA 6 ONLINE?", "b": "Sin anuncio de Rockstar · Kotaku: verano de 2027 como pronto", "n": "¿Y en dos mil veintisiete? La gran pregunta es el modo online. Rockstar no lo ha anunciado, pero según fuentes de Kotaku no llegaría antes del verano."},
+    {"lay": "list", "k": "TAMBIÉN EN 2027", "t": "VICE CITY DREAMIN'", "b": "Disco de CircoLoco Records · marzo de 2027", "n": "Lo que sí está anunciado es el disco Vice City Dreamin', de CircoLoco Records, con toda su emisora del juego, para marzo de dos mil veintisiete."},
+    {"lay": "hero", "k": "FELIZ 2027", "t": "¿TU MOMENTO FAVORITO?", "b": "Cuéntamelo en los comentarios", "n": "¿Cuál ha sido tu momento favorito del año? Cuéntamelo en los comentarios. Suscríbete a Zona Leonida para más guías de GTA 6 en español, y feliz año nuevo."}
+   ]
+  },
+  {
+   "id": "C_meme_propositos_ano_nuevo",
+   "fmt": "v",
+   "formato": "meme",
+   "title": "Mis propósitos de Año Nuevo en GTA 6 (duraron 2 minutos) #gta6 #shorts",
+   "thumb": ["PROPÓSITOS 2027", "DURARON 2 MIN", "MEME"],
+   "slides": [
+    {"lay": "hero", "k": "MEME", "t": "MIS PROPÓSITOS 2027", "b": "", "n": "Mis propósitos de Año Nuevo en GTA 6. A ver cuánto duran."},
+    {"lay": "hero", "k": "PROPÓSITO 1", "t": "CONDUCIR LEGAL", "b": "Minuto dos: seis estrellas", "n": "Uno: este año conduzco legal. Minuto dos: seis estrellas y un helicóptero encima."},
+    {"lay": "hero", "k": "PROPÓSITO 2", "t": "AHORRAR EN BUCKME", "b": "Lo llevaba todo en efectivo", "n": "Dos: ahorrar en BuckMe. Lo llevaba todo en efectivo, y me arrestaron."},
+    {"lay": "hero", "k": "PROPÓSITO 3", "t": "CUIDAR A LUCIA", "b": "14 llamadas perdidas", "n": "Tres: cuidar la relación con Lucia. Catorce llamadas perdidas, porque estaba en un robo."},
+    {"lay": "hero", "k": "PROPÓSITO 4", "t": "SOLO UN ROBO MÁS", "b": "Son las 4 de la mañana", "n": "Cuatro: solo un robo más y me acuesto. Son las cuatro de la mañana."},
+    {"lay": "hero", "k": "PROPÓSITO 5", "t": "SACAR EL 100 %", "b": "Faltan 202 puentes y 100 flamencos", "n": "Cinco: sacar el cien por cien. Me faltan doscientos dos puentes y cien flamencos."},
+    {"lay": "hero", "k": "1 DE ENERO", "t": "MISMOS PROPÓSITOS", "b": "Misma Leonida · feliz 2027", "n": "Uno de enero: mismos propósitos, misma Leonida. Feliz año, y sígueme para más memes."}
+   ]
+  }
+ ]
+}
