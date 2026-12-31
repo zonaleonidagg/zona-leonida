@@ -1,0 +1,219 @@
+{
+ "fecha": "2026-12-31",
+ "videos": [
+  {
+   "id": "A_informacion_ventas_navidad",
+   "fmt": "v",
+   "formato": "informacion",
+   "title": "GTA 6 arrasa en Navidad: 203 millones de dólares en una semana #gta6 #shorts",
+   "thumb": [
+    "203,9 M$",
+    "EN NAVIDAD",
+    "NOTICIA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "NOTICIA",
+     "t": "GTA 6 ARRASA EN NAVIDAD",
+     "b": "",
+     "n": "GTA 6 arrasó en Navidad: más de doscientos millones de dólares en una semana."
+    },
+    {
+     "lay": "stat",
+     "k": "ALINEA ANALYTICS",
+     "t": "65,4 M COPIAS",
+     "b": "Estimación hasta el 28 de diciembre · ≈5.700 M$",
+     "n": "Alinea Analytics estima sesenta y cinco coma cuatro millones de copias hasta el veintiocho de diciembre."
+    },
+    {
+     "lay": "stat",
+     "k": "SEMANA DEL 22 AL 28 DIC",
+     "t": "203,9 M$",
+     "b": "2,5 M copias · +67 % frente a la semana anterior",
+     "n": "Solo la semana de Navidad habría dejado doscientos tres coma nueve millones, un sesenta y siete por ciento más que la anterior."
+    },
+    {
+     "lay": "stat",
+     "k": "EL MEJOR DÍA: 26 DIC",
+     "t": "61,7 M$",
+     "b": "751.000 copias · 2,5 veces el día de Navidad",
+     "n": "El mejor día fue el veintiséis: sesenta y uno coma siete millones."
+    },
+    {
+     "lay": "stat",
+     "k": "JUGADORES AL DÍA EN PLAYSTATION",
+     "t": "17,4 M",
+     "b": "Fortnite, segundo: 9,2 M",
+     "n": "Y en PlayStation, diecisiete coma cuatro millones de jugadores al día. Fortnite, nueve coma dos."
+    },
+    {
+     "lay": "hero",
+     "k": "OJO",
+     "t": "SON ESTIMACIONES",
+     "b": "Dato oficial de Take-Two: 3.790 M$ el primer día",
+     "n": "Ojo: son estimaciones, no datos oficiales. Sígueme para más noticias de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "B_guia_interiores_secretos",
+   "fmt": "h",
+   "formato": "guia",
+   "title": "GTA 6: 4 interiores secretos con botín gratis (armas, dinero, cartas y un tatuaje)",
+   "thumb": [
+    "4 INTERIORES SECRETOS",
+    "BOTÍN GRATIS",
+    "GUÍA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "GUÍA",
+     "t": "4 INTERIORES SECRETOS",
+     "b": "Armas · dinero · cartas · un tatuaje",
+     "n": "Leonida esconde lugares que no salen marcados en el mapa y que están llenos de botín. Hoy te llevo a cuatro: un almacén lleno de armas, una fábrica de peluches, el cuarto de un robot y un barco encallado."
+    },
+    {
+     "lay": "num",
+     "k": "1",
+     "t": "ALMACÉN DE ARMAS",
+     "b": "Bluegrass · bajo un puente del tren",
+     "n": "El primero es un almacén en Bluegrass, en el sur de Vice-Dale County. Busca una obra bajo un puente del tren, con el aeropuerto internacional de Vice City al noreste y la prisión de Hamlet al sur."
+    },
+    {
+     "lay": "list",
+     "k": "CÓMO ENTRAR",
+     "t": "CAMBIA JASON ↔ LUCIA",
+     "b": "Ante la puerta azul · repite hasta que se abra",
+     "n": "Ponte delante de la gran puerta azul y cambia de personaje, de uno a otro y de vuelta, varias veces, hasta que se abra. Necesitas el cambio libre, que llega en el capítulo dos. Hazlo antes del capítulo cuatro, porque ahí Jason y Lucia pasan un tiempo separados."
+    },
+    {
+     "lay": "stat",
+     "k": "DENTRO",
+     "t": "11 ARMAS",
+     "b": "Rifles · subfusiles · escopeta · pistolas · granadas · chaleco",
+     "n": "Dentro hay once armas de fuego, como el rifle KZ cincuenta y nueve o la pistola Kalinga punto cincuenta, además de cuchillos, granadas y un chaleco negro para los dos."
+    },
+    {
+     "lay": "num",
+     "k": "2",
+     "t": "FÁBRICA DE PELUCHES",
+     "b": "Apollo Aggregates · sureste de Hamlet",
+     "n": "El segundo es la fábrica de peluches: una nave roja de Apollo Aggregates al sureste de Hamlet, junto a tres grandes piscinas rectangulares. No tiene icono en el mapa."
+    },
+    {
+     "lay": "list",
+     "k": "BOTÍN",
+     "t": "BILLETES · DROGA · CAJA FUERTE",
+     "b": "Bolsa de ≈6.000 $ · Type 9, Duke 556, Kalinga .50 · carta Leroy Rook",
+     "n": "Fuerza la puerta gris junto al remolque. Hay una bolsa con unos seis mil dólares en billetes marcados, paquetes de droga en las furgonetas y las oficinas, tres armas, y una caja fuerte en la segunda oficina con dinero y la carta plateada de Leroy Rook."
+    },
+    {
+     "lay": "hero",
+     "k": "CONSEJO",
+     "t": "BILLETES MARCADOS",
+     "b": "Si no te los compran, guárdalos hasta el capítulo 3",
+     "n": "Puedes ir desde el capítulo uno, pero quizá no te acepten los billetes marcados hasta el capítulo tres, cuando consigues el bloqueador de tintas. Si te los rechazan, guárdalos."
+    },
+    {
+     "lay": "num",
+     "k": "3",
+     "t": "EL CUARTO DE DOMESTOBOT",
+     "b": "Salton · Levelheaded Co. · al sur del Ammu-Nation",
+     "n": "El tercero es el almacén de Domestobot, un robot escondido en el edificio Levelheaded, en Salton, justo al sur del Ammu-Nation y pegado a la autopista elevada."
+    },
+    {
+     "lay": "list",
+     "k": "EL TRUCO",
+     "t": "HAZLE UN GESTO GROSERO",
+     "b": "Fíjalo · L2 + R1 en PS5 · LT + RB en Xbox",
+     "n": "Entra por la puerta gris de la parte de atrás, junto al aparcamiento de camiones, y cruza las puertas dobles blancas. Hablarle no sirve de nada: fíjalo y hazle un gesto grosero, con L2 y R1 en PlayStation o LT y RB en Xbox."
+    },
+    {
+     "lay": "stat",
+     "k": "TE DA",
+     "t": "1.800 $ + 1.200 $ + RELOJ",
+     "b": "Billetes marcados · cocaína · Crowex Submerge",
+     "n": "Te dará mil ochocientos dólares en billetes marcados, mil doscientos en cocaína y un reloj Crowex Submerge, que cuenta para la colección de relojes de lujo."
+    },
+    {
+     "lay": "num",
+     "k": "4",
+     "t": "EL MEERWUNDER",
+     "b": "Islas Featherstone · costa oeste de Lummox County",
+     "n": "El cuarto es el Meerwunder, un carguero oxidado encallado en las islas Featherstone, frente a la costa oeste de Lummox County. No hay carretera: tienes que llegar en barco y desembarcar en la arena junto al casco."
+    },
+    {
+     "lay": "list",
+     "k": "BOTÍN",
+     "t": "CARTA MONALI$A + TATUAJE",
+     "b": "Sala de control · contenedor azul de la playa",
+     "n": "Sube por las escaleras y pasarelas hasta la sala de control para coger la carta plateada MonaLisa. Y antes de irte, escanea la revista del contenedor azul de la playa: desbloquea el tatuaje Beached Cargo para Lucia."
+    },
+    {
+     "lay": "hero",
+     "k": "TU TURNO",
+     "t": "¿CUÁL TE FALTABA?",
+     "b": "Cuéntalo en comentarios",
+     "n": "¿Cuál de los cuatro te faltaba? Cuéntamelo en los comentarios, y suscríbete a Zona Leonida para más guías de GTA 6."
+    }
+   ]
+  },
+  {
+   "id": "C_preguntas_evento_ano_nuevo",
+   "fmt": "v",
+   "formato": "preguntas",
+   "title": "¿Hay evento de Año Nuevo en GTA 6? Respuesta rápida #gta6 #shorts",
+   "thumb": [
+    "¿AÑO NUEVO?",
+    "EN GTA 6",
+    "PREGUNTA"
+   ],
+   "slides": [
+    {
+     "lay": "hero",
+     "k": "PREGUNTA",
+     "t": "¿EVENTO DE AÑO NUEVO?",
+     "b": "",
+     "n": "¿Hay evento de Año Nuevo en GTA 6? Te lo respondo rápido."
+    },
+    {
+     "lay": "hero",
+     "k": "RESPUESTA",
+     "t": "NO, DE MOMENTO",
+     "b": "Sin evento, cuenta atrás ni fuegos artificiales anunciados",
+     "n": "La respuesta corta: no. Rockstar no ha anunciado ningún evento de Año Nuevo para GTA 6: ni cuenta atrás, ni fuegos artificiales a medianoche."
+    },
+    {
+     "lay": "list",
+     "k": "LA FIESTA ESTÁ EN",
+     "t": "GTA ONLINE",
+     "b": "Los Santos · evento festivo hasta el 6 de enero",
+     "n": "El evento festivo de Rockstar es el de GTA Online, en Los Santos, con nieve y regalos, y dura hasta el seis de enero."
+    },
+    {
+     "lay": "stat",
+     "k": "GRATIS EN GTA ONLINE",
+     "t": "MAIBATSU MONSTROCITI",
+     "b": "Recógelo hasta el 6 de enero",
+     "n": "Si juegas GTA Online, puedes llevarte gratis el Maibatsu MonstroCiti hasta el seis de enero."
+    },
+    {
+     "lay": "hero",
+     "k": "EN LEONIDA",
+     "t": "CASA DE NAVIDAD",
+     "b": "Sunset Drive · Key Lento · decorada todo el año",
+     "n": "Y en Leonida, lo más festivo es la casa de Navidad de Sunset Drive, en Key Lento, que está decorada todo el año."
+    },
+    {
+     "lay": "hero",
+     "k": "FELIZ",
+     "t": "2027",
+     "b": "Desde Zona Leonida",
+     "n": "Feliz Año Nuevo desde Zona Leonida. Sígueme para no perderte nada de GTA 6 en dos mil veintisiete."
+    }
+   ]
+  }
+ ]
+}

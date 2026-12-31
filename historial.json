@@ -125,7 +125,10 @@
   "Guía: Jason y Lucia viejos (encuentro aleatorio en gasolinera Eager Beaver de Port Gellhorn, Kelly County; quieto en un coche o pasar por delante; Jason canoso sin camiseta '¡esa es mi cara!', Lucia rubia canosa con cuchillo; no se calma, pelear; suelta inyección de adrenalina)",
   "Guía: volar bajo los puentes (202 acrobacias Bajo los puentes; Pausa > Progreso > Actividades > Acrobacias; Lapwing Mallard pequeña y ágil; entrar y salir sin chocar; cuentan para Cunning Stunts 250 acrobacias; guardar antes y alinearse de frente)",
   "Resumen del año 2026 (2 retrasos: otoño 2025 → 26 may 2026 → 19 nov 2026; PS5/Xbox Series sin PC; 3.790 M$ primer día y 32,5 M reservas; Circana mayor lanzamiento en dólares de EE. UU. y nº1 de 2026; Metacritic 99→98, Guinness; TGA 10 dic 8 premios; 3 parches 01.002.002/01.003.000/01.003.001, 1.004 sin fecha; Jacqueline 82 años, residencia Domitys de Serris, Xbox de Microsoft el 23 dic vía ICI Paris Île-de-France; demanda en Nueva York de actor de captura de movimiento por Boobie (TMZ 28 dic), casting lo niega; Online: Kotaku verano 2027 como pronto; disco Vice City Dreamin' marzo 2027)",
-  "Meme: propósitos de Año Nuevo (conducir legal → 6 estrellas, ahorrar en BuckMe → arrestado con efectivo, cuidar a Lucia → 14 llamadas perdidas, solo un robo más a las 4 AM, 100 % con 202 puentes y 100 flamencos, 1 de enero mismos propósitos)"
+  "Meme: propósitos de Año Nuevo (conducir legal → 6 estrellas, ahorrar en BuckMe → arrestado con efectivo, cuidar a Lucia → 14 llamadas perdidas, solo un robo más a las 4 AM, 100 % con 202 puentes y 100 flamencos, 1 de enero mismos propósitos)",
+  "Noticia: GTA 6 en Navidad según Alinea Analytics (29 dic: 65,4 M copias y ≈5.700 M$ hasta el 28 dic, estimación; semana 22–28 dic 203,9 M$ y 2,5 M copias, +67 %; 26 dic 61,7 M$ y 751.000 copias, 2,5× Navidad 24,3 M$; 17,4 M jugadores diarios en PlayStation vs Fortnite 9,2 M; oficial Take-Two 3.790 M$ primer día)",
+  "Guía: 4 interiores secretos (almacén de armas de Bluegrass bajo puente del tren, cambiar Jason/Lucia ante la puerta azul desde cap. 2 y antes del cap. 4, 11 armas + granadas/cuchillos/chaleco negro; fábrica de peluches Apollo Aggregates al sureste de Hamlet junto a 3 piscinas, puerta gris, bolsa ≈6.000 $ billetes marcados, droga, Type 9/Duke 556/Kalinga .50, caja fuerte con carta Leroy Rook, billetes hasta cap. 3; Domestobot en Levelheaded Co. de Salton al sur del Ammu-Nation, gesto grosero L2+R1/LT+RB, 1.800 $ billetes + 1.200 $ cocaína + reloj Crowex Submerge; carguero Meerwunder en islas Featherstone, oeste de Lummox County, carta MonaLi$a en la sala de control y tatuaje Beached Cargo en contenedor azul)",
+  "Preguntas: ¿hay evento de Año Nuevo en GTA 6? (Rockstar sin anuncio de evento, cuenta atrás ni fuegos artificiales; evento festivo solo en GTA Online en Los Santos con nieve, Maibatsu MonstroCiti gratis hasta el 6 ene; en Leonida la casa de Navidad de Sunset Drive en Key Lento todo el año)"
  ],
  "formatos": [
   {
@@ -677,6 +680,21 @@
    "fecha": "2026-12-30",
    "hueco": "C",
    "formato": "meme"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hueco": "A",
+   "formato": "informacion"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hueco": "C",
+   "formato": "preguntas"
   }
  ]
 }
