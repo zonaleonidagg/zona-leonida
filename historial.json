@@ -128,7 +128,10 @@
   "Meme: propósitos de Año Nuevo (conducir legal → 6 estrellas, ahorrar en BuckMe → arrestado con efectivo, cuidar a Lucia → 14 llamadas perdidas, solo un robo más a las 4 AM, 100 % con 202 puentes y 100 flamencos, 1 de enero mismos propósitos)",
   "Noticia: GTA 6 en Navidad según Alinea Analytics (29 dic: 65,4 M copias y ≈5.700 M$ hasta el 28 dic, estimación; semana 22–28 dic 203,9 M$ y 2,5 M copias, +67 %; 26 dic 61,7 M$ y 751.000 copias, 2,5× Navidad 24,3 M$; 17,4 M jugadores diarios en PlayStation vs Fortnite 9,2 M; oficial Take-Two 3.790 M$ primer día)",
   "Guía: 4 interiores secretos (almacén de armas de Bluegrass bajo puente del tren, cambiar Jason/Lucia ante la puerta azul desde cap. 2 y antes del cap. 4, 11 armas + granadas/cuchillos/chaleco negro; fábrica de peluches Apollo Aggregates al sureste de Hamlet junto a 3 piscinas, puerta gris, bolsa ≈6.000 $ billetes marcados, droga, Type 9/Duke 556/Kalinga .50, caja fuerte con carta Leroy Rook, billetes hasta cap. 3; Domestobot en Levelheaded Co. de Salton al sur del Ammu-Nation, gesto grosero L2+R1/LT+RB, 1.800 $ billetes + 1.200 $ cocaína + reloj Crowex Submerge; carguero Meerwunder en islas Featherstone, oeste de Lummox County, carta MonaLi$a en la sala de control y tatuaje Beached Cargo en contenedor azul)",
-  "Preguntas: ¿hay evento de Año Nuevo en GTA 6? (Rockstar sin anuncio de evento, cuenta atrás ni fuegos artificiales; evento festivo solo en GTA Online en Los Santos con nieve, Maibatsu MonstroCiti gratis hasta el 6 ene; en Leonida la casa de Navidad de Sunset Drive en Key Lento todo el año)"
+  "Preguntas: ¿hay evento de Año Nuevo en GTA 6? (Rockstar sin anuncio de evento, cuenta atrás ni fuegos artificiales; evento festivo solo en GTA Online en Los Santos con nieve, Maibatsu MonstroCiti gratis hasta el 6 ene; en Leonida la casa de Navidad de Sunset Drive en Key Lento todo el año)",
+  "Preguntas: ¿5 capítulos nuevos en enero? (rumor de post en X desde principios de dic, viral tras CNET 21 dic y Complex 22 dic; doblaría la historia y cameo de Niko Bellic; Rockstar sin anuncio; parches 30 nov y 8 dic solo arreglos; Stephen Donkin a Kotaku 18 nov: mapa pensado a largo plazo)",
+  "Guía: todos los coleccionables para el 100 % (Mapa > Progreso > Colecciones/Exploración; 480 cartas en 18 colecciones, bastan 15, trofeo con 3, filtro Bubblegum con flamencos de Vice City, repetidas al empeño; 125 flamencos, bastan 100, solo pico blanco y negro, 50 = truco flamenco hinchable; 100 escaneos WAiNK a pie, murales no cuentan; 18 meditaciones en 10 lugares, bastan 15; 33 descubrimientos submarinos con Kenton; 79 estilos, bastan 70; 30 revistas/libros; 2 listas de música por carteles; casa de Jason solo cap. 1, Kenton desaparece tras cap. 1)",
+  "Noticia: nerf secreto de la relación Jason y Lucia según Tex2 (GTAForums 28 dic; margen 6 → 3 horas del juego ≈15 min reales, menos puntos por actividades, dormir/saltar tiempo puede restar; sin confirmar por Rockstar ni en notas de parche; consejos: dejar el mando en casa, Check In en cuanto aparezca)"
  ],
  "formatos": [
   {
@@ -695,6 +698,21 @@
    "fecha": "2026-12-31",
    "hueco": "C",
    "formato": "preguntas"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hueco": "A",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hueco": "B",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hueco": "C",
+   "formato": "informacion"
   }
  ]
 }
