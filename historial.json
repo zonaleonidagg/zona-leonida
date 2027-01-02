@@ -131,7 +131,10 @@
   "Preguntas: ¿hay evento de Año Nuevo en GTA 6? (Rockstar sin anuncio de evento, cuenta atrás ni fuegos artificiales; evento festivo solo en GTA Online en Los Santos con nieve, Maibatsu MonstroCiti gratis hasta el 6 ene; en Leonida la casa de Navidad de Sunset Drive en Key Lento todo el año)",
   "Preguntas: ¿5 capítulos nuevos en enero? (rumor de post en X desde principios de dic, viral tras CNET 21 dic y Complex 22 dic; doblaría la historia y cameo de Niko Bellic; Rockstar sin anuncio; parches 30 nov y 8 dic solo arreglos; Stephen Donkin a Kotaku 18 nov: mapa pensado a largo plazo)",
   "Guía: todos los coleccionables para el 100 % (Mapa > Progreso > Colecciones/Exploración; 480 cartas en 18 colecciones, bastan 15, trofeo con 3, filtro Bubblegum con flamencos de Vice City, repetidas al empeño; 125 flamencos, bastan 100, solo pico blanco y negro, 50 = truco flamenco hinchable; 100 escaneos WAiNK a pie, murales no cuentan; 18 meditaciones en 10 lugares, bastan 15; 33 descubrimientos submarinos con Kenton; 79 estilos, bastan 70; 30 revistas/libros; 2 listas de música por carteles; casa de Jason solo cap. 1, Kenton desaparece tras cap. 1)",
-  "Noticia: nerf secreto de la relación Jason y Lucia según Tex2 (GTAForums 28 dic; margen 6 → 3 horas del juego ≈15 min reales, menos puntos por actividades, dormir/saltar tiempo puede restar; sin confirmar por Rockstar ni en notas de parche; consejos: dejar el mando en casa, Check In en cuanto aparezca)"
+  "Noticia: nerf secreto de la relación Jason y Lucia según Tex2 (GTAForums 28 dic; margen 6 → 3 horas del juego ≈15 min reales, menos puntos por actividades, dormir/saltar tiempo puede restar; sin confirmar por Rockstar ni en notas de parche; consejos: dejar el mando en casa, Check In en cuanto aparezca)",
+  "Guía: gato fantasma de Grayson (Lummox County, noroeste; carteles de mascotas perdidas; gato negro se esfuma en humo verde; volver otro día: tras la iglesia, tienda de cebos, tras la gasolinera o entrada del bosque; de noche frente a Benson Real Estate; escanear revista con WAiNK = tatuaje Zombie Deer; seguirlo con modo enfoque al cementerio de mascotas al sur; encender la vela apagada, revive Gomez; curiosidad WAiNK)",
+  "Preguntas: Cellerica, la secta de Andy (Lucia cap. 3 tras Mami Knows Best y Car Service, casa de Andy en Belville; 5 misiones: Climbing the Cellerichain 3 repartos Waning Sands/mercado/Ambrosia sin dar el paquete al falso dueño, cuota 5.000 $ por BuckMe devuelta, Peach! iniciación, Read the Label furgoneta 1.800 $, Puff Puff Pass final 10.000 $; decisiones solo cambian diálogos; trofeo bronce Road to Rehabilitation; jet Cellerica Shamal en aeródromo al norte de Belville, no cuenta como robo, propiedad privada)",
+  "Reseña: GTA 6 en Japón (Famitsu 39/40: 10/10/9/10, GTA V 40/40 en 2013; versión japonesa con ropa en duchas, menos sangre y sin ajuste de violencia según Dexerto y Game*Spark; CERO Z +18)"
  ],
  "formatos": [
   {
@@ -713,6 +716,21 @@
    "fecha": "2027-01-01",
    "hueco": "C",
    "formato": "informacion"
+  },
+  {
+   "fecha": "2027-01-02",
+   "hueco": "A",
+   "formato": "guia"
+  },
+  {
+   "fecha": "2027-01-02",
+   "hueco": "B",
+   "formato": "preguntas"
+  },
+  {
+   "fecha": "2027-01-02",
+   "hueco": "C",
+   "formato": "resena"
   }
  ]
 }
